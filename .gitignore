@@ -1,0 +1,44 @@
+# ===== 财情倍增的价值守恒定律 · 站点交付物白名单 =====
+# 仅同步公开站点所需文件;过程/工具/备份一律不上传
+
+# --- 隐藏目录与系统文件(显式排除) ---
+.workbuddy/
+.backup_*/
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
+
+# --- 根目录默认全忽略,仅放行下列站点交付物 ---
+/*
+!/zh/
+!/en/
+!/es/
+!/fr/
+!/ar/
+!/assets/
+!/images/
+!/embed/
+!/index.html
+!/index.en.html
+!/library.html
+!/library-society.html
+!/library-enterprise.html
+!/library-family.html
+!/library-personal.html
+!/价值守恒定律_量化统计系统分析.html
+!/README.md
+!/LICENSE
+!/llms.txt
+!/robots.txt
+!/sitemap.xml
+!/valuesitemap.xml
+!/structure.json
+!/zh_meta.json
+!/.gitignore
+
+# --- 过程/构建产物兜底(任意层级) ---
+*.py
+*.tsv
+*.bak
+*.bak_*

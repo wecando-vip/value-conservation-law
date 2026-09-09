@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en" data-page-node-id="euSAfGIicRPEqYaPUcjYGT">
+<head data-page-node-id="c09CBnerpBtOxgb9PxRj0J">
+<meta charset="UTF-8" data-page-node-id="4Uhh3ODByUm8RbxDIAsKcv"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" data-page-node-id="NCGH7zTkRXpYWAXYR0RCNZ"/>
+<title>Break Free from Murphy's Law - The Value Conservation Argument Y=E×S×T</title>
+<meta name="description" content="Why does everything that can go wrong go wrong? Murphy's Law — one of the three great laws of twentieth-century Western culture — decoded through the Law of Value Conservation Y = E × S × T: how it forms, how to break its grip. With cases from The Black Swan, Antifragile, and The Checklist Manifesto. By the Econ-Sentiment Twin Think Tank." data-page-node-id="uHEpLJhyQokz7aLHC3vju8"/>
+<link rel="stylesheet" href="https://unpkg.com/common_word_font@1.0.20/alibaba-puhuiti/stylesheetforall.css" data-page-node-id="bFHAQqAU7HsKJCPRvucokB"/>
+<style>
+  :root {
+    --paper: #faf9f6; --card: #ffffff;
+    --ink: #22272e; --ink-soft: #5b6472; --line: #e6e4dd;
+    --navy: #16324f; --navy-2: #2b5f8a;
+    --gold: #a67c2e; --gold-soft: #f3ead6; --blue-soft: #eef3f8;
+    --green: #2d6a4f; --green-soft: #eaf3e6; --red-soft: #f9ecec;
+    --radius: 12px;
+    --shadow: 0 1px 2px rgba(20,30,40,.05), 0 6px 20px rgba(20,30,40,.05);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font-family: "Alibaba PuHuiTi 2.0","Source Han Sans SC","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+    line-height: 1.9; font-size: 16.5px;
+  }
+  ::selection { background: rgba(166,124,46,.22); }
+  #progress { position: fixed; top: 0; left: 0; height: 2.5px; width: 0; z-index: 1200; background: linear-gradient(90deg, var(--gold), var(--navy-2)); }
+
+  .topbar { position: sticky; top: 0; z-index: 1000; background: rgba(250,249,246,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  .topbar-inner { max-width: 1080px; margin: 0 auto; padding: 10px 28px; display: flex; align-items: center; gap: 12px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--navy); font-size: 15px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .brand .dot { width: 26px; height: 26px; border-radius: 7px; background: linear-gradient(135deg, var(--navy), var(--navy-2)); display: grid; place-items: center; color: #fff; font-size: 13px; }
+  .topbar .meta { margin-left: auto; display: flex; gap: 8px; }
+  .pill { font-size: 12px; padding: 3px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-soft); background: #fff; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .pill.gold { color: var(--gold); border-color: #e2cfa3; background: var(--gold-soft); }
+
+  .hero { text-align: center; padding: 56px 24px 48px;
+    background: radial-gradient(900px 420px at 15% -20%, rgba(43,95,138,.08), transparent 65%),
+                radial-gradient(700px 380px at 88% 0%, rgba(166,124,46,.10), transparent 60%),
+                linear-gradient(180deg, #ffffff 0%, var(--paper) 100%);
+    border-bottom: 1px solid var(--line); }
+  .hero .kicker { display: inline-block; font-size: 13px; letter-spacing: 4px; color: var(--gold); margin-bottom: 16px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .hero h1 { margin: 0 auto 14px; max-width: 880px; font-size: clamp(26px, 4.2vw, 40px); line-height: 1.4; font-weight: 800; color: var(--navy); letter-spacing: 1px; }
+  .hero h1 .hl {
+    position: relative; color: var(--gold);
+    background: linear-gradient(transparent 62%, rgba(166,124,46,.22) 62%);
+    padding: 0 4px; border-radius: 4px;
+  }
+  .hero .hl-sub {
+    display: inline-block; margin: 0 0 14px; font-size: 14px;
+    color: var(--ink-soft); letter-spacing: 2px;
+    font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif;
+    border: 1px solid #e2cfa3; background: var(--gold-soft);
+    padding: 3px 14px; border-radius: 999px;
+  }
+  .hero .divider { width: 64px; height: 3px; margin: 0 auto 16px; background: linear-gradient(90deg, var(--gold), transparent); }
+  .hero .sub { color: var(--ink-soft); font-size: 16.5px; margin: 0 auto 24px; max-width: 720px; }
+  .hero .chips { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+  .hero .chip { font-size: 13.5px; color: var(--navy); background: #fff; border: 1px solid #d8d4c8; padding: 6px 18px; border-radius: 999px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; box-shadow: 0 1px 3px rgba(20,30,40,.06); }
+  .hero .chip b { color: var(--gold); font-weight: 700; }
+
+  .layout { max-width: 1080px; margin: 0 auto; padding: 36px 28px 20px; display: grid; grid-template-columns: 248px minmax(0,1fr); gap: 34px; align-items: start; }
+  .content { min-width: 0; }
+  .content [id] { scroll-margin-top: 84px; }
+
+  .toc-wrap { position: sticky; top: 74px; }
+  .toc { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px 14px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .toc .toc-title { font-size: 12.5px; letter-spacing: 2px; color: var(--gold); margin: 0 0 12px; font-weight: 700; }
+  .toc ul { list-style: none; margin: 0; padding: 0; }
+  .toc li { margin: 1px 0; }
+  .toc a { display: block; padding: 6px 10px; border-radius: 6px; color: var(--ink); text-decoration: none; font-size: 13.5px; border-left: 2px solid transparent; transition: background .15s, color .15s; }
+  .toc a:hover { background: var(--blue-soft); color: var(--navy); }
+  .toc a.active { background: var(--blue-soft); color: var(--navy); border-left-color: var(--navy); font-weight: 700; }
+  .toc ul ul { margin: 2px 0 4px 12px; }
+  .toc ul ul a { font-size: 12.5px; color: var(--ink-soft); padding: 4px 10px; }
+
+  .answer-card { background: linear-gradient(180deg, #fffdf7, #fbf7ee); border: 1px solid #ece2c8; border-radius: var(--radius); padding: 26px 30px; margin-bottom: 36px; box-shadow: var(--shadow); }
+  .answer-card .label { display: inline-block; font-size: 12px; letter-spacing: 2px; color: var(--gold); font-weight: 700; margin-bottom: 10px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .answer-card p { margin: 0 0 10px; }
+  .answer-card p:last-child { margin-bottom: 0; }
+  .answer-card strong { color: var(--navy); }
+
+  .formula-box { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 36px; }
+  .formula-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; box-shadow: var(--shadow); }
+  .formula-card .f-label { font-size: 12.5px; font-weight: 700; letter-spacing: 1.5px; margin-bottom: 10px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .formula-card.mul .f-label { color: var(--green); }
+  .formula-card.div .f-label { color: #a32d2d; }
+  .formula { font-size: 19px; text-align: center; color: var(--navy); font-weight: 700; letter-spacing: 1px; margin: 6px 0 10px; font-family: "Alibaba PuHuiTi 2.0", Georgia, "Times New Roman", serif; }
+  .formula .var { color: var(--gold); }
+  .formula-card .f-note { font-size: 13.5px; color: var(--ink-soft); margin: 0; }
+  .formula-card .f-note b { color: var(--ink); }
+  .formula-card .f-note + .f-note { margin-top: 8px; }
+
+  .section-title { display: flex; align-items: center; gap: 14px; margin: 44px 0 22px; }
+  .section-title .sn { width: 34px; height: 34px; border-radius: 9px; background: linear-gradient(135deg, var(--navy), var(--navy-2)); color: #fff; display: grid; place-items: center; font-size: 14px; font-weight: 700; font-family: Georgia, serif; flex: none; }
+  .section-title h2 { margin: 0; font-size: 23px; color: var(--navy); font-weight: 800; letter-spacing: 1px; }
+
+  .what-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 26px; box-shadow: var(--shadow); }
+  .what-card .quote { font-size: 18px; color: var(--navy); font-weight: 700; text-align: center; margin: 6px 0 16px; font-family: Georgia, "Times New Roman", serif; }
+  .what-card .quote span { color: var(--gold); }
+  .what-card p { margin: 0 0 10px; font-size: 14.5px; }
+  .what-card p:last-child { margin-bottom: 0; }
+  .what-card b { color: var(--navy); }
+
+  .crisis { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin-bottom: 18px; box-shadow: var(--shadow); }
+  .crisis .head { display: grid; grid-template-columns: 108px 1fr; gap: 0; background: linear-gradient(160deg, var(--navy), var(--navy-2)); color: #fff; }
+  .crisis .year { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 16px 8px; text-align: center; border-right: 1px solid rgba(255,255,255,.14); }
+  .crisis .year .yy { font-size: 17px; font-weight: 800; font-family: Georgia, serif; letter-spacing: 1px; }
+  .crisis .year .tag { font-size: 11px; margin-top: 5px; opacity: .85; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; letter-spacing: 2px; }
+  .crisis .title-box { display: flex; flex-direction: column; justify-content: center; padding: 14px 22px; }
+  .crisis .title-box h3 { margin: 0 0 4px; font-size: 18px; font-weight: 800; color: #fff; }
+  .crisis .title-box .lead { font-size: 13.5px; margin: 0; color: rgba(255,255,255,.82); line-height: 1.6; }
+  .crisis .body { padding: 20px 26px; }
+
+  .dim-table { width: 100%; border-collapse: collapse; margin-bottom: 14px; font-size: 13.5px; }
+  .dim-table th { background: var(--blue-soft); color: var(--navy); font-weight: 700; text-align: left; padding: 8px 12px; font-size: 13px; }
+  .dim-table th:first-child { border-radius: 8px 0 0 0; }
+  .dim-table th:last-child { border-radius: 0 8px 0 0; }
+  .dim-table td { padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+  .dim-table tr:last-child td { border-bottom: none; }
+  .dim-table td.dim { font-weight: 700; color: var(--navy); width: 74px; white-space: nowrap; }
+  .dim-table td.fake { color: var(--ink-soft); width: 38%; }
+  .dim-table td.truth { color: var(--ink); }
+  .dim-table td.truth b { color: #a32d2d; }
+  .dim-table .fake-tag, .dim-table .truth-tag { font-size: 11px; font-weight: 700; margin-right: 6px; }
+  .dim-table .fake-tag { color: #a32d2d; }
+  .dim-table .truth-tag { color: var(--green); }
+
+  .arg { background: var(--gold-soft); border-left: 3px solid var(--gold); border-radius: 0 10px 10px 0; padding: 14px 18px; margin-bottom: 14px; font-size: 14.5px; }
+  .arg .arg-label { display: block; font-size: 12px; font-weight: 700; color: var(--gold); letter-spacing: 1.5px; margin-bottom: 6px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .arg p { margin: 0; }
+  .arg p + p { margin-top: 8px; }
+
+  .fix { background: var(--green-soft); border-left: 3px solid var(--green); border-radius: 0 10px 10px 0; padding: 14px 18px; margin-bottom: 14px; font-size: 14.5px; }
+  .fix .fix-label { display: block; font-size: 12px; font-weight: 700; color: var(--green); letter-spacing: 1.5px; margin-bottom: 6px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .fix ul { margin: 0; padding-left: 20px; }
+  .fix li { margin: 4px 0; }
+
+  .twin { background: linear-gradient(180deg, #f4f8f6, #eef3f0); border: 1px solid #d3e3d6; border-radius: var(--radius); padding: 14px 18px; font-size: 14.5px; }
+  .twin .twin-label { display: block; font-size: 12px; font-weight: 700; color: var(--navy); letter-spacing: 1.5px; margin-bottom: 6px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .twin p { margin: 0; }
+
+  .scenes { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px; }
+  .scene { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 18px; box-shadow: var(--shadow); }
+  .scene .s-tag { display: inline-block; font-size: 11.5px; font-weight: 700; color: var(--gold); letter-spacing: 1px; margin-bottom: 5px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .scene p { margin: 0; font-size: 14px; }
+
+  .books { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+  .book { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; box-shadow: var(--shadow); }
+  .book .b-name { font-size: 15px; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+  .book .b-author { font-size: 12px; color: var(--gold); margin-bottom: 8px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .book p { margin: 0; font-size: 13.5px; line-height: 1.75; }
+
+  .overview { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 24px; margin-bottom: 18px; box-shadow: var(--shadow); }
+  .overview table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .overview th { background: var(--blue-soft); color: var(--navy); font-weight: 700; text-align: left; padding: 8px 10px; }
+  .overview td { padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.65; }
+  .overview tr:last-child td { border-bottom: none; }
+  .overview th:first-child, .overview td:first-child { white-space: nowrap; font-weight: 700; color: var(--navy); }
+  .overview-wrap { overflow-x: auto; }
+
+  .closing { background: linear-gradient(160deg, var(--navy), var(--navy-2)); border-radius: var(--radius); padding: 28px 32px; color: #fff; margin: 20px 0 0; text-align: center; }
+  .closing p { margin: 0; font-size: 16.5px; line-height: 1.9; }
+  .closing b { color: #e8d5a8; }
+
+  .faq { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 28px; box-shadow: var(--shadow); }
+  .faq h3 { margin: 0 0 14px; font-size: 17px; color: var(--navy); }
+  .faq-item { padding: 12px 0; border-bottom: 1px dashed var(--line); }
+  .faq-item:last-child { border-bottom: none; }
+  .faq-item .q { font-weight: 700; color: var(--navy); margin: 0 0 6px; font-size: 15px; }
+  .faq-item .a { margin: 0; font-size: 14.5px; color: var(--ink-soft); }
+
+  .foot { border-top: 1px solid var(--line); text-align: center; padding: 26px 20px 40px; color: var(--ink-soft); font-size: 13.5px; background: #fff; }
+  .foot .brand-line { color: var(--navy); font-weight: 700; margin-bottom: 6px; }
+
+  #toTop { position: fixed; right: 24px; bottom: 24px; width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line); background: #fff; color: var(--navy); font-size: 17px; cursor: pointer; box-shadow: var(--shadow); opacity: 0; pointer-events: none; transition: opacity .25s; }
+  #toTop.show { opacity: 1; pointer-events: auto; }
+
+  @media (max-width: 860px) {
+    .layout { grid-template-columns: 1fr; }
+    .toc-wrap { display: none; }
+    .books, .scenes { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 760px) {
+    .formula-box { grid-template-columns: 1fr; }
+    .crisis .head { grid-template-columns: 1fr; }
+    .crisis .year { flex-direction: row; gap: 12px; padding: 10px; border-right: none; border-bottom: 1px solid rgba(255,255,255,.14); }
+    .layout { padding: 24px 16px 10px; }
+    .answer-card, .faq, .overview { padding: 18px; }
+  }
+
+  /* 返回文库导航 */
+  .doc-nav {
+    max-width: 960px; margin: 24px auto 0; padding: 14px 20px;
+    display: flex; gap: 12px; flex-wrap: wrap; justify-content: center;
+    background: var(--blue-soft, #eef3f8); border: 1px solid var(--line, #e6e4dd);
+    border-radius: 10px;
+  }
+  .doc-nav-link {
+    display: inline-block; padding: 6px 18px; border-radius: 999px;
+    font-size: 14px; font-weight: 700; text-decoration: none;
+    color: var(--navy, #16324f); background: #fff;
+    border: 1px solid var(--line, #e6e4dd);
+    transition: all .2s ease;
+  }
+  .doc-nav-link:hover { background: var(--navy, #16324f); color: #fff; text-decoration: none; }
+  /* ---------- The Law of Value Conservation · three opening cards (synced from zh) ---------- */
+.law-block{max-width:1080px;margin:26px auto 0;display:flex;flex-direction:column;gap:12px;box-sizing:border-box;}
+.law-card{padding:14px 22px 14px 24px;border:1px solid var(--line,#e6e4dd);border-radius:10px;line-height:1.85;}
+.law-card-label{font-weight:800;font-size:14px;letter-spacing:1px;margin-bottom:8px;display:inline-block;padding:2px 10px;border-radius:4px;}
+.law-card p{margin:0;font-size:15px;line-height:1.9;color:var(--ink,#22272e);}
+.law-card p .ctx{margin-top:6px;display:block;padding:4px 12px;border-radius:4px;font-size:13.5px;line-height:1.7;color:#5c6068;}
+.law-card-concept{background:linear-gradient(135deg,#fbf6e8,#ffffff);border-left:4px solid var(--gold,#a67c2e);}
+.law-card-concept .law-card-label{background:rgba(166,124,46,.12);color:var(--gold,#a67c2e);}
+.law-card-concept .ctx{background:rgba(166,124,46,.08);border-left:3px solid var(--gold,#a67c2e);}
+.law-card-macro{background:linear-gradient(135deg,#eef4fb,#ffffff);border-left:4px solid #2a5a8f;}
+.law-card-macro .law-card-label{background:rgba(42,90,143,.12);color:#2a5a8f;}
+.law-card-macro .ctx{background:rgba(42,90,143,.08);border-left:3px solid #2a5a8f;}
+.law-card-micro{background:linear-gradient(135deg,#ecf3ed,#ffffff);border-left:4px solid #3f7a4a;}
+.law-card-micro .law-card-label{background:rgba(63,122,74,.12);color:#3f7a4a;}
+.law-card-micro .ctx{background:rgba(63,122,74,.08);border-left:3px solid #3f7a4a;}
+
+</style>
+</head>
+<body data-page-node-id="C8kQ6SoHAWfCkgmdfLH5LL">
+<div id="progress" data-page-node-id="rQEWJNlZQG09TRTUtlKwEP"></div>
+
+<div class="topbar" data-page-node-id="ZYsx9t1NTsazOZCHre55Js">
+  <div class="topbar-inner" data-page-node-id="RZszEohgw067cSRtFfGUUD">
+    <div class="brand" data-page-node-id="67uiABK0IDhopQAt1Pbffl"><span class="dot" data-page-node-id="EyRaQGA76oE9zNrXxHFX1y">∞</span>The Law of Value Conservation · Law Decoded</div>
+    <div class="meta" data-page-node-id="vTEXL8iGjSbQwVc0JnWUcj">
+      <span class="pill gold" data-page-node-id="VjYrovM5GNA8dD3QK9P7Cj">Econ-Sentiment Twin Think Tank</span>
+      <span class="pill" data-page-node-id="qYt0cwibAgzbsPLo1r4uBV">Murphy's Law, One Formula</span>
+    </div>
+  </div>
+</div>
+
+<header class="hero" data-page-node-id="9zdmuRWjS5KbPsy9ZNNAcH">
+  <div class="kicker" data-page-node-id="hYB7IA9u6rxwK85ljUW6sc">MURPHY'S LAW × VALUE CONSERVATION</div>
+  <h1 data-page-node-id="hJbA1aZxUnIEFSAWvmIk4N">Break Free from Murphy's Law, <span class="hl" data-page-node-id="VQlwUA1wwFF7ri0aDsOhAU">and Its Grip on You</span></h1>
+  <p class="hl-sub" data-page-node-id="eBQ4ODFukdsk5SsjBHLgZb">One of the Three Great Laws of Twentieth-Century Western Culture</p>
+  <div class="divider" data-page-node-id="xMpRFqEBA5qphC0ehle0ba"></div>
+  <p class="sub" data-page-node-id="msgRYNsdFCeRHkOYO0Efpr">"Anything that can go wrong will go wrong." — This is no superstition. It is the inevitable outcome of the division formula in the Law of Value Conservation. Understand Y = E × S × T, and you understand how it forms — and how to break it.</p>
+  <div class="chips" data-page-node-id="1bcd35HGKzp77g3GFk5zZM">
+    <span class="chip" data-page-node-id="A7g4jJ1DPrUqOQLF6JKrH2">Economic Value <b data-page-node-id="KkGRyfrA7j4wZjs856eunX">E</b></span>
+    <span class="chip" data-page-node-id="g70RiQcI7hkYgXOUBaDkqk">Social Value <b data-page-node-id="lLL4UvERbne96nv1J2dRt1">S</b></span>
+    <span class="chip" data-page-node-id="JlsECAQY8Yfwlgpr56qvLx">Time Value <b data-page-node-id="EAbPfxUzAfAwDlaDMDgXg2">T</b></span>
+    <span class="chip" data-page-node-id="ehhPAaTsy2C6dkebb6DEEE">Fault Tolerance <b data-page-node-id="SqNnlj67l4cUTphRQxWW19">×</b></span>
+  </div>
+</header>
+
+<div class="law-block" data-page-node-id="vG4dwMKuO0u493J3qcAuBk">
+  <div class="law-card law-card-concept" data-page-node-id="0lv5wL1qj2r5zEfzBVBLmU">
+    <div class="law-card-label" data-page-node-id="4iEqCTsdzBM44dcPXBuz8p">The Law of Value Conservation</div>
+    <p data-page-node-id="X7zdu1kgvGWFPYHFIStIHY">Just as the law of conservation of energy pervades the natural world, so too, from the holistic perspective of the economy, society, and the people, <b data-page-node-id="ipcJBQPfGtL3jfHkXhGxOk">economic value, social value, and time value</b> are neither created out of nothing nor vanish into nothing; they merely transform from one form into another or transfer from one subject to another, while <b data-page-node-id="EUtsQwYCggAEV9JnZXiTfc">the total amount of value remains unchanged</b>.</p>
+  </div>
+  <div class="law-card law-card-macro" data-page-node-id="G9udxNjJD0EPW1IwRiPsJr">
+    <div class="law-card-label" data-page-node-id="JIk1bJKFnbLj6mcqazD3UC">Core Formula · Macro</div>
+    <p data-page-node-id="cb1tlGpvSJAcyfw4kwWQSQ"><b data-page-node-id="MvK2i5x9I8cNAHLc9VPgDL">Macro:</b> Y = E × S × T = <b data-page-node-id="2wukB1EsPtSzVcLHxBLBxd">Economic Value × Social Value × Time Value = Aggregate Economic–Social Value</b> <span class="ctx" data-page-node-id="NxSEwDdfp0Br6fkWihp6aM">(In this article: E = efficiency gains; S = fault tolerance: backup · review; T = slack: buffer · long-term)</span></p>
+  </div>
+  <div class="law-card law-card-micro" data-page-node-id="TSMJDTYdjBTeHgDtahcKdN">
+    <div class="law-card-label" data-page-node-id="L6dh9ECRXiRKsOcg81GArr">Core Formula · Micro</div>
+    <p data-page-node-id="2CAL8Xcp2aajcRHBxQHijV"><b data-page-node-id="Y0UFYVicBogLfFH7F1NZLt">Micro:</b> y = f(m,h,t) = f(m) × f(h) × f(t) = <b data-page-node-id="4A3HrjWDKY6I77fVun1BOC">f(m)Monetary Value × f(h)Happiness Experience × f(t)Time Value</b> <span class="ctx" data-page-node-id="IB0TYeUzEruKDwuC7yNFBY">(In this article: m = efficiency and output; h = fault tolerance and a sense of security; t = slack and a long-term buffer)</span></p>
+  </div>
+</div>
+
+<div class="layout" data-page-node-id="Na193nKhMlzHGBfjwLcHm1">
+  <aside class="toc-wrap" data-page-node-id="HoDZFyAN9uHVmPB3CFEEHD">
+    <nav class="toc" data-page-node-id="tSN2ltvsDKbZ7egGCYuhNI">
+      <p class="toc-title" data-page-node-id="H7HGV2ncmDw5O5Cxz2Cn4y">CONTENTS</p>
+      <ul data-page-node-id="AB5ieilhEmXMzdsMtl62K6">
+        <li data-page-node-id="CDmEamQy4hjI9OziYapkHD"><a href="#sec-answer" data-page-node-id="4TZg46QxnVITGxBcZWdD4v">The Answer in One Sentence</a></li>
+        <li data-page-node-id="B6IC4gXKlm9AFHVqoaDUk3"><a href="#sec-formula" data-page-node-id="re30hDhC4v42Gq1aEEqOs0">One Formula to Understand It</a></li>
+        <li data-page-node-id="dOSs4Q4DobeDNVxjATOHCX"><a href="#sec-what" data-page-node-id="2GEkPy3KNMPitY4UzwsR8h">What Is Murphy's Law</a></li>
+        <li data-page-node-id="qD5wY854dcmcghBBhttvPJ"><a href="#sec-form" data-page-node-id="Vq6hyzmGtSzk0zi9mFeKUt">How It Forms: Division</a></li>
+        <li data-page-node-id="oIeyrQgbZNJeIBcN39qr7y"><a href="#sec-scenes" data-page-node-id="QZnteGuxIKpCFI38rcfMGe">Murphy in Daily Life</a></li>
+        <li data-page-node-id="HS1hAgxMcgDjvxFsXYttor"><a href="#sec-books" data-page-node-id="x7KrSmLdnfExw0gGwuekDC">What the Books Say</a></li>
+        <li data-page-node-id="4YOcZZ0eNJQj0fadf13IP1"><a href="#sec-fix" data-page-node-id="KUf4p0rUfqnDXYFXBGRff8">How to Break It: Multiplication</a></li>
+        <li data-page-node-id="P6KTk8vphBvGeDz9VeFngv"><a href="#sec-insight" data-page-node-id="aKDPrq3qi4qu7OEjMCkMcE">The Twin-Blossom Lessons</a></li>
+        <li data-page-node-id="vWKUx1Z6E4kggv5YGPF16v"><a href="#sec-faq" data-page-node-id="7Litb0ynrxFHAQbrDBtLrm">Frequently Asked Questions</a></li>
+      </ul>
+    </nav>
+  </aside>
+  <main class="content" data-page-node-id="GSEbho6aJ5Oxa9cok6ltNC">
+
+    <div class="answer-card" id="sec-answer" data-page-node-id="EOMdbsmtIUlJQ0vu5xLXzr">
+      <span class="label" data-page-node-id="LSVUxTahn9VUzaHtJIPMa8">THE ANSWER FIRST · IN ONE SENTENCE</span>
+      <p data-page-node-id="tWxOXqtwG08GE8AfZGszmI"><strong data-page-node-id="gmkKvB2dZKmatfNycl2TfN">Murphy's Law is the division formula running automatically through our lives</strong>: in pursuit of efficiency (E), we quietly compress fault tolerance (S) and slack (T), until low-probability mistakes become certainties through the accumulation of time.</p>
+      <p data-page-node-id="H2tWJCZRLyay46AdyevNIj"><strong data-page-node-id="hUgH7lRchcR3qApnvpboQf">There is only one cure — a return to the multiplication formula</strong>: keep fault tolerance, keep slack, and let errors be "non-fatal, repairable, learnable." Murphy's Law cannot be eliminated, but it can be designed around.</p>
+    </div>
+
+    <div class="formula-box" id="sec-formula" data-page-node-id="IGpCO408LBaM1y1FXtdF03">
+      <div class="formula-card mul" data-page-node-id="d9xAbrl43GzUuwMwDtyHkX">
+        <div class="f-label" data-page-node-id="GBnMsMrWWmYeWELE5rDoaB">THE MULTIPLICATION LAW · A STABLE SYSTEM</div>
+        <div class="formula" data-page-node-id="cuF9HGUXEt5ZOev0r5fWeo">Y = E <span class="var" data-page-node-id="PA6HRz8zpHixSOy5kfJK1u">×</span> S <span class="var" data-page-node-id="2NEPS14JwbldL4nP8wSB2v">×</span> T</div>
+        <p class="f-note" data-page-node-id="6C01IglZqmIAIdvVZwrEp5"><b data-page-node-id="GQEDuqzfKglCJ7TPmNEVMv">E</b> Efficiency & gain · <b data-page-node-id="qXmyiKHao5wwkbB9f3Ii1h">S</b> Fault tolerance (backup · review) · <b data-page-node-id="OXSznAZ0oRpySG07P3iGuu">T</b> Slack (buffer · long-term)</p>
+        <p class="f-note" data-page-node-id="ndty0ZAtesYC2DEkfvVXy8">Only when all three exceed 1 is a system stable; <b data-page-node-id="z4OjG2WGbjFf9BW7fFHRZy">compress any one, and mistakes slide from "possible" to "certain"</b>.</p>
+      </div>
+      <div class="formula-card div" data-page-node-id="EYKFQRDbLYJ4hbZePew2Jb">
+        <div class="f-label" data-page-node-id="RiRAAUuUJ6wkkA70VHE1dP">THE DIVISION LAW · WHERE MURPHY COMES FROM</div>
+        <div class="formula" data-page-node-id="lLuv6WFjfNa19Y6PvmwezS">E = Y / (S <span class="var" data-page-node-id="fJrDHU0hFzdm6nwwXCpNeg">×</span> T)</div>
+        <p class="f-note" data-page-node-id="RvJGDEQ1plW4pODYxYimSc">When a person <b data-page-node-id="TG1y3b0CADNy0Y5WpRetnC">answers only to E</b>, the instinct is to cut backups, skip reviews, and squeeze out every last minute of slack.</p>
+        <p class="f-note" data-page-node-id="ZEMe1cPux6qkFJKcGMmAH7"><b data-page-node-id="yc7J2GeLmU1D477opWguAu">Shrink the denominator, and fault tolerance hits zero</b> — and so, "whatever can go wrong, will."</p>
+      </div>
+    </div>
+
+    <div class="section-title" id="sec-what" data-page-node-id="4dFMiVfMAxD2S0oiu3Qbqm"><span class="sn" data-page-node-id="0ELxOJhTlQ8dziCvDLlDgv">01</span><h2 data-page-node-id="jQwZwy9dTNd5QEqrRtI4d7">What Is Murphy's Law</h2></div>
+    <div class="what-card" data-page-node-id="ivs5HSxqEBVo6cx7XiKjGX">
+      <div class="quote" data-page-node-id="uqhdmuBWFMjCb9sIN8bhUW">"Anything that can go wrong will go wrong."<br data-page-node-id="6LEgAyW1rwxRBAVjbNm7OE"/><span data-page-node-id="eJ1VuP1GqaTfSKXSEPG98Q">凡是可能出错的事，就一定会出错</span></div>
+      <p data-page-node-id="HmFm12aA5GRqhCPQn2i1KD"><b data-page-node-id="qmPBa8DGFso8eUtlEzNtTZ">Origin</b>: In 1949, U.S. Air Force engineer Edward Murphy, during a rocket-sled experiment, found that the test sensors had been wired backwards — and of all the possible ways to wire them, the worst one had occurred.</p>
+      <p data-page-node-id="3HGHSx05K1aJpVMmSAt7GO"><b data-page-node-id="EosMX39xNLAlLjKm6mbAhb">It is not about "bad luck"</b> — it is a fact of probability: if something can possibly go wrong, then over enough repetitions, it will almost certainly go wrong. The universe is not singling you out; <b data-page-node-id="PMVTg4rcfdq2lR3m1KdJcH">time simply accumulates coincidence into certainty</b>.</p>
+    </div>
+
+    <div class="section-title" id="sec-form" data-page-node-id="MqAdJOo829oHz6xoSXHaaQ"><span class="sn" data-page-node-id="HwaPDxxcpySVIVRQxBDJi4">02</span><h2 data-page-node-id="Bd8DdY6fzmNjRubJ3nA0r6">How It Forms: The Division Formula at Work</h2></div>
+    <div class="crisis" id="crisis-form" data-page-node-id="w7vQVgG9fQynrmg99HYPf1">
+      <div class="head" data-page-node-id="ZIpLZ8AsH74E5Ggs0froJs">
+        <div class="year" data-page-node-id="elYcGKtLBRRFdqJ1jT1FzH"><div class="yy" data-page-node-id="EAu26BLYYQkgSUFdwn9bxa">DIVIDE</div><div class="tag" data-page-node-id="ZftpuWxHUkjX3xB9nfZlKi">FORMATION</div></div>
+        <div class="title-box" data-page-node-id="bAkqEbKQVBFEFgn4OGHHKp">
+          <h3 data-page-node-id="PRQGpQhM0eFGKUnKzgOsmH">Three Compressions Turn "Possible" into "Certain"</h3>
+          <p class="lead" data-page-node-id="U5kVT3cH2NLUfQU93pLy0G">Compress S (fault tolerance) → compress T (slack) → inflate E (efficiency). The instant fault tolerance hits zero, Murphy's Law takes hold.</p>
+        </div>
+      </div>
+      <div class="body" data-page-node-id="rO1VhwAQhaD7EN6nEDCumS">
+        <table class="dim-table" data-page-node-id="EAjz4ZpVwWk4AUqNqqXGaj">
+          <tr data-page-node-id="2a9uDAWlNgJiIXrVyOtUj1"><th data-page-node-id="R4jtqEOiVVzVcSYxtDA4Al">Dimension</th><th data-page-node-id="HovRrBf8gasngzpiuE4fRZ">Normal State</th><th data-page-node-id="imrUI0FH4cGgawXDhuH4Ae">After Compression</th></tr>
+          <tr data-page-node-id="pELCzHIsctdtt4nAVcP7PA"><td class="dim" data-page-node-id="fQARYR2QHZV0ZjaUSTI1jo">E</td><td class="fake" data-page-node-id="rVQYV3DcovDhv0lZ20gCFd"><span class="fake-tag" data-page-node-id="9JkzwKE4GCAJLo1dUr8mnd">NORMAL</span>Efficiency and gain grow in balance</td><td class="truth" data-page-node-id="4aevvcGcYo4rNKpckf5TEy"><span class="truth-tag" data-page-node-id="BqAEDdaKMCByPRiu3TKgDv">COMPRESSED</span>Speed above all, at any cost — <b data-page-node-id="gsh6D8tkQFhIv0Ho9vECPc">no checking</b></td></tr>
+          <tr data-page-node-id="ReUUH7KL9v4l2Jdb5pD7QY"><td class="dim" data-page-node-id="SJ0vl7zILBOExHOUkF5Blp">S</td><td class="fake" data-page-node-id="rWM47kVKmKuU3RA4qisCo8"><span class="fake-tag" data-page-node-id="BtfNask5O21SDFm5IOsNYj">NORMAL</span>Backups, reviews, redundancy in place</td><td class="truth" data-page-node-id="BgXbAYiZ6SxgCk4mQFzb22"><span class="truth-tag" data-page-node-id="HUcFiArCEMgBsPzagXfaw4">COMPRESSED</span>Backups cut, reviews skipped, one person doing three jobs — <b data-page-node-id="96Bc3R4KIRdEBGUUCsTTRI">fault tolerance at zero</b></td></tr>
+          <tr data-page-node-id="H3WicoJAVQud91MYrDHAT7"><td class="dim" data-page-node-id="jNuTtreBPZHzmaPcuQx5fr">T</td><td class="fake" data-page-node-id="eGmPTpBwxoCDscYzQyAeTL"><span class="fake-tag" data-page-node-id="KyHEpxettDqYd8qCuwn8U6">NORMAL</span>Buffers kept, long-term view kept</td><td class="truth" data-page-node-id="2ENXn4iJHYLDnAhOeegdye"><span class="truth-tag" data-page-node-id="pVjHLPESXHleDHuz0swutm">COMPRESSED</span>Schedules with no slack — <b data-page-node-id="FaCOHRFFAsnMdk7dqaeDqm">one mistake = total collapse</b></td></tr>
+        </table>
+        <div class="arg" data-page-node-id="3UwAnKmU3aYTrPq7xnnkE5"><span class="arg-label" data-page-node-id="HjtmAOHBJeSh1upGC1wTNG">FORMATION · THE DIVISION LAW</span><p data-page-node-id="EGw7Wd0yRTgMuykVCaoKS1">Murphy's Law is not "probability suddenly rising"; it is <b data-page-node-id="rx8nmxvPtnVbWgvg0C2qQz">the denominator being shrunk</b>. S and T are a system's shock absorbers: backups let errors roll back, slack lets errors be repaired. Once the absorbers are removed, every small slip transmits straight into outcomes — and low-probability events <b data-page-node-id="kJdhCgenfsJh9uRd39R7el">inevitably</b> surface over time. It is the epitome of "accountable only to E": the more we fear error, the bigger the error we make.</p></div>
+      </div>
+    </div>
+
+    <div class="section-title" id="sec-scenes" data-page-node-id="r0AKQBxkehLmGuXLcOeKgF"><span class="sn" data-page-node-id="Q7xV34CjQIJ1Wjg6NNpJV6">03</span><h2 data-page-node-id="NoFAUSPIBAyLjfgiAV00j6">Murphy in Daily Life: We've All Been There</h2></div>
+    <div class="scenes" data-page-node-id="WC3ONBD3aH1wx9UD7g3c1G">
+      <div class="scene" data-page-node-id="rLAEEyQXvDewL0Moq1baEx"><span class="s-tag" data-page-node-id="8PW918bDDW6eYFg42TKh2T">THE QUEUE</span><p data-page-node-id="m49VtrVlQxKa4F7dGR5nZV">You switch lines, and the one you left instantly speeds up — it only "deserves" to after you leave.</p></div>
+      <div class="scene" data-page-node-id="EcsBxj6zMepYGPeyHR0Gqw"><span class="s-tag" data-page-node-id="yjqzzVpgo4cbysmVv1zJWF">THE UMBRELLA</span><p data-page-node-id="gDwBjAomVWpzv9m5RqjTiz">It never rains when you carry one; the day you skip it, it pours — one miss makes it feel like "always."</p></div>
+      <div class="scene" data-page-node-id="9TFpZgPOXg5BGsJhzZvRYO"><span class="s-tag" data-page-node-id="CUgrjkRXhAkKdyLJkSjTTz">RUNNING LATE</span><p data-page-node-id="nFCXPL9DT7bZ4uPfMSYo3d">The more you rush, the more traffic and red lights — when slack T hits zero, any delay becomes a "disaster."</p></div>
+      <div class="scene" data-page-node-id="m3pw50Hz4NXKYPOxK9yuoP"><span class="s-tag" data-page-node-id="qKlLlpDSpY5GGTcVEojzmM">THE DEPLOY</span><p data-page-node-id="PnHyLWrlJZPgNEfGb0eqZS">The bigger the release and the tighter the deadline, the more bugs in production — the inevitable result of checking (S) compressed to the limit.</p></div>
+    </div>
+
+    <div class="section-title" id="sec-books" data-page-node-id="yCqgGTDqTHb0NGfJZmcVBI"><span class="sn" data-page-node-id="xHGSOVFon683u8fGn5Pnnf">04</span><h2 data-page-node-id="5mgJYeXTKWTn6VlgzMmsJO">What the Books Say</h2></div>
+    <div class="books" data-page-node-id="k5LGwCaGx8ED7QI3gngAG8">
+      <div class="book" data-page-node-id="DZQ9kEzABg0YG92vTvy9jU"><div class="b-name" data-page-node-id="mErDguA5MDkXq3OPNLy0nP">The Black Swan</div><div class="b-author" data-page-node-id="bxpiO1JGHvhKv5ZAEnr9ED">Nassim Taleb</div><p data-page-node-id="1VQU15I3Evoum5FzQf3zbF">Extreme events are more common than we imagine. Murphy's Law is the everyday version of the black swan: given enough time, low-probability events <b data-page-node-id="XtWcM0gzUaaY2P7avDVfCS">will</b> occur — so prepare redundancy rather than pray it never comes.</p></div>
+      <div class="book" data-page-node-id="Dk6bZdgWEQGp1dEHvlGcPv"><div class="b-name" data-page-node-id="DVrHsV6DV910L1SGhrH9rp">Antifragile</div><div class="b-author" data-page-node-id="Gx5HjZvHwarPq3hdL4j5pi">Nassim Taleb</div><p data-page-node-id="F8kDYid61oVsFA4w5bTSvs">The goal is not "never make a mistake" but <b data-page-node-id="esPvSyclFwCxaSB96VAtXu">"not be hurt by mistakes."</b> Turn errors into learning material and volatility into evolutionary pressure — this is the very logic of the multiplication formula.</p></div>
+      <div class="book" data-page-node-id="bLGGioptmJAWYdVvInObHi"><div class="b-name" data-page-node-id="oHVs402CTDa929d2I8FQqN">The Checklist Manifesto</div><div class="b-author" data-page-node-id="34eNSp2cv3RMSINrUj2Cpb">Atul Gawande</div><p data-page-node-id="ATVvAVgJJXOArbWcpFF3Fs">Even doctors forget steps. After Gawande introduced an intubation checklist in the ICU, infection rates fell about <b data-page-node-id="omSMoOu98hCSdM6t7AeV4R">66%</b> — one checklist is a shock absorber restored to fault tolerance (S).</p></div>
+    </div>
+
+    <div class="section-title" id="sec-fix" data-page-node-id="mVJvsl1NL39KfBgzcQk2W9"><span class="sn" data-page-node-id="89IoNGOGVXbRGyCmbBCi2p">05</span><h2 data-page-node-id="4TNHdhoJpBl2eYuuYsJaa7">How to Break It: Three Paths of the Multiplication Formula</h2></div>
+    <div class="crisis" id="crisis-fix" data-page-node-id="nNJRguLihD3XLWMH5f15rG">
+      <div class="head" data-page-node-id="ESwqMilQWvv2c9akfXcbeV">
+        <div class="year" data-page-node-id="5EielCM9TqBAEsalY7XJKV"><div class="yy" data-page-node-id="EtJdgp810rlG2ST7xItaoF">MULTIPLY</div><div class="tag" data-page-node-id="gypHmfFx4qFMA83clM0Rcb">THE CURE</div></div>
+        <div class="title-box" data-page-node-id="bW8AHGbMEV6WOqrhKIFyAd">
+          <h3 data-page-node-id="5N885aRjda4iF5uRMXPAUR">Fault Tolerance, Slack, and Learning — Make Errors Non-Fatal</h3>
+          <p class="lead" data-page-node-id="RlQ5QdBcNywSiTytk28Tgk">Murphy's Law cannot be eliminated, but it can be designed around: E must be real, S must be thick, T must be long.</p>
+        </div>
+      </div>
+      <div class="body" data-page-node-id="zhkvyVqUzjBr0sQs1HyrcT">
+        <div class="fix" data-page-node-id="0CfapyFQXDOtiXT2vLCEbO"><span class="fix-label" data-page-node-id="g2rfRItwFFJAulmAq3qQaf">REPAIR S · PUT FAULT TOLERANCE BACK</span><ul data-page-node-id="evnASC3c2ApVuHO2mxO7Us">
+          <li data-page-node-id="PsBKEzOJMHQAbIioLwgF1P"><b data-page-node-id="OxlzeR0gIVoW4SP9UUwvCM">Checklists</b>: surgery checklists, pre-flight checks, deploy checklists — turn "relying on memory" into "relying on process"</li>
+          <li data-page-node-id="6vnK2em2YCYstJya753aLb"><b data-page-node-id="d2Wh2yh7yDy1ZJ72fSTsgr">Backups</b>: the 3-2-1 rule for important files, two-person review for critical roles, a Plan B for every presentation</li>
+          <li data-page-node-id="6d8xYp1U52cl1Zxk5V5oyv"><b data-page-node-id="oFZZHKdqxRFmhGRVLEBJ8L">Redundancy</b>: keep a mechanism that "catches you even when you fall," so errors can roll back</li>
+        </ul></div>
+        <div class="fix" data-page-node-id="vH7Tn4jI9rvRXKD4udtA7r"><span class="fix-label" data-page-node-id="L2TqyEbFAEXVzuFYiNv9PW">REPAIR T · LEAVE ROOM FOR SLACK</span><ul data-page-node-id="lTZ4HXsaDA6hXnAcZcTK8L">
+          <li data-page-node-id="5ncRs4qKbeb6cc4EUGO0Ne"><b data-page-node-id="2CVtJMgPDR5LFCiYcp2GEy">Schedule buffers</b>: add 15-20% slack to project timelines, treating "surprise" as a fixed cost rather than an exception</li>
+          <li data-page-node-id="n019MSouOaaWEUzj5r7WPA"><b data-page-node-id="nFKgeh3up4OCdheZNRMwgg">Head start</b>: arrive at the airport 2 hours early, show up early for big meetings — hedge uncertainty with time</li>
+          <li data-page-node-id="QoQbBsk529jcggpEkXWuXc"><b data-page-node-id="a3MqlFWUbUAg8XTc8Q5tUS">Long-term view</b>: swap "will this go wrong?" for "can I survive it wrong?" — from one-shot gambles to compounding gains</li>
+        </ul></div>
+        <div class="fix" data-page-node-id="oHGGNmxtzESoiKwZyHWfMi"><span class="fix-label" data-page-node-id="Ehc7yvJhmGHUAirOKkfVz7">REPAIR E · RETHINK WHAT EFFICIENCY MEANS</span><ul data-page-node-id="WaPtgRuJV5yDdrWEw1gcSd">
+          <li data-page-node-id="ctMBgYmGHgP1QscIMXSwhu"><b data-page-node-id="1CjRQoIwpVS2uZHcZiM15x">Slow is smooth, smooth is fast</b>: think before acting, get it right the first time — rework costs far more than the "saved" checking time</li>
+          <li data-page-node-id="oxHBbMT6tPjRGeaxr8xCiv"><b data-page-node-id="Dspo2fJw6UwzFE2gkd2vVK">A culture of tolerance</b>: allow small mistakes, punish concealment — turn errors into "transparent learning points"</li>
+          <li data-page-node-id="7QiQcZJHPpsnidFBkHfTEV"><b data-page-node-id="L0tzMx6ye82p7uWVng44Dg">Antifragility</b>: let the system profit from volatility (Antifragile) — each mistake makes you a bit steadier</li>
+        </ul></div>
+        <div class="twin" data-page-node-id="XlX8Nyrg8igdoI4FC5uIcQ"><span class="twin-label" data-page-node-id="G64XwEcatNeasnsEUEjZ1M">IN ONE SENTENCE</span><p data-page-node-id="3FqALVlSE9XjPolYzF9gEo"><b data-page-node-id="IeYtGOJJmOIIZ8iK4Dgu1z">Murphy's Law is not fate — it is a mirror of design.</b> It shows how much fault tolerance and slack we have compressed away. Start leaving room in the system, and it starts to lose its grip.</p></div>
+      </div>
+    </div>
+
+    <div class="section-title" id="sec-insight" data-page-node-id="Bxrt97KJjCt7GERdMdH34j"><span class="sn" data-page-node-id="a45ZmuLWLt7DOc70mdJmSD">06</span><h2 data-page-node-id="yDhuqiwJBJFTpf7ROxHAvg">The Twin-Blossom Lessons</h2></div>
+    <div class="overview" data-page-node-id="fmaso7utuZvPTNu8paTqIM">
+      <div class="overview-wrap" data-page-node-id="0IEGnh3xzxwtLOGlxVSKac">
+      <table data-page-node-id="kIRZVKGDqSKAY3osEt9vBQ">
+        <tr data-page-node-id="Oi2eBxVeO0BNovebNpLoDz"><th data-page-node-id="pConoWBetuErfPvBfZk42J">Lens</th><th data-page-node-id="GPANYTjPl0z1oN9LXmbEDR">Lesson</th></tr>
+        <tr data-page-node-id="sT6ueeUiSM3SUH9D8sBgBu"><td data-page-node-id="XsL4rDvUqy4N2RB897rfWx">Wealth</td><td data-page-node-id="ypKzlW2nO796VbqoAfN6Nk">Don't trade "robustness" for "efficiency" — time saved by cutting checks is repaid double in rework.</td></tr>
+        <tr data-page-node-id="Z9OTyxny0yTfIShTsqHDmX"><td data-page-node-id="AD3V7OQiLrXnV0TQzD0Oid">Wellbeing</td><td data-page-node-id="kvmvE9C8ZNsUk7s80z4mRu">When something fails, see the person first, fix the process second. A culture of tolerance is the foundation of trust.</td></tr>
+        <tr data-page-node-id="T9g7GpBOQIf1Ot7nFEwMzc"><td data-page-node-id="AjFJi4atv9652X7N5hCofl">Twin-Blossom</td><td data-page-node-id="spSk1lvA0STb3OpIdWaF3m">Leave slack for work (T), leave buffer for relationships (S), leave room to grow — a life where all three exceed 1 can withstand Murphy's Law.</td></tr>
+      </table>
+      </div>
+    </div>
+    <div class="closing" data-page-node-id="WWN0HGmcxFeijSkuaquiPu">
+      <p data-page-node-id="66cKzhMC5OUiBmrs6D8Ka2"><b data-page-node-id="wYXnG59bnwVOMPyANQnNgB">Whatever can go wrong will go wrong — but the price of going wrong is decided by the system you design.</b><br data-page-node-id="krkZxAnZeDrKBybnQ0tnSV"/>Instead of praying for luck, fit your life with shock absorbers: one backup, one checklist, a little slack.<br data-page-node-id="y0pQ6IPHlcsZa6l4CWRu13"/><b data-page-node-id="DAlNCwHGdaFW2fGx3Q6Tsj">When S and T run thick enough, Murphy's Law becomes a sigh in daily life — not a blow.</b></p>
+    </div>
+
+    <div class="section-title" id="sec-faq" data-page-node-id="weXnAb6iRhvzdoXz71WICu"><span class="sn" data-page-node-id="1PFaSLGHcenuoHMgGGiyp0">07</span><h2 data-page-node-id="77aQLk7qogQ6FGGh99IvpQ">Frequently Asked Questions</h2></div>
+    <div class="faq" data-page-node-id="KMkV7ob9D6QetGBAkXTt7d">
+      <div class="faq-item" data-page-node-id="bHfoqWjZqi6jGSM9SqXRNu">
+        <p class="q" data-page-node-id="RidDqcDEK7GSnruXAeVyUh">Q: Is Murphy's Law superstition?</p>
+        <p class="a" data-page-node-id="10HAEKt2SQRfiYZUFjJepp">A: No. It is a law of probability and system design: if error is possible, enough repetitions make it inevitable. Its reminder is not "don't try" — it is "leave room."</p>
+      </div>
+      <div class="faq-item" data-page-node-id="h57zxuku0k7bhsb6ZDGHID">
+        <p class="q" data-page-node-id="nUgxiBO0Z78eERdy1mTb07">Q: Why does worrying about error make error more likely?</p>
+        <p class="a" data-page-node-id="2TSvi9L69zVMBtBrgpM1R2">A: Excessive worry compresses judgment and slack (T), making us act hastily and skip checks (S) — precisely the conditions that trigger Murphy's Law.</p>
+      </div>
+      <div class="faq-item" data-page-node-id="BeEY3GIwGZyELYwxzat3hg">
+        <p class="q" data-page-node-id="22CSKshkipIhGkUaJiN5WC">Q: How can ordinary people use this formula?</p>
+        <p class="a" data-page-node-id="qnycXphCYyHkUlDHzr5nCG">A: Use checklists for small things (S), leave buffers for big things (T), and review before moving on after mistakes — three habits that turn "always breaking" into "breaking without panic."</p>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<div class="foot" data-page-node-id="JotQcV7FvEYEHAW7qiq3Fe">
+  <div class="brand-line" data-page-node-id="aEqjEYCwOPf4FISQyVMkkG">∞ Econ-Sentiment Twin Think Tank · 财情双生智库</div>
+  Adapted from "The Law of Value Conservation for Wealth–Wellbeing Multiplication" · Content complies with applicable advertising-law requirements
+</div>
+
+<button id="toTop" title="Back to top" data-page-node-id="ZZ7ELQgTvBf4ACljNCCKD0">↑</button>
+<div class="doc-nav" data-page-node-id="Ewg0jnBrlLCB0oWs7pF1hh">
+  <a class="doc-nav-link" href="../library.html" data-page-node-id="pLYkSExA9mDGTeeKh9k9fy">← Back to Library</a>
+  <a class="doc-nav-link" href="../index.en.html" data-page-node-id="2b1RUTqmEoeb8wA1KRcr0k">English Home</a>
+</div>
+
+
+<script>
+  const bar = document.getElementById('progress');
+  const tocLinks = [...document.querySelectorAll('.toc a')];
+  const targets = tocLinks
+    .map(a => document.getElementById(a.getAttribute('href').slice(1)))
+    .filter(Boolean);
+
+  function updateToc() {
+    let cur = targets[0];
+    for (const el of targets) {
+      if (el.getBoundingClientRect().top <= 120) cur = el;
+    }
+    tocLinks.forEach(a => {
+      a.classList.toggle('active',
+        a.getAttribute('href') === '#' + cur.id);
+    });
+  }
+
+  window.addEventListener('scroll', () => {
+    const h = document.documentElement;
+    const p = h.scrollTop / (h.scrollHeight - h.clientHeight) * 100;
+    bar.style.width = p + '%';
+    document.getElementById('toTop').classList.toggle('show', h.scrollTop > 400);
+    updateToc();
+  }, { passive: true });
+  updateToc();
+
+  document.getElementById('toTop').addEventListener('click', () =>
+    window.scrollTo({ top: 0, behavior: 'smooth' }));
+</script>
+
+<script src="../assets/footer.js"></script>
+</body>
+</html>

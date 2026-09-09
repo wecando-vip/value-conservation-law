@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>قانون باركنسون بقانون حفظ القيمة Y=E×S×T</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #faf9f6; --card: #ffffff;
+    --ink: #22272e; --ink-soft: #5b6472; --line: #e6e4dd;
+    --navy: #16324f; --navy-2: #2b5f8a;
+    --gold: #a67c2e; --gold-soft: #f3ead6; --blue-soft: #eef3f8;
+    --green: #2d6a4f; --green-soft: #eaf3e6; --red-soft: #f9ecec;
+    --radius: 12px;
+    --shadow: 0 1px 2px rgba(20,30,40,.05), 0 6px 20px rgba(20,30,40,.05);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font-family: "Alibaba PuHuiTi 2.0","Source Han Sans SC","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+    line-height: 1.9; font-size: 16.5px;
+  }
+  ::selection { background: rgba(166,124,46,.22); }
+  #progress { position: fixed; top: 0; left: 0; height: 2.5px; width: 0; z-index: 1200; background: linear-gradient(90deg, var(--gold), var(--navy-2)); }
+
+  .topbar { position: sticky; top: 0; z-index: 1000; background: rgba(250,249,246,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  .topbar-inner { max-width: 1080px; margin: 0 auto; padding: 10px 28px; display: flex; align-items: center; gap: 12px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--navy); font-size: 15px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .brand .dot { width: 26px; height: 26px; border-radius: 7px; background: linear-gradient(135deg, var(--navy), var(--navy-2)); display: grid; place-items: center; color: #fff; font-size: 13px; }
+  .topbar .meta { margin-left: auto; display: flex; gap: 8px; }
+  .pill { font-size: 12px; padding: 3px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-soft); background: #fff; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .pill.gold { color: var(--gold); border-color: #e2cfa3; background: var(--gold-soft); }
+
+  .hero { text-align: center; padding: 56px 24px 48px;
+    background: radial-gradient(900px 420px at 15% -20%, rgba(43,95,138,.08), transparent 65%),
+                radial-gradient(700px 380px at 88% 0%, rgba(166,124,46,.10), transparent 60%),
+                linear-gradient(180deg, #ffffff 0%, var(--paper) 100%);
+    border-bottom: 1px solid var(--line); }
+  .hero .kicker { display: inline-block; font-size: 13px; letter-spacing: 4px; color: var(--gold); margin-bottom: 16px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .hero h1 { margin: 0 auto 14px; max-width: 820px; font-size: clamp(26px, 4.2vw, 40px); line-height: 1.4; font-weight: 800; color: var(--navy); letter-spacing: 1px; }
+  .hero h1 .hl {
+    position: relative; color: var(--gold);
+    background: linear-gradient(transparent 62%, rgba(166,124,46,.22) 62%);
+    padding: 0 4px; border-radius: 4px;
+  }
+  .hero .hl-sub {
+    display: inline-block; margin: 0 0 14px; font-size: 14px;
+    color: var(--ink-soft); letter-spacing: 2px;
+    font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif;
+    border: 1px solid #e2cfa3; background: var(--gold-soft);
+    padding: 3px 14px; border-radius: 999px;
+  }
+  .hero .divider { width: 64px; height: 3px; margin: 0 auto 16px; background: linear-gradient(90deg, var(--gold), transparent); }
+  .hero .sub { color: var(--ink-soft); font-size: 16.5px; margin: 0 auto 24px; max-width: 680px; }
+  .hero .chips { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+  .hero .chip { font-size: 13.5px; color: var(--navy); background: #fff; border: 1px solid #d8d4c8; padding: 6px 18px; border-radius: 999px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; box-shadow: 0 1px 3px rgba(20,30,40,.06); }
+  .hero .chip b { color: var(--gold); font-weight: 700; }
+
+  .layout { max-width: 1080px; margin: 0 auto; padding: 36px 28px 20px; display: grid; grid-template-columns: 228px minmax(0,1fr); gap: 34px; align-items: start; }
+  .content { min-width: 0; }
+  .content [id] { scroll-margin-top: 84px; }
+
+  .toc-wrap { position: sticky; top: 74px; }
+  .toc { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px 14px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .toc .toc-title { font-size: 12.5px; letter-spacing: 2px; color: var(--gold); margin: 0 0 12px; font-weight: 700; }
+  .toc ul { list-style: none; margin: 0; padding: 0; }
+  .toc li { margin: 1px 0; }
+  .toc a { display: block; padding: 6px 10px; border-radius: 6px; color: var(--ink); text-decoration: none; font-size: 13.5px; border-left: 2px solid transparent; transition: background .15s, color .15s; }
+  .toc a:hover { background: var(--blue-soft); color: var(--navy); }
+  .toc a.active { background: var(--blue-soft); color: var(--navy); border-left-color: var(--navy); font-weight: 700; }
+  .toc ul ul { margin: 2px 0 4px 12px; }
+  .toc ul ul a { font-size: 12.5px; color: var(--ink-soft); padding: 4px 10px; }
+
+  .answer-card { background: linear-gradient(180deg, #fffdf7, #fbf7ee); border: 1px solid #ece2c8; border-radius: var(--radius); padding: 26px 30px; margin-bottom: 36px; box-shadow: var(--shadow); }
+  .answer-card .label { display: inline-block; font-size: 12px; letter-spacing: 2px; color: var(--gold); font-weight: 700; margin-bottom: 10px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .answer-card p { margin: 0 0 10px; }
+  .answer-card p:last-child { margin-bottom: 0; }
+  .answer-card strong { color: var(--navy); }
+
+  .formula-box { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 36px; }
+  .formula-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; box-shadow: var(--shadow); }
+  .formula-card .f-label { font-size: 12.5px; font-weight: 700; letter-spacing: 1.5px; margin-bottom: 10px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .formula-card.mul .f-label { color: var(--green); }
+  .formula-card.div .f-label { color: #a32d2d; }
+  .formula { font-size: 19px; text-align: center; color: var(--navy); font-weight: 700; letter-spacing: 1px; margin: 6px 0 10px; font-family: "Alibaba PuHuiTi 2.0", Georgia, "Times New Roman", serif; }
+  .formula .var { color: var(--gold); }
+  .formula-card .f-note { font-size: 13.5px; color: var(--ink-soft); margin: 0; }
+  .formula-card .f-note b { color: var(--ink); }
+  .formula-card .f-note + .f-note { margin-top: 8px; }
+
+  .section-title { display: flex; align-items: center; gap: 14px; margin: 44px 0 22px; }
+  .section-title .sn { width: 34px; height: 34px; border-radius: 9px; background: linear-gradient(135deg, var(--navy), var(--navy-2)); color: #fff; display: grid; place-items: center; font-size: 14px; font-weight: 700; font-family: Georgia, serif; flex: none; }
+  .section-title h2 { margin: 0; font-size: 23px; color: var(--navy); font-weight: 800; letter-spacing: 1px; }
+
+  .what-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 26px; box-shadow: var(--shadow); }
+  .what-card .quote { font-size: 18px; color: var(--navy); font-weight: 700; text-align: center; margin: 6px 0 16px; font-family: Georgia, "Times New Roman", serif; }
+  .what-card .quote span { color: var(--gold); }
+  .what-card p { margin: 0 0 10px; font-size: 14.5px; }
+  .what-card p:last-child { margin-bottom: 0; }
+  .what-card b { color: var(--navy); }
+
+  .crisis { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin-bottom: 18px; box-shadow: var(--shadow); }
+  .crisis .head { display: grid; grid-template-columns: 108px 1fr; gap: 0; background: linear-gradient(160deg, var(--navy), var(--navy-2)); color: #fff; }
+  .crisis .year { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 16px 8px; text-align: center; border-right: 1px solid rgba(255,255,255,.14); }
+  .crisis .year .yy { font-size: 16px; font-weight: 800; font-family: Georgia, serif; letter-spacing: 1px; }
+  .crisis .year .tag { font-size: 11px; margin-top: 5px; opacity: .85; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; letter-spacing: 2px; }
+  .crisis .title-box { display: flex; flex-direction: column; justify-content: center; padding: 14px 22px; }
+  .crisis .title-box h3 { margin: 0 0 4px; font-size: 18px; font-weight: 800; color: #fff; }
+  .crisis .title-box .lead { font-size: 13.5px; margin: 0; color: rgba(255,255,255,.82); line-height: 1.6; }
+  .crisis .body { padding: 20px 26px; }
+
+  .dim-table { width: 100%; border-collapse: collapse; margin-bottom: 14px; font-size: 13.5px; }
+  .dim-table th { background: var(--blue-soft); color: var(--navy); font-weight: 700; text-align: left; padding: 8px 12px; font-size: 13px; }
+  .dim-table th:first-child { border-radius: 8px 0 0 0; }
+  .dim-table th:last-child { border-radius: 0 8px 0 0; }
+  .dim-table td { padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+  .dim-table tr:last-child td { border-bottom: none; }
+  .dim-table td.dim { font-weight: 700; color: var(--navy); width: 74px; white-space: nowrap; }
+  .dim-table td.fake { color: var(--ink-soft); width: 38%; }
+  .dim-table td.truth { color: var(--ink); }
+  .dim-table td.truth b { color: #a32d2d; }
+  .dim-table .fake-tag, .dim-table .truth-tag { font-size: 11px; font-weight: 700; margin-right: 6px; }
+  .dim-table .fake-tag { color: #a32d2d; }
+  .dim-table .truth-tag { color: var(--green); }
+
+  .arg { background: var(--gold-soft); border-left: 3px solid var(--gold); border-radius: 0 10px 10px 0; padding: 14px 18px; margin-bottom: 14px; font-size: 14.5px; }
+  .arg .arg-label { display: block; font-size: 12px; font-weight: 700; color: var(--gold); letter-spacing: 1.5px; margin-bottom: 6px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .arg p { margin: 0; }
+  .arg p + p { margin-top: 8px; }
+
+  .fix { background: var(--green-soft); border-left: 3px solid var(--green); border-radius: 0 10px 10px 0; padding: 14px 18px; margin-bottom: 14px; font-size: 14.5px; }
+  .fix .fix-label { display: block; font-size: 12px; font-weight: 700; color: var(--green); letter-spacing: 1.5px; margin-bottom: 6px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .fix ul { margin: 0; padding-left: 20px; }
+  .fix li { margin: 4px 0; }
+
+  .twin { background: linear-gradient(180deg, #f4f8f6, #eef3f0); border: 1px solid #d3e3d6; border-radius: var(--radius); padding: 14px 18px; font-size: 14.5px; }
+  .twin .twin-label { display: block; font-size: 12px; font-weight: 700; color: var(--navy); letter-spacing: 1.5px; margin-bottom: 6px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .twin p { margin: 0; }
+
+  .scenes { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px; }
+  .scene { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 18px; box-shadow: var(--shadow); }
+  .scene .s-tag { display: inline-block; font-size: 11.5px; font-weight: 700; color: var(--gold); letter-spacing: 1px; margin-bottom: 5px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .scene p { margin: 0; font-size: 14px; }
+
+  .books { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+  .book { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; box-shadow: var(--shadow); }
+  .book .b-name { font-size: 15px; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+  .book .b-author { font-size: 12px; color: var(--gold); margin-bottom: 8px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .book p { margin: 0; font-size: 13.5px; line-height: 1.75; }
+
+  .overview { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 24px; margin-bottom: 18px; box-shadow: var(--shadow); }
+  .overview table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .overview th { background: var(--blue-soft); color: var(--navy); font-weight: 700; text-align: left; padding: 8px 10px; }
+  .overview td { padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.65; }
+  .overview tr:last-child td { border-bottom: none; }
+  .overview th:first-child, .overview td:first-child { white-space: nowrap; font-weight: 700; color: var(--navy); }
+  .overview-wrap { overflow-x: auto; }
+
+  .closing { background: linear-gradient(160deg, var(--navy), var(--navy-2)); border-radius: var(--radius); padding: 28px 32px; color: #fff; margin: 20px 0 0; text-align: center; }
+  .closing p { margin: 0; font-size: 16.5px; line-height: 1.9; }
+  .closing b { color: #e8d5a8; }
+
+  .faq { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 28px; box-shadow: var(--shadow); }
+  .faq h3 { margin: 0 0 14px; font-size: 17px; color: var(--navy); }
+  .faq-item { padding: 12px 0; border-bottom: 1px dashed var(--line); }
+  .faq-item:last-child { border-bottom: none; }
+  .faq-item .q { font-weight: 700; color: var(--navy); margin: 0 0 6px; font-size: 15px; }
+  .faq-item .a { margin: 0; font-size: 14.5px; color: var(--ink-soft); }
+
+  .foot { border-top: 1px solid var(--line); text-align: center; padding: 26px 20px 40px; color: var(--ink-soft); font-size: 13.5px; background: #fff; }
+  .foot .brand-line { color: var(--navy); font-weight: 700; margin-bottom: 6px; }
+
+  #toTop { position: fixed; right: 24px; bottom: 24px; width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line); background: #fff; color: var(--navy); font-size: 17px; cursor: pointer; box-shadow: var(--shadow); opacity: 0; pointer-events: none; transition: opacity .25s; }
+  #toTop.show { opacity: 1; pointer-events: auto; }
+
+  @media (max-width: 860px) {
+    .layout { grid-template-columns: 1fr; }
+    .toc-wrap { display: none; }
+    .books, .scenes { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 760px) {
+    .formula-box { grid-template-columns: 1fr; }
+    .crisis .head { grid-template-columns: 1fr; }
+    .crisis .year { flex-direction: row; gap: 12px; padding: 10px; border-right: none; border-bottom: 1px solid rgba(255,255,255,.14); }
+    .layout { padding: 24px 16px 10px; }
+    .answer-card, .faq, .overview { padding: 18px; }
+  }
+
+  /* 返回文库导航 */
+  .doc-nav {
+    max-width: 960px; margin: 24px auto 0; padding: 14px 20px;
+    display: flex; gap: 12px; flex-wrap: wrap; justify-content: center;
+    background: var(--blue-soft, #eef3f8); border: 1px solid var(--line, #e6e4dd);
+    border-radius: 10px;
+  }
+  .doc-nav-link {
+    display: inline-block; padding: 6px 18px; border-radius: 999px;
+    font-size: 14px; font-weight: 700; text-decoration: none;
+    color: var(--navy, #16324f); background: #fff;
+    border: 1px solid var(--line, #e6e4dd);
+    transition: all .2s ease;
+  }
+  .doc-nav-link:hover { background: var(--navy, #16324f); color: #fff; text-decoration: none; }
+
+  /* === 价值守恒定律 · 概念解释（统一注入）=== */
+  
+  
+  
+  
+  
+  @media (max-width:640px){}
+
+
+
+.law-block{max-width:1080px;margin:26px auto 0;display:flex;flex-direction:column;gap:12px;box-sizing:border-box;}
+.law-card{padding:14px 22px 14px 24px;border:1px solid var(--line,#e6e4dd);border-radius:10px;line-height:1.85;}
+.law-card-label{font-weight:800;font-size:14px;letter-spacing:1px;margin-bottom:8px;display:inline-block;padding:2px 10px;border-radius:4px;}
+.law-card p{margin:0;font-size:15px;line-height:1.9;color:var(--ink,#22272e);}
+.law-card p .ctx{margin-top:6px;display:block;padding:4px 12px;border-radius:4px;font-size:13.5px;line-height:1.7;color:#5c6068;}
+.law-card-concept{background:linear-gradient(135deg,#fbf6e8,#ffffff);border-left:4px solid var(--gold,#a67c2e);}
+.law-card-concept .law-card-label{background:rgba(166,124,46,.12);color:var(--gold,#a67c2e);}
+.law-card-concept .ctx{background:rgba(166,124,46,.08);border-left:3px solid var(--gold,#a67c2e);}
+.law-card-macro{background:linear-gradient(135deg,#eef4fb,#ffffff);border-left:4px solid #2a5a8f;}
+.law-card-macro .law-card-label{background:rgba(42,90,143,.12);color:#2a5a8f;}
+.law-card-macro .ctx{background:rgba(42,90,143,.08);border-left:3px solid #2a5a8f;}
+.law-card-micro{background:linear-gradient(135deg,#ecf3ed,#ffffff);border-left:4px solid #3f7a4a;}
+.law-card-micro .law-card-label{background:rgba(63,122,74,.12);color:#3f7a4a;}
+.law-card-micro .ctx{background:rgba(63,122,74,.08);border-left:3px solid #3f7a4a;}
+</style>
+<style>
+  html[dir="rtl"] body, html[dir="rtl"] .brand, html[dir="rtl"] .pill,
+  html[dir="rtl"] .chip, html[dir="rtl"] .toc,
+  html[dir="rtl"] .faq, html[dir="rtl"] .overview, html[dir="rtl"] .laws,
+  html[dir="rtl"] .hero .kicker, html[dir="rtl"] .foot {
+    font-family: "Cairo", "Noto Naskh Arabic", "Segoe UI", Tahoma, sans-serif;
+  }
+  html[dir="rtl"] body { direction: rtl; text-align: right; line-height: 2.05; }
+  html[dir="rtl"] .hero .kicker, html[dir="rtl"] .hero h1, html[dir="rtl"] .hero .sub,
+  html[dir="rtl"] .section-title, html[dir="rtl"] .closing, html[dir="rtl"] .law,
+  html[dir="rtl"] .role, html[dir="rtl"] .brand-line, html[dir="rtl"] .foot {
+    text-align: right;
+  }
+  html[dir="rtl"] .toc a { border-right: 2px solid transparent; border-left: none; }
+  html[dir="rtl"] .toc a:hover, html[dir="rtl"] .toc a.active { border-right-color: var(--gold); }
+  html[dir="rtl"] .formula-box, html[dir="rtl"] .roles { direction: rtl; }
+  html[dir="rtl"] .section-title h2 { letter-spacing: 0; }
+  html[dir="rtl"] .foot .doc-nav { text-align: center; }
+</style>
+</head>
+<body>
+<div id="progress"></div>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><span class="dot">∞</span>قانون حفظ القيمة · فكُّ رموز القوانين</div>
+    <div class="meta">
+      <span class="pill gold">معهد التوأمة الاقتصادية-العاطفية</span>
+      <span class="pill">قانون باركنسون بصيغة واحدة</span>
+    </div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="kicker">قانون باركنسون × حفظ القيمة</div>
+  <h1>قانون باركنسون <span class="hl">تفسيره بصيغة واحدة</span></h1>
+  <p class="hl-sub">أحد القوانين الغربية الثلاثة الكبرى في القرن العشرين</p>
+  <div class="divider"></div>
+  <p class="sub">«يتمدّد العملُ ليملأ كلَّ الوقت المتاح لإنجازه.» — ليس هذا تسويفًا، بل هو فشل القيمة الزمنية في قانون حفظ القيمة. متى فهمتَ Y = E × S × T، فهمتَ كيف يتكوّن هذا القانون — وكيف تتجاوزه.</p>
+  <div class="chips">
+    <span class="chip">القيمة الاقتصادية <b>E</b></span>
+    <span class="chip">القيمة الاجتماعية <b>S</b></span>
+    <span class="chip">القيمة الزمنية <b>T</b></span>
+    <span class="chip">حدود الزمن <b>×</b></span>
+  </div>
+</header>
+
+<div class="law-block">
+  <div class="law-card law-card-concept">
+    <div class="law-card-label">قانون حفظ القيمة</div>
+    <p>وكما يسري قانون حفظ الطاقة في الطبيعة، فإنّه من المنظور الكلّي للاقتصاد والمجتمع والشعب، <b>القيمة الاقتصادية والقيمة الاجتماعية والقيمة الزمنية</b> لا تُخلَق من العدم ولا تختفي إلى العدم؛ فهي لا تتحوّل إلا من شكل إلى شكل آخر، أو تنتقل من كيانٍ إلى كيانٍ آخر، بينما <b>يظلّ مجموع القيمة ثابتًا</b>.</p>
+  </div>
+  <div class="law-card law-card-macro">
+    <div class="law-card-label">الصيغة الجوهرية · الكلي</div>
+    <p><b>كليًا:</b> Y = E × S × T = <b>القيمة الاقتصادية × القيمة الاجتماعية × القيمة الزمنية = مجموع القيمة الاقتصادية-الاجتماعية</b> <span class="ctx">(في هذا المقال: E = إنتاج الوحدة الواحدة؛ S = معايير التسليم: القبول · القيمة؛ T = حدود الزمن: المواعيد النهائية · التركيز)</span></p>
+  </div>
+  <div class="law-card law-card-micro">
+    <div class="law-card-label">الصيغة الجوهرية · الجزئي</div>
+    <p><b>جزئيًا:</b> y = f(m,h,t) = f(m) × f(h) × f(t) = <b>f(m)القيمة النقدية × f(h)تجربة السعادة × f(t)القيمة الزمنية</b> <span class="ctx">(في هذا المقال: m = الإنتاج والأداء؛ h = معايير التسليم والشعور بالقيمة؛ t = حدود الزمن وتراكم التركيز)</span></p>
+  </div>
+</div>
+
+<div class="layout">
+  <aside class="toc-wrap">
+    <nav class="toc">
+      <p class="toc-title">الفهرس</p>
+      <ul>
+        <li><a href="#sec-answer">الخلاصة في جملة واحدة</a></li>
+        <li><a href="#sec-formula">فهمه بصيغة واحدة</a></li>
+        <li><a href="#sec-what">ما هو قانون باركنسون؟</a></li>
+        <li><a href="#sec-form">كيف يتكوّن: فشل الزمن</a></li>
+        <li><a href="#sec-scenes">باركنسون في حياتنا اليومية</a></li>
+        <li><a href="#sec-books">ما تقوله الكتب</a></li>
+        <li><a href="#sec-fix">كيف تتجاوزه: الضرب</a></li>
+        <li><a href="#sec-insight">دروس التوأمة</a></li>
+        <li><a href="#sec-faq">أسئلة شائعة FAQ</a></li>
+      </ul>
+    </nav>
+  </aside>
+  <main class="content">
+
+    <div class="answer-card" id="sec-answer">
+      <span class="label">الإجابة أولًا · في جملة واحدة</span>
+      <p><strong>قانون باركنسون في جوهره فشلُ القيمة الزمنية T</strong>: حين لا يكون للزمن حدود، يستعيض الناس بـ«ملء الساعات» عن «إنجاز العمل جيدًا»، فيُخفَّف إنتاج الوحدة (E)، ويتآكل مجموع القيمة Y بهدوء — كلّما بدوت مشغولًا أكثر، كنت فارغًا أكثر.</p>
+      <p><strong>لا علاجَ إلا واحدًا — امنح الزمن «حدودًا ضربية»</strong>: أحكم قبضتك على T بالمواعيد النهائية، وعاير E بمعايير التسليم. اللحظة التي يعود فيها الزمن من «حشوٍ» إلى «مقياس»، يفقد قانون باركنسون سلطته.</p>
+    </div>
+
+    <div class="formula-box" id="sec-formula">
+      <div class="formula-card mul">
+        <div class="f-label">قانون الضرب · الاستخدام الصحيح للزمن</div>
+        <div class="formula">Y = E <span class="var">×</span> S <span class="var">×</span> T</div>
+        <p class="f-note"><b>E</b> إنتاج الوحدة · <b>S</b> معايير التسليم (قبول · قيمة) · <b>T</b> حدود الزمن (مواعيد نهائية · تركيز)</p>
+        <p class="f-note">إذا تجاوزت الثلاثة الواحد، تتضاعف القيمة؛ <b>وحدودية T هي وحدها ما يجعل E حقيقيًّا</b> — الزمن مقياسٌ، لا وعاء.</p>
+      </div>
+      <div class="formula-card div">
+        <div class="f-label">قانون القسمة · مولد باركنسون</div>
+        <div class="formula">E = Y / (S <span class="var">×</span> T)</div>
+        <p class="f-note">حين <b>تغيب معايير التسليم (S)</b> ولا يكون للزمن حدود، يمتدّ العملُ غريزيًّا ليملأ كلَّ الوقت المتاح — <b>يتضخّم المقام، ويُخفَّف الإنتاج</b>.</p>
+      </div>
+    </div>
+
+    <div class="section-title" id="sec-what"><span class="sn">01</span><h2>ما هو قانون باركنسون؟</h2></div>
+    <div class="what-card">
+      <div class="quote">"Work expands so as to fill the time available for its completion."<br/><span>يتمدد العمل ليملأ كلَّ الوقت المتاح لإنجازه</span></div>
+      <p><b>الأصل</b>: في عام 1958، صاغ المؤرّخ البريطاني سيريل نورثكوت باركنسون هذا القانون في كتابه «قانون باركنسون». فلاحظ أن عدد موظّفي وزارة البحرية البريطانية كان يتزايد عامًا بعد عام في حين كان الأسطول يتقلّص — <b>كلّما زاد عدد الناس، زاد الازدحامُ، وانخفضت الكفاءة</b>.</p>
+      <p><b>لا يتحدّث عن «الكسل»</b>، بل هو قانون في الأنظمة: حين لا تكون للمهمة معاييرُ إنجاز واضحة ولا قيدٌ زمني، فإنّها ستُنقَّح بلا نهاية داخل أيّ وقتٍ متاح. سيدةٌ عجوزٌ تستغرق يومًا كاملًا لإرسال بطاقة بريدية؛ ورجل أعمالٍ مشغولٌ يُرسلها في ثلاث دقائق. الفرقُ يكمن في <b>هل للزمن حدود، وللتسليم معايير</b>.</p>
+    </div>
+
+    <div class="section-title" id="sec-form"><span class="sn">02</span><h2>كيف يتكوّن: فشل القيمة الزمنية</h2></div>
+    <div class="crisis" id="crisis-form">
+      <div class="head">
+        <div class="year"><div class="yy">فشل</div><div class="tag">آلية التكوّن</div></div>
+        <div class="title-box">
+          <h3>ثلاث «تراخياتٍ» تحوّل الزمن من مقياس إلى وعاء</h3>
+          <p class="lead">تراخي T (بلا مواعيد نهائية) ← فقدان S (بلا معايير) ← تخفيف E (بلا إنتاج)، وعندها يبدأ قانون باركنسون في العمل.</p>
+        </div>
+      </div>
+      <div class="body">
+        <table class="dim-table">
+          <tr><th>البُعد</th><th>الحالة الطبيعية</th><th>بعد التراخي</th></tr>
+          <tr><td class="dim">T</td><td class="fake"><span class="fake-tag">طبيعي</span>مواعيدُ قائمة، والزمن قيدٌ</td><td class="truth"><span class="truth-tag">متراخٍ</span>تتراجع المواعيد النهائية إلى البعيد — <b>يفقد الزمن حدوده</b></td></tr>
+          <tr><td class="dim">S</td><td class="fake"><span class="fake-tag">طبيعي</span>معايير قبول قائمة، والتسليم قابلٌ للقياس</td><td class="truth"><span class="truth-tag">متراخٍ</span>قاعدةُ «يكفي مقبول» — <b>لا معيار، لا خطّ نهاية</b></td></tr>
+          <tr><td class="dim">E</td><td class="fake"><span class="fake-tag">طبيعي</span>إنتاجٌ عالٍ لكلِّ وحدة زمن</td><td class="truth"><span class="truth-tag">متراخٍ</span>«ملء الساعات» يغدو بديلًا عن «إنجاز العمل» — <b>يُخفَّف الإنتاج</b></td></tr>
+        </table>
+        <div class="arg"><span class="arg-label">حُجّة التكوّن · فشل الزمن</span><p>قانون باركنسون ليس «ناسًا يصيرون أكثر كسلًا»، بل <b>المقام يتضخّم بلا حدود</b>. والزمن (T) بطبيعته موردٌ نادر، فحين يُتراخى إلى «وعاءٍ لا ينفد»، وتغيب معايير التسليم (S)، يستعيض الناسُ بـ«ساعات مستثمَرة» عن «قيمة مُنتَجة»: تطول الاجتماعات، وتسمك التقارير. وفي Y = E × S × T، <b>يتضخم T، ويُجفّ E، ويغيب S</b> — انشغالٌ على السطح، لكنّ مجموع القيمة لا يتزحزح.</p></div>
+      </div>
+    </div>
+
+    <div class="section-title" id="sec-scenes"><span class="sn">03</span><h2>باركنسون في الواقع: كلُّنا مررنا به</h2></div>
+    <div class="scenes">
+      <div class="scene"><span class="s-tag">الامتحانات</span><p>مسائلٌ يمكن حلُّها في ساعة، تُعطى لها ثلاث ساعات، فتدعو إلى «مراجعة مزدوجة» بلا نهاية — كلّما زاد الوقت، زاد التردّد.</p></div>
+      <div class="scene"><span class="s-tag">العمل</span><p>عملٌ ثمان ساعات يتمدّد ليملأ ثمان ساعات، بينما تكفي ثلاثٌ لإنجازه — الباقي يُنفَق في «التظاهر بالانشغال».</p></div>
+      <div class="scene"><span class="s-tag">الاجتماعات</span><p>اجتماعٌ بلا أجندةٍ ولا سقفٍ زمني يمكن أن يمتدَّ من بعد الظهر إلى الليل — المحتوى ذاته، والمدة مضاعفة.</p></div>
+      <div class="scene"><span class="s-tag">المواعيد النهائية</span><p>أمامك أسبوعان للموعد، وأسبوعان من التسويف؛ وفي الساعتين الأخيرتين، يُنجز في ساعتين — الكفاءة تُنتزع قسرًا.</p></div>
+    </div>
+
+    <div class="section-title" id="sec-books"><span class="sn">04</span><h2>ما تقوله الكتب</h2></div>
+    <div class="books">
+      <div class="book"><div class="b-name">قانون باركنسون</div><div class="b-author">سيريل نورثكوت باركنسون</div><p>كان عدد موظّفي البحرية البريطانية يتزايد حتّى والأسطول يتقلّص — <b>العمل لا علاقة له بحجم العمل، بل كلُّ علاقته بالوقت المتاح</b>.</p></div>
+      <div class="book"><div class="b-name">النُّدرة</div><div class="b-author">سنديّل مولّايناتان</div><p>المواعيد النهائية، على نحوٍ متناقض، تصقل التركيز: <b>ندرة الزمن تجعل الناس تُركِّز</b>. الموعد النهائي ليس عدوًّا، بل هو صديق الكفاءة.</p></div>
+      <div class="book"><div class="b-name">العمل العميق</div><div class="b-author">كال نيوبورت</div><p>احجز للعمل العميق كُتلًا زمنيةً ثابتة (مثلًا 90 دقيقة يوميًّا) — <b>حدّد الزمن أولًا، ثم تحدّث عن الإنتاج</b>.</p></div>
+    </div>
+
+    <div class="section-title" id="sec-fix"><span class="sn">05</span><h2>كيف تتجاوزه: ثلاث طرقٍ لصيغة الضرب</h2></div>
+    <div class="crisis" id="crisis-fix">
+      <div class="head">
+        <div class="year"><div class="yy">ضرب</div><div class="tag">سبيل التجاوز</div></div>
+        <div class="title-box">
+          <h3>حدّد الزمن، وضع المعيار، أحصِ الإنتاج — أعد الزمن إلى كونه مقياسًا</h3>
+          <p class="lead">لا تستطيع تغيير الطبيعة البشرية، لكن يمكنك تغيير التصميم: T محدَّد، S واضح، E قابلٌ للقياس.</p>
+        </div>
+      </div>
+      <div class="body">
+        <div class="fix"><span class="fix-label">إصلاح T · حدّد الزمن</span><ul>
+          <li><b>مواعيد نهائية صارمة</b>: حدّد وقت التسليم قبل الحديث عن المحتوى — العمل بلا موعد نهائي لا ينتهي أبدًا</li>
+          <li><b>كُتل زمنية</b>: اجتماعاتٌ بنصف ساعة، تقنيات بومودورو بربع ساعة — توقّف حين ينقضي الوقت</li>
+          <li><b>حدودٌ ذاتيّة</b>: حصِّر تقريرًا في عشر صفحات، ومقترحًا في يوم واحد</li>
+        </ul></div>
+        <div class="fix"><span class="fix-label">إصلاح S · أرسِ المعيار</span><ul>
+          <li><b>المخرجات</b>: عرّف معنى «تمَّ» — قابلٌ للتحقّق، وقابلٌ للقياس</li>
+          <li><b>قوائم القبول</b>: ضع إشارةً على كلِّ بند قبل إعلان الاكتمال (منهج «ثورة القوائم»)</li>
+          <li><b>قيمة لا ساعات</b>: قيّم النتائج، لا الإضافي من الوقت والساعات المسجَّلة</li>
+        </ul></div>
+        <div class="fix"><span class="fix-label">إصلاح E · اجعل الإنتاج قابلًا للعدّ</span><ul>
+          <li><b>الأهمُّ أولًا</b>: ابدأ بالعمل ذي الرافعة العالية، فيملأ الوقتُ طبيعيًّا بـ«الانشغال الصحيح»</li>
+          <li><b>أتقن مرّة واحدة</b>: فكّر قبل البدء، وتجنّب «إعادة العمل المتأنّية»</li>
+          <li><b>المراجعة والتكرار</b>: كلَّ أسبوع، اسأل نفسك — «هل أملأ الوقت أم أملأ القيمة؟»</li>
+        </ul></div>
+        <div class="twin"><span class="twin-label">خلاصة في جملة واحدة</span><p><b>قانون باركنسون ليس عذرَ الكسل، بل مرآةُ النظام</b> — يُريك كم من الحدود منحتها للزمن، وكم من المعايير منحتها للتسليم. وحين يُحدَّد الزمن، تبدأ القيمة في التضاعف.</p></div>
+      </div>
+    </div>
+
+    <div class="section-title" id="sec-insight"><span class="sn">06</span><h2>دروس التوأمة</h2></div>
+    <div class="overview">
+      <div class="overview-wrap">
+      <table>
+        <tr><th>المنظور</th><th>الدرس</th></tr>
+        <tr><td>الثروة</td><td>الزمن أغلى الأصول. إحاطة العمل بسقفٍ زمنيٍّ تسعيرٌ للكفاءة — كلُّ ساعةٍ موفَّرةٍ دخلٌ محفوظ.</td></tr>
+        <tr><td>العاطفة</td><td>لا تعبِّر عن المسؤوليّة بـ«ساعات الإضافي»، بل ابنِ الثقةَ بـ«جودة التسليم» — الموثوقيّة الحقيقية أن تفعل ما قلتَه.</td></tr>
+        <tr><td>التوأمة</td><td>حدّد الزمن (T)، وضع المعيار (S)، وأبقِ مقياسًا للإنتاج (E) — الانشغال الذي تتجاوز فيه الثلاثةُ الواحدَ هو وحده ما يُعتدُّ به.</td></tr>
+      </table>
+      </div>
+    </div>
+    <div class="closing">
+      <p><b>العمل يتمدّد ليملأ الوقت المتاح — لكنّ القيمة لا تنمو إلا داخل حدود.</b><br/>عوضًا عن الشكوى من التسويف، امنح كلَّ مهمةٍ موعدًا نهائيًّا، ومعيارًا، ومقياسًا.<br/><b>حين يكون T محدَّدًا، وS واضحًا، وE قابلًا للعدّ، يصير قانون باركنسون مجرّد حكايةٍ في كتاب.</b></p>
+    </div>
+    <div class="section-title" id="sec-faq"><span class="sn">07</span><h2>أسئلة شائعة FAQ</h2></div>
+    <div class="faq">
+      <div class="faq-item">
+        <p class="q">س: هل يعني قانون باركنسون أنّ الناس يولدون ماركين؟</p>
+        <p class="a">ج: لا. إنّه يصف قانونًا في الأنظمة: بدون حدود زمنية ومعايير تسليم، يتمدّد أيُّ عملٍ ليملأ الوقت المتاح. غيِّر التصميم — فتتغلّب على الطبيعة البشرية.</p>
+      </div>
+      <div class="faq-item">
+        <p class="q">س: هل إعطاء المزيد من الزمن يحقّق نتائج أفضل فعلًا؟</p>
+        <p class="a">ج: غالبًا لا. كلّما زاد الزمن، سهل الانزلاقُ إلى تنقيحٍ ومراجعةٍ بلا نهاية. الموعد النهائي المعقول، في المقابل، يصقل التركيز (تأثير الموعد النهائي في كتاب «النُّدرة»).</p>
+      </div>
+      <div class="faq-item">
+        <p class="q">س: كيف يستخدم الإنسان العادي هذه الصيغة؟</p>
+        <p class="a">ج: امنح كلَّ مهمةٍ ثلاثة أرقام — الموعد النهائي (T)، معيار التسليم (S)، عدد الساعات المقدَّر (E). وحين تجتمع الثلاثة، لا يجد قانون باركنسون مكانًا يقيم فيه.</p>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<footer class="foot">
+  <div class="brand-line">∞ معهد التوأمة الاقتصادية-العاطفية · Econ-Sentiment Twin Think Tank</div>
+  أُعدّ هذا المقال وفق «قانون حفظ القيمة لمضاعفة الثروة والعاطفة» · الصيغ مُقدَّمة عبر نظام القياس الموحّد للقيمة · المحتوى متوافق مع متطلبات الامتثال الإعلاني<br>
+  الآراء تأمّل فكري، ولا تشكّل أيّ نصيحة استثمارية
+</footer>
+
+<button id="toTop" title="العودة إلى الأعلى">↑</button>
+<div class="doc-nav">
+  <a class="doc-nav-link" href="../library.html">← العودة إلى فهرس المكتبة</a>
+  <a class="doc-nav-link" href="index.html">الصفحة الرئيسية بالعربية</a>
+</div>
+</body>
+<script>
+  const bar = document.getElementById('progress');
+  const tocLinks = [...document.querySelectorAll('.toc a')];
+  const targets = tocLinks
+    .map(a => document.getElementById(a.getAttribute('href').slice(1)))
+    .filter(Boolean);
+
+  function updateToc() {
+    let cur = targets[0];
+    for (const el of targets) {
+      if (el.getBoundingClientRect().top <= 120) cur = el;
+    }
+    tocLinks.forEach(a => {
+      a.classList.toggle('active',
+        a.getAttribute('href') === '#' + cur.id);
+    });
+  }
+
+  window.addEventListener('scroll', () => {
+    const h = document.documentElement;
+    const p = h.scrollTop / (h.scrollHeight - h.clientHeight) * 100;
+    bar.style.width = p + '%';
+    document.getElementById('toTop').classList.toggle('show', h.scrollTop > 400);
+    updateToc();
+  }, { passive: true });
+  updateToc();
+
+  document.getElementById('toTop').addEventListener('click', () =>
+    window.scrollTo({ top: 0, behavior: 'smooth' }));
+</script>
+<script src="../assets/footer.js"></script>
+</body>
+</html>

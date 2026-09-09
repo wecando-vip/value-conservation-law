@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أزمة الديون والمضامين الجديدة لقيمة النقود بقانون حفظ القيمة Y=E×S×T</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #faf9f6; --card: #ffffff;
+    --ink: #22272e; --ink-soft: #5b6472; --line: #e6e4dd;
+    --navy: #16324f; --navy-2: #2b5f8a;
+    --gold: #a67c2e; --gold-soft: #f3ead6; --blue-soft: #eef3f8;
+    --green: #2d6a4f; --green-soft: #eaf3e6; --red-soft: #f9ecec;
+    --radius: 12px;
+    --shadow: 0 1px 2px rgba(20,30,40,.05), 0 6px 20px rgba(20,30,40,.05);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font-family: "Alibaba PuHuiTi 2.0","Source Han Sans SC","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+    line-height: 1.9; font-size: 16.5px;
+  }
+  ::selection { background: rgba(166,124,46,.22); }
+  #progress { position: fixed; top: 0; left: 0; height: 2.5px; width: 0; z-index: 1200; background: linear-gradient(90deg, var(--gold), var(--navy-2)); }
+
+  .topbar { position: sticky; top: 0; z-index: 1000; background: rgba(250,249,246,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  .topbar-inner { max-width: 1080px; margin: 0 auto; padding: 10px 28px; display: flex; align-items: center; gap: 12px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--navy); font-size: 15px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .brand .dot { width: 26px; height: 26px; border-radius: 7px; background: linear-gradient(135deg, var(--navy), var(--navy-2)); display: grid; place-items: center; color: #fff; font-size: 13px; }
+  .topbar .meta { margin-left: auto; display: flex; gap: 8px; }
+  .pill { font-size: 12px; padding: 3px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-soft); background: #fff; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .pill.gold { color: var(--gold); border-color: #e2cfa3; background: var(--gold-soft); }
+
+  .hero { text-align: center; padding: 56px 24px 48px;
+    background: radial-gradient(900px 420px at 15% -20%, rgba(43,95,138,.08), transparent 65%),
+                radial-gradient(700px 380px at 88% 0%, rgba(166,124,46,.10), transparent 60%),
+                linear-gradient(180deg, #ffffff 0%, var(--paper) 100%);
+    border-bottom: 1px solid var(--line); }
+  .hero .kicker { display: inline-block; font-size: 13px; letter-spacing: 4px; color: var(--gold); margin-bottom: 16px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .hero h1 { margin: 0 auto 14px; max-width: 900px; font-size: clamp(26px, 4.2vw, 40px); line-height: 1.4; font-weight: 800; color: var(--navy); letter-spacing: 1px; }
+  .hero h1 .hl {
+    position: relative; color: var(--gold);
+    background: linear-gradient(transparent 62%, rgba(166,124,46,.22) 62%);
+    padding: 0 4px; border-radius: 4px;
+  }
+  .hero .hl-sub {
+    display: inline-block; margin: 0 0 14px; font-size: 14px;
+    color: var(--ink-soft); letter-spacing: 2px;
+    font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif;
+    border: 1px solid #e2cfa3; background: var(--gold-soft);
+    padding: 3px 14px; border-radius: 999px;
+  }
+  .hero .divider { width: 64px; height: 3px; margin: 0 auto 16px; background: linear-gradient(90deg, var(--gold), transparent); }
+  .hero .sub { color: var(--ink-soft); font-size: 16.5px; margin: 0 auto 24px; max-width: 760px; }
+  .hero .chips { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+  .hero .chip { font-size: 13.5px; color: var(--navy); background: #fff; border: 1px solid #d8d4c8; padding: 6px 18px; border-radius: 999px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; box-shadow: 0 1px 3px rgba(20,30,40,.06); }
+  .hero .chip b { color: var(--gold); font-weight: 700; }
+
+  .layout { max-width: 1080px; margin: 0 auto; padding: 36px 28px 20px; display: grid; grid-template-columns: 228px minmax(0,1fr); gap: 34px; align-items: start; }
+  .content { min-width: 0; }
+  .content [id] { scroll-margin-top: 84px; }
+
+  .toc-wrap { position: sticky; top: 74px; }
+  .toc { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px 14px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .toc .toc-title { font-size: 12.5px; letter-spacing: 2px; color: var(--gold); margin: 0 0 12px; font-weight: 700; }
+  .toc ul { list-style: none; margin: 0; padding: 0; }
+  .toc li { margin: 1px 0; }
+  .toc a { display: block; padding: 6px 10px; border-radius: 6px; color: var(--ink); text-decoration: none; font-size: 13.5px; border-left: 2px solid transparent; transition: background .15s, color .15s; }
+  .toc a:hover { background: var(--blue-soft); color: var(--navy); }
+  .toc a.active { background: var(--blue-soft); color: var(--navy); border-left-color: var(--navy); font-weight: 700; }
+  .toc ul ul { margin: 2px 0 4px 12px; }
+  .toc ul ul a { font-size: 12.5px; color: var(--ink-soft); padding: 4px 10px; }
+
+  .answer-card { background: linear-gradient(180deg, #fffdf7, #fbf7ee); border: 1px solid #ece2c8; border-radius: var(--radius); padding: 26px 30px; margin-bottom: 36px; box-shadow: var(--shadow); }
+  .answer-card .label { display: inline-block; font-size: 12px; letter-spacing: 2px; color: var(--gold); font-weight: 700; margin-bottom: 10px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .answer-card p { margin: 0 0 10px; }
+  .answer-card p:last-child { margin-bottom: 0; }
+  .answer-card strong { color: var(--navy); }
+
+  .formula-box { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 18px; }
+  .formula-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; box-shadow: var(--shadow); }
+  .formula-card .f-label { font-size: 12.5px; font-weight: 700; letter-spacing: 1.5px; margin-bottom: 10px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .formula-card.mul .f-label { color: var(--green); }
+  .formula-card.div .f-label { color: #a32d2d; }
+  .formula { font-size: 19px; text-align: center; color: var(--navy); font-weight: 700; letter-spacing: 1px; margin: 6px 0 10px; font-family: "Alibaba PuHuiTi 2.0", Georgia, "Times New Roman", serif; }
+  .formula .var { color: var(--gold); }
+  .formula-card .f-note { font-size: 13.5px; color: var(--ink-soft); margin: 0; }
+  .formula-card .f-note b { color: var(--ink); }
+  .formula-card .f-note + .f-note { margin-top: 8px; }
+  .formula-box + .formula-box { margin-top: 0; }
+
+  .section-title { display: flex; align-items: center; gap: 14px; margin: 44px 0 22px; }
+  .section-title .sn { width: 34px; height: 34px; border-radius: 9px; background: linear-gradient(135deg, var(--navy), var(--navy-2)); color: #fff; display: grid; place-items: center; font-size: 14px; font-weight: 700; font-family: Georgia, serif; flex: none; }
+  .section-title h2 { margin: 0; font-size: 23px; color: var(--navy); font-weight: 800; letter-spacing: 1px; }
+
+  .what-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 26px; box-shadow: var(--shadow); }
+  .what-card .quote { font-size: 18px; color: var(--navy); font-weight: 700; text-align: center; margin: 6px 0 16px; font-family: Georgia, "Times New Roman", serif; }
+  .what-card .quote span { color: var(--gold); }
+  .what-card p { margin: 0 0 10px; font-size: 14.5px; }
+  .what-card p:last-child { margin-bottom: 0; }
+  .what-card b { color: var(--navy); }
+
+  .crisis { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin-bottom: 18px; box-shadow: var(--shadow); }
+  .crisis .head { display: grid; grid-template-columns: 108px 1fr; gap: 0; background: linear-gradient(160deg, var(--navy), var(--navy-2)); color: #fff; }
+  .crisis .year { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 16px 8px; text-align: center; border-right: 1px solid rgba(255,255,255,.14); }
+  .crisis .year .yy { font-size: 16px; font-weight: 800; font-family: Georgia, serif; letter-spacing: 1px; }
+  .crisis .year .tag { font-size: 11px; margin-top: 5px; opacity: .85; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; letter-spacing: 2px; }
+  .crisis .title-box { display: flex; flex-direction: column; justify-content: center; padding: 14px 22px; }
+  .crisis .title-box h3 { margin: 0 0 4px; font-size: 18px; font-weight: 800; color: #fff; }
+  .crisis .title-box .lead { font-size: 13.5px; margin: 0; color: rgba(255,255,255,.82); line-height: 1.6; }
+  .crisis .body { padding: 20px 26px; }
+
+  .dim-table { width: 100%; border-collapse: collapse; margin-bottom: 14px; font-size: 13.5px; }
+  .dim-table th { background: var(--blue-soft); color: var(--navy); font-weight: 700; text-align: left; padding: 8px 12px; font-size: 13px; }
+  .dim-table th:first-child { border-radius: 8px 0 0 0; }
+  .dim-table th:last-child { border-radius: 0 8px 0 0; }
+  .dim-table td { padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+  .dim-table tr:last-child td { border-bottom: none; }
+  .dim-table td.dim { font-weight: 700; color: var(--navy); width: 74px; white-space: nowrap; }
+  .dim-table td.fake { color: var(--ink-soft); width: 38%; }
+  .dim-table td.truth { color: var(--ink); }
+  .dim-table td.truth b { color: #a32d2d; }
+  .dim-table .fake-tag, .dim-table .truth-tag { font-size: 11px; font-weight: 700; margin-right: 6px; }
+  .dim-table .fake-tag { color: #a32d2d; }
+  .dim-table .truth-tag { color: var(--green); }
+
+  .arg { background: var(--gold-soft); border-left: 3px solid var(--gold); border-radius: 0 10px 10px 0; padding: 14px 18px; margin-bottom: 14px; font-size: 14.5px; }
+  .arg .arg-label { display: block; font-size: 12px; font-weight: 700; color: var(--gold); letter-spacing: 1.5px; margin-bottom: 6px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .arg p { margin: 0; }
+  .arg p + p { margin-top: 8px; }
+
+  .fix { background: var(--green-soft); border-left: 3px solid var(--green); border-radius: 0 10px 10px 0; padding: 14px 18px; margin-bottom: 14px; font-size: 14.5px; }
+  .fix .fix-label { display: block; font-size: 12px; font-weight: 700; color: var(--green); letter-spacing: 1.5px; margin-bottom: 6px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .fix ul { margin: 0; padding-left: 20px; }
+  .fix li { margin: 4px 0; }
+
+  .twin { background: linear-gradient(180deg, #f4f8f6, #eef3f0); border: 1px solid #d3e3d6; border-radius: var(--radius); padding: 14px 18px; font-size: 14.5px; }
+  .twin .twin-label { display: block; font-size: 12px; font-weight: 700; color: var(--navy); letter-spacing: 1.5px; margin-bottom: 6px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .twin p { margin: 0; }
+
+  .scenes { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px; }
+  .scene { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 18px; box-shadow: var(--shadow); }
+  .scene .s-tag { display: inline-block; font-size: 11.5px; font-weight: 700; color: var(--gold); letter-spacing: 1px; margin-bottom: 5px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .scene p { margin: 0; font-size: 14px; }
+
+  .books { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+  .book { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; box-shadow: var(--shadow); }
+  .book .b-name { font-size: 15px; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+  .book .b-author { font-size: 12px; color: var(--gold); margin-bottom: 8px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .book p { margin: 0; font-size: 13.5px; line-height: 1.75; }
+
+  .overview { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 24px; margin-bottom: 18px; box-shadow: var(--shadow); }
+  .overview table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .overview th { background: var(--blue-soft); color: var(--navy); font-weight: 700; text-align: left; padding: 8px 10px; }
+  .overview td { padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.65; }
+  .overview tr:last-child td { border-bottom: none; }
+  .overview th:first-child, .overview td:first-child { white-space: nowrap; font-weight: 700; color: var(--navy); }
+  .overview-wrap { overflow-x: auto; }
+
+  .roles { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+  .role { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; box-shadow: var(--shadow); }
+  .role .r-tag { display: inline-block; font-size: 12px; font-weight: 700; color: var(--gold); letter-spacing: 2px; margin-bottom: 8px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .role p { margin: 0; font-size: 14px; line-height: 1.75; }
+
+  .closing { background: linear-gradient(160deg, var(--navy), var(--navy-2)); border-radius: var(--radius); padding: 28px 32px; color: #fff; margin: 20px 0 0; text-align: center; }
+  .closing p { margin: 0; font-size: 16.5px; line-height: 1.9; }
+  .closing b { color: #e8d5a8; }
+
+  .faq { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 28px; box-shadow: var(--shadow); }
+  .faq h3 { margin: 0 0 14px; font-size: 17px; color: var(--navy); }
+  .faq-item { padding: 12px 0; border-bottom: 1px dashed var(--line); }
+  .faq-item:last-child { border-bottom: none; }
+  .faq-item .q { font-weight: 700; color: var(--navy); margin: 0 0 6px; font-size: 15px; }
+  .faq-item .a { margin: 0; font-size: 14.5px; color: var(--ink-soft); }
+
+  .foot { border-top: 1px solid var(--line); text-align: center; padding: 26px 20px 40px; color: var(--ink-soft); font-size: 13.5px; background: #fff; }
+  .foot .brand-line { color: var(--navy); font-weight: 700; margin-bottom: 6px; }
+
+  #toTop { position: fixed; right: 24px; bottom: 24px; width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line); background: #fff; color: var(--navy); font-size: 17px; cursor: pointer; box-shadow: var(--shadow); opacity: 0; pointer-events: none; transition: opacity .25s; }
+  #toTop.show { opacity: 1; pointer-events: auto; }
+
+  @media (max-width: 860px) {
+    .layout { grid-template-columns: 1fr; }
+    .toc-wrap { display: none; }
+    .books, .scenes, .roles { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 760px) {
+    .formula-box { grid-template-columns: 1fr; }
+    .crisis .head { grid-template-columns: 1fr; }
+    .crisis .year { flex-direction: row; gap: 12px; padding: 10px; border-right: none; border-bottom: 1px solid rgba(255,255,255,.14); }
+    .layout { padding: 24px 16px 10px; }
+    .answer-card, .faq, .overview { padding: 18px; }
+  }
+
+  /* 返回文库导航 */
+  .doc-nav {
+    max-width: 960px; margin: 24px auto 0; padding: 14px 20px;
+    display: flex; gap: 12px; flex-wrap: wrap; justify-content: center;
+    background: var(--blue-soft, #eef3f8); border: 1px solid var(--line, #e6e4dd);
+    border-radius: 10px;
+  }
+  .doc-nav-link {
+    display: inline-block; padding: 6px 18px; border-radius: 999px;
+    font-size: 14px; font-weight: 700; text-decoration: none;
+    color: var(--navy, #16324f); background: #fff;
+    border: 1px solid var(--line, #e6e4dd);
+    transition: all .2s ease;
+  }
+  .doc-nav-link:hover { background: var(--navy, #16324f); color: #fff; text-decoration: none; }
+
+  /* === 价值守恒定律 · 概念解释（统一注入）=== */
+  
+  
+  
+  
+  
+  @media (max-width:640px){}
+
+
+
+.law-block{max-width:1080px;margin:26px auto 0;display:flex;flex-direction:column;gap:12px;box-sizing:border-box;}
+.law-card{padding:14px 22px 14px 24px;border:1px solid var(--line,#e6e4dd);border-radius:10px;line-height:1.85;}
+.law-card-label{font-weight:800;font-size:14px;letter-spacing:1px;margin-bottom:8px;display:inline-block;padding:2px 10px;border-radius:4px;}
+.law-card p{margin:0;font-size:15px;line-height:1.9;color:var(--ink,#22272e);}
+.law-card p .ctx{margin-top:6px;display:block;padding:4px 12px;border-radius:4px;font-size:13.5px;line-height:1.7;color:#5c6068;}
+.law-card-concept{background:linear-gradient(135deg,#fbf6e8,#ffffff);border-left:4px solid var(--gold,#a67c2e);}
+.law-card-concept .law-card-label{background:rgba(166,124,46,.12);color:var(--gold,#a67c2e);}
+.law-card-concept .ctx{background:rgba(166,124,46,.08);border-left:3px solid var(--gold,#a67c2e);}
+.law-card-macro{background:linear-gradient(135deg,#eef4fb,#ffffff);border-left:4px solid #2a5a8f;}
+.law-card-macro .law-card-label{background:rgba(42,90,143,.12);color:#2a5a8f;}
+.law-card-macro .ctx{background:rgba(42,90,143,.08);border-left:3px solid #2a5a8f;}
+.law-card-micro{background:linear-gradient(135deg,#ecf3ed,#ffffff);border-left:4px solid #3f7a4a;}
+.law-card-micro .law-card-label{background:rgba(63,122,74,.12);color:#3f7a4a;}
+.law-card-micro .ctx{background:rgba(63,122,74,.08);border-left:3px solid #3f7a4a;}
+</style>
+<style>
+  html[dir="rtl"] body, html[dir="rtl"] .brand, html[dir="rtl"] .pill,
+  html[dir="rtl"] .chip, html[dir="rtl"] .toc,
+  html[dir="rtl"] .faq, html[dir="rtl"] .overview, html[dir="rtl"] .laws,
+  html[dir="rtl"] .hero .kicker, html[dir="rtl"] .foot {
+    font-family: "Cairo", "Noto Naskh Arabic", "Segoe UI", Tahoma, sans-serif;
+  }
+  html[dir="rtl"] body { direction: rtl; text-align: right; line-height: 2.05; }
+  html[dir="rtl"] .hero .kicker, html[dir="rtl"] .hero h1, html[dir="rtl"] .hero .sub,
+  html[dir="rtl"] .section-title, html[dir="rtl"] .closing, html[dir="rtl"] .law,
+  html[dir="rtl"] .role, html[dir="rtl"] .brand-line, html[dir="rtl"] .foot {
+    text-align: right;
+  }
+  html[dir="rtl"] .toc a { border-right: 2px solid transparent; border-left: none; }
+  html[dir="rtl"] .toc a:hover, html[dir="rtl"] .toc a.active { border-right-color: var(--gold); }
+  html[dir="rtl"] .formula-box, html[dir="rtl"] .roles { direction: rtl; }
+  html[dir="rtl"] .section-title h2 { letter-spacing: 0; }
+  html[dir="rtl"] .foot .doc-nav { text-align: center; }
+</style>
+</head>
+<body>
+<div id="progress"></div>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><span class="dot">∞</span>قانون حفظ القيمة · تفكيك الديون</div>
+    <div class="meta">
+      <span class="pill gold">معهد التوأمة الاقتصادية-العاطفية</span>
+      <span class="pill">أزمة الديون × مضامين النقود</span>
+    </div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="kicker">أزمة الديون الكبرى × حفظ القيمة</div>
+  <h1>أزمة الديون، <span class="hl">تفهمها بصيغة واحدة</span></h1>
+  <p class="hl-sub">«أزمة الديون» لري داليو × مضامين النقود الجديدة × قانون حفظ القيمة</p>
+  <div class="divider"></div>
+  <p class="sub">الدَّين هو «قيمة المستقبل» تُنفَّق مقدَّمًا. كلّ أزمة كبرى كانت النتيجة الحتمية لتحمّل المسؤولية عن القيمة الاقتصادية E وحدها، مع إرهاق القيمة الاجتماعية S والقيمة الزمنية T. متى فهمت الصيغة الكليّة Y = E × S × T والصيغة الجزئية y = f(m) × f(h) × f(t)، فهمت كيف تتشكّل الأزمات وكيف تُحَلّ النقود.</p>
+  <div class="chips">
+    <span class="chip">الصيغة الكليّة <b>Y=E×S×T</b></span>
+    <span class="chip">الصيغة الجزئية <b>y=f(m)×f(h)×f(t)</b></span>
+    <span class="chip">مضامين النقود الجديدة <b>ثلاثة في واحد</b></span>
+  </div>
+</header>
+
+<div class="law-block">
+  <div class="law-card law-card-concept">
+    <div class="law-card-label">قانون حفظ القيمة</div>
+    <p>وكما يسري قانون حفظ الطاقة في الطبيعة، فإنّه من المنظور الكلّي للاقتصاد والمجتمع والشعب، <b>القيمة الاقتصادية والقيمة الاجتماعية والقيمة الزمنية</b> لا تُخلَق من العدم ولا تختفي إلى العدم؛ فهي لا تتحوّل إلا من شكل إلى شكل آخر، أو تنتقل من كيانٍ إلى كيانٍ آخر، بينما <b>يظلّ مجموع القيمة ثابتًا</b>.</p>
+  </div>
+  <div class="law-card law-card-macro">
+    <div class="law-card-label">الصيغة الجوهرية · الكلي</div>
+    <p><b>كليًا:</b> Y = E × S × T = <b>القيمة الاقتصادية × القيمة الاجتماعية × القيمة الزمنية = مجموع القيمة الاقتصادية-الاجتماعية</b> <span class="ctx">(في هذا المقال: E = التوسّع النقدي والديون؛ S = الثقة والعدالة؛ T = الاستدامة والأجيال)</span></p>
+  </div>
+  <div class="law-card law-card-micro">
+    <div class="law-card-label">الصيغة الجوهرية · الجزئي</div>
+    <p><b>جزئيًا:</b> y = f(m,h,t) = f(m) × f(h) × f(t) = <b>f(m)القيمة النقدية × f(h)تجربة السعادة × f(t)القيمة الزمنية</b> <span class="ctx">(في هذا المقال: m = التوسّع النقدي والديون؛ h = الائتمان والعدالة؛ t = استدامة الديون والإنصاف بين الأجيال)</span></p>
+  </div>
+</div>
+
+<div class="layout">
+  <aside class="toc-wrap">
+    <nav class="toc">
+      <p class="toc-title">الفهرس</p>
+      <ul>
+        <li><a href="#sec-answer">الخلاصة في جملة واحدة</a></li>
+        <li><a href="#sec-formula">الصيغتان الكليّة والجزئية</a></li>
+        <li><a href="#sec-what">«أزمة الديون» لداليو</a></li>
+        <li><a href="#sec-form">كيف تتشكّل الأزمات</a></li>
+        <li><a href="#sec-scenes">الديون في واقعنا</a></li>
+        <li><a href="#sec-books">شواهد من الكتب</a></li>
+        <li><a href="#sec-fix">الخلاص: مضامين النقود الجديدة</a></li>
+        <li><a href="#sec-cycle">الحلقة الحميدة: رابحون ثلاثة</a></li>
+        <li><a href="#sec-insight">دروس التوأمة</a></li>
+        <li><a href="#sec-faq">الأسئلة الشائعة</a></li>
+      </ul>
+    </nav>
+  </aside>
+  <main class="content">
+
+    <div class="answer-card" id="sec-answer">
+      <span class="label">الجواب أولًا · الخلاصة في جملة واحدة</span>
+      <p><strong>جوهر أزمة الديون هو صيغة قسمة «تُقترض فيها قيمة T في المستقبل لتُنفَّق اليوم»</strong>: يَتضخّم E الدفتري في الأمد القصير بفضل الديون، لكن إذا لم تتحوّل الأموال المقترضة إلى ثقة (S) واستدامة (T)، فعند حلول موعد السداد تنكسر سلسلة الضرب — 1929 و2008 والديون الأوروبية، لا استثناء.</p>
+      <p><strong>سبيل الخلاص هو إعادة تعريف مضامين قيمة النقود</strong>: أن تحمل النقود في آنٍ واحد القيم الثلاث الاقتصادية والاجتماعية والزمنية، وتستخدم مقياسًا موحّدًا لقياس القيمة المُنتَجة في الدول والأسر والشعوب والشركات. حين يكون لكلّ فلسٍ وراءه ضمانٌ ثلاثي من E وS وT، فإنّ الإفراط في إصدار النقود لن يكون «لعبة أرقام»، بل منبّهًا للحلقة الحميدة ذاتية الضبط — رابحًا الدول والشركات والأفراد معًا.</p>
+    </div>
+
+    <div class="formula-box" id="sec-formula">
+      <div class="formula-card mul">
+        <div class="f-label">الصيغة الكليّة · حوكمة الدول</div>
+        <div class="formula">Y = E <span class="var">×</span> S <span class="var">×</span> T</div>
+        <p class="f-note"><b>Y</b> مجموع القيمة · <b>E</b> القيمة الاقتصادية · <b>S</b> القيمة الاجتماعية (الثقة·العدالة) · <b>T</b> القيمة الزمنية (الاستدامة·الأجيال)</p>
+        <p class="f-note">أن تتجاوز العوامل الثلاثة الرقم 1 معًا هو شرط دخول مرحلة التنمية؛ <b>فإذا صار أيّها صفرًا أو سالبًا، انهار المجموع</b>.</p>
+      </div>
+      <div class="formula-card mul">
+        <div class="f-label">الصيغة الجزئية · الفرد والمؤسسة</div>
+        <div class="formula">y = f(m) <span class="var">×</span> f(h) <span class="var">×</span> f(t)</div>
+        <p class="f-note"><b>f(m)</b> القيمة النقدية · <b>f(h)</b> تجربة السعادة · <b>f(t)</b> القيمة الزمنية</p>
+        <p class="f-note">من يطارد الدخل (f(m)) وحدَه ويُرهق صحّته وطول الأمد، <b>فستشهد حياته «أزمة ديون» كذلك</b>.</p>
+      </div>
+    </div>
+    <div class="formula-box" id="sec-formula2">
+      <div class="formula-card div">
+        <div class="f-label">قانون القسمة · منشأ أزمة الديون</div>
+        <div class="formula">E = Y / (S <span class="var">×</span> T)</div>
+        <p class="f-note">حين لا يُطالَب الفاعلون <b>إلا بالمسؤولية عن E</b>، فإنّهم يلجأون إلى الديون لتضخيم E الدفتري، إرهاقًا للثقة والمستقبل.</p>
+        <p class="f-note"><b>المقام مُرهَق، والبسط مقتَرض</b> — الازدهار وهمٌ، والديون لازمٌ سدادها.</p>
+      </div>
+      <div class="formula-card div">
+        <div class="f-label">قانون الضرب · مفتاح الحلقة الحميدة</div>
+        <div class="formula">f(m) <span class="var">×</span> f(h) <span class="var">×</span> f(t) <span class="var">&gt;</span> 1</div>
+        <p class="f-note">حين تُقيس النقود القيم الثلاث في آنٍ معًا، <b>يصبح الربح = السعادة + الاستدامة</b>، وتبدأ الضبط الذاتي.</p>
+      </div>
+    </div>
+
+    <div class="section-title" id="sec-what"><span class="sn">01</span><h2>ما الذي يقوله داليو في «أزمة الديون»؟</h2></div>
+    <div class="what-card">
+      <div class="quote">"A debt crisis is a time when debts can no longer be serviced."<br/><span>أزمة الديون هي اللحظة التي لا تعود فيها الديون قابلة للسداد</span></div>
+      <p><b>المصدر</b>: في عام 2018 استخدم راي داليو، مؤسّس صندوق بريدج-ووتر، 48 حالة في كتاب «أزمة الديون» لاستخلاص قوانين الدورة الدَّيَنية. الرؤية الجوهرية: <b>الدَّين هو «استهلاك مقدّم للمستقبل»</b> — فحين تتوقّف سلسلة اقتراضٍ جديد لسداد القديم، تحلّ الأزمة.</p>
+      <p><b>وصفة داليو</b>: «إزالة الرافعة الجميلة» — توليفة من طباعة النقود وإعادة هيكلة الديون لاستهلاك الدَّين بلطف. لكنّ علينا أن نسأل: <b>لماذا نفس الدواء يُفضي إلى بعض الدول إلى تعافٍ خلال عشر سنوات، وإلى أخرى إلى ثلاثة عقود من الضياع؟</b> الجواب مدفون في مضامين قيمة النقود.</p>
+    </div>
+
+    <div class="section-title" id="sec-form"><span class="sn">02</span><h2>كيف تتشكّل الأزمات الكبرى</h2></div>
+
+    <div class="crisis" id="crisis-1929">
+      <div class="head">
+        <div class="year"><div class="yy">1929</div><div class="tag">الكساد العظيم</div></div>
+        <div class="title-box">
+          <h3>احتفال ائتماني يُرهق القدرة الشرائية، تسوية شاملة بعد انفجار الفقاعة</h3>
+          <p class="lead">الرافعة في البورصة تضخّم E، بينما تُفرَّغ القدرة الشرائية (S)، ويُرهَق النظام المالي (T).</p>
+        </div>
+      </div>
+      <div class="body">
+        <div class="arg"><span class="arg-label">برهنة التشكّل · القسمة</span><p>في العشرينات من القرن العشرين، ائتمانٌ ميسَّر وتداولٌ بالهامش للجميع؛ تضخّم E الدفتري بجنون؛ لكنّ الواحد في المئة العليا استحوذت على أكثر من 40% من الثروة، <b>فانخفضت القدرة الشرائية (S) دون 1</b>، وصار معيار الذهب ونظام الرافعة (T) غير قابلين للاستدامة. حين انهارت البورصة عام 1929، انهارت E في لحظة، وY تصاعدت إلى الصفر في سلسلة — «أزمة ديون انكماشية» في نموذجها النمطي.</p></div>
+        <div class="fix"><span class="fix-label">سبيل الخلاص · الصفقة الجديدة</span><ul>
+          <li><b>إصلاح S</b>: الضمان الاجتماعي، إعانات البطالة — إعادة القدرة الشرائية إلى المواطنين</li>
+          <li><b>إصلاح T</b>: التنظيم المصرفي، الخروج من معيار الذهب — إعادة بناء الائتمان طويل الأمد</li>
+          <li><b>إصلاح E</b>: الأشغال العامة، العمل مقابل الإغاثة — إعادة E إلى الإنتاج الحقيقي</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <div class="crisis" id="crisis-2008">
+      <div class="head">
+        <div class="year"><div class="yy">2008</div><div class="tag">أزمة الرهون العقارية</div></div>
+        <div class="title-box">
+          <h3>الائتمان يُقطَّع ويُورَّق، فينهار نظام الثقة</h3>
+          <p class="lead">الابتكار المالي يضخّم E إلى ما لا يُضبط، والائتمان (S) يُرحَّل، والمخاطر (T) تُرجَّأ بلا نهاية.</p>
+        </div>
+      </div>
+      <div class="body">
+        <div class="arg"><span class="arg-label">برهنة التشكّل · القسمة</span><p>قُدّمت القروض العقارية الثانوية في علبٍ عليها ملصق AAA (تزوير لـS)، وسلاسل المشتقات دفعت المخاطر إلى المستقبل (إرهاق لـT)، ورافعة ليمان تجاوزت 30 ضعفًا (تضخيم لـE). <b>لم تنهار المنازل، بل انهارت الثقة</b>.</p></div>
+        <div class="fix"><span class="fix-label">سبيل الخلاص · إعادة البناء المؤسسي</span><ul>
+          <li><b>إنقاذ E</b>: التيسير الكمّي — تجنّب تكرار الكساد العظيم</li>
+          <li><b>إصلاح S</b>: قانون دود-فرانك — إعادة بناء الأخلاق المالية</li>
+          <li><b>إصلاح T</b>: الرقابة الاحترازية الكلية، اختبارات الضغط — «وضع قفل» على الرافعة</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <div class="crisis" id="crisis-japan">
+      <div class="head">
+        <div class="year"><div class="yy">1990</div><div class="tag">فقاعة اليابان</div></div>
+        <div class="title-box">
+          <h3>نموذج فشل في إصلاح E وحده: ثلاثة عقود من الضياع</h3>
+          <p class="lead">أصول متضخّمة (E)، تآكل الإحساس بالعدالة (S)، انعدام الاستدامة بين الأجيال (T).</p>
+        </div>
+      </div>
+      <div class="body">
+        <div class="arg"><span class="arg-label">برهنة التشكّل · القسمة</span><p>بعد اتفاقية بلازا ارتفع الين، وخفّض بنك اليابان الفائدة، فتدفّقت أموال طائلة إلى البورصة والعقارات، وبدت E غليانًا؛ لكن الصناعة الحقيقية (حاضنة تشغيل S) فُرّغت، وشيخوخة السكان (T) أُرهقت. حين انفجرت الفقاعة عام 1990، <b>انهارت E ثمّ نزفت S وT</b>، ودخل الاقتصاد في انكماش الميزانية العمومية.</p></div>
+        <div class="fix"><span class="fix-label">سبيل الخلاص · ضربٌ جاء بعد عشرين عامًا</span><ul>
+          <li><b>المسار الفاشل</b>: فائدة صفرية، تيسير كمّي — إصلاح E وحده</li>
+          <li><b>الصواب الذي فات أوانه</b>: إصلاح S معًا (إعادة هيكلة الديون) وإصلاح T (صناعات الابتكار)</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <div class="crisis" id="crisis-euro">
+      <div class="head">
+        <div class="year"><div class="yy">2010</div><div class="tag">أزمة الديون الأوروبية</div></div>
+        <div class="title-box">
+          <h3>توحّدت العملة، لكن لم تتوحّد المسؤولية المالية ولا الثقة الاجتماعية</h3>
+          <p class="lead">ديون سيادية تُسند E، وانضباط مالي (S) لا ينفّذه أحد، واستدامة (T) تتردّى.</p>
+        </div>
+      </div>
+      <div class="body">
+        <div class="arg"><span class="arg-label">برهنة التشكّل · القسمة</span><p>ركبت اليونان وغيرها من دول الجنوب قطار الفائدة المنخفضة في اليورو، فموّلت الرفاهية المرتفعة بالديون، وبدت E مزدهرة؛ لكنّ انضباط الميزانية (S) لم يُنفَّذ، وأعباء المعاشات (T) تردّت. وحين كشفت أزمة 2008 الحقيقة: خفض التصنيف → ارتفاع كلفة التمويل → انقطاع سلسلة «اقتراضٍ جديد لسداد القديم». <b>توحّدت العملة، لكن لم يُقَس قياس القيمة بشكل موحّد</b>.</p></div>
+        <div class="fix"><span class="fix-label">سبيل الخلاص · ضبط مؤسسي + إصلاح هيكلي</span><ul>
+          <li><b>إنقاذ E</b>: عمليات إعادة التمويل طويلة الأجل OMT لدى البنك المركزي الأوروبي، إسناد السوق</li>
+          <li><b>إصلاح S</b>: الميثاق المالي، آلية الاستقرار الأوروبية — تقييد العجز</li>
+          <li><b>إصلاح T</b>: سوق العمل، تحوّل الصناعات — إعادة تشكيل محرّك النموّ</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <div class="section-title" id="sec-scenes"><span class="sn">03</span><h2>الديون في واقعنا: لا يفلت منها أحد</h2></div>
+    <div class="scenes">
+      <div class="scene"><span class="s-tag">رهن عقاري</span><p>رهن 30 سنة على الكاهل، والأجور لا تواكب الفائدة — يُقفل f(m)، ويُضغط على f(h) وf(t).</p></div>
+      <div class="scene"><span class="s-tag">ديون الشركات</span><p>اقتراضٌ جديد لسداد القديم يبقى حيًّا، فإن انقطع التمويل تَبخَّرت القيمة السوقية في ليلة — E مقتَرض.</p></div>
+      <div class="scene"><span class="s-tag">الاستلقاء</span><p>ما تجنيه في 996 لا يشتري وقت السعادة — f(m) يرتفع، لكن f(h)×f(t) ينخفض، والمجموع يتقلّص.</p></div>
+    </div>
+
+    <div class="section-title" id="sec-books"><span class="sn">04</span><h2>شواهد من الكتب</h2></div>
+    <div class="books">
+      <div class="book"><div class="b-name">«أزمة الديون»</div><div class="b-author">راي داليو</div><p>الدورة الدَّيَنية تدفع الدورة الاقتصادية. تُثبت 48 حالة: <b>الأزمات ليست صدفة، بل هي نتيجة حتمية لتراكم الرافعة</b>؛ «إزالة الرافعة الجميلة» لا تُصلح S وT، بل E فقط.</p></div>
+      <div class="book"><div class="b-name">«دراسة مقارِنة لأزمتين عالميّتين كبيرتين»</div><div class="b-author">المحرّر: ليو هي</div><p>تشابه مذهل بين 1929 و2008: <b>الأزمات تتكوّن دائمًا في «ابتكار مالي + توسّع ائتماني + تأخّر رقابي»</b> — وهي في جوهرها تضخيم لصيغة القسمة.</p></div>
+      <div class="book"><div class="b-name">«بديهيات صناديق الاستثمار المشتركة»</div><div class="b-author">جون بوغ</div><p>العودة إلى القيمة طويلة الأمد (T) والعائد الحقيقي (E) — <b>لا تترك «وهم العائد» يختطف حياتك</b>، فالفائدة المركّبة المعتدلة هي عطاء الزمن.</p></div>
+    </div>
+
+    <div class="section-title" id="sec-fix"><span class="sn">05</span><h2>كيف نُحَلّ: مضامين النقود الجديدة</h2></div>
+    <div class="crisis" id="crisis-fix">
+      <div class="head">
+        <div class="year"><div class="yy">نقود</div><div class="tag">سبيل الخلاص</div></div>
+        <div class="title-box">
+          <h3>حين تقيس النقود القيم الثلاث معًا، تتحوّل القسمة إلى ضرب</h3>
+          <p class="lead">يجب ألا تكون النقود مجرد «رقمًا ماليًّا»، بل مقياسًا موحّدًا للقيم الثلاث E وS وT.</p>
+        </div>
+      </div>
+      <div class="body">
+        <div class="fix"><span class="fix-label">المضمون الأوّل · القيمة الاقتصادية E (القدرة الشرائية)</span><ul>
+          <li>النقود مقابل إنتاج حقيقي من سلع وخدمات — <b>لكلّ فلسٍ خلفه إنتاج</b></li>
+          <li>لا طباعة نقدية بلا إنتاج — يجب أن يكون لكلّ زيادة في الكتلة النقدية سندٌ حقيقي</li>
+        </ul></div>
+        <div class="fix"><span class="fix-label">المضمون الثاني · القيمة الاجتماعية S (الثقة)</span><ul>
+          <li>تداول النقود يعتمد على الثقة الاجتماعية — <b>استقرار قيمة العملة = ائتمان مؤسسي</b></li>
+          <li>تحفيز نقدي للسلوك الذي يخلق فرص عمل ويحسّن التوزيع</li>
+        </ul></div>
+        <div class="fix"><span class="fix-label">المضمون الثالث · القيمة الزمنية T (الاستدامة)</span><ul>
+          <li>النقود وعدٌ عبر الزمن — <b>يجب أن يتحمّل مال اليوم مسؤولية الغد</b></li>
+          <li>إدخال الابتكار والتعليم والاستدامة والإرث بين الأجيال في القياس</li>
+        </ul></div>
+        <div class="twin"><span class="twin-label">القياس الموحّد · مفتاح الحلقة الحميدة</span><p><b>حين تحمل النقود في آنٍ معًا مضامين E وS وT</b>، تستثمر الدول في الثقة والمستقبل، وتربح الشركات بصنعها فرص عمل حقيقية والإرث، ويجد الفرد دخلًا يشتري له السعادة ويراكم له المستقبل — <b>تفقد صيغة القسمة بيئتها، وتدور صيغة الضرب تلقائيًا</b>.</p></div>
+      </div>
+    </div>
+
+    <div class="section-title" id="sec-cycle"><span class="sn">06</span><h2>حلقة حميدة: رابحون ثلاثة — الدول والشركات والأفراد</h2></div>
+    <div class="overview">
+      <div class="overview-wrap">
+      <table>
+        <tr><th>الفاعل</th><th>الحلقة الحميدة في ظلّ مضامين النقود الجديدة</th><th>القيمة</th></tr>
+        <tr><td>الدولة</td><td>الاستثمار في الثقة والمستقبل ← استقرار قيمة العملة وعدالة اجتماعية ← حكم رشيد طويل الأمد</td><td>S+T (القيمة الاجتماعية · القيمة الزمنية)</td></tr>
+        <tr><td>الشركة</td><td>خلق إنتاج حقيقي وفرص عمل ← اكتساب الثقة والعائد طويل الأمد ← قاعدة خالدة</td><td>E+S+T (القيمة الاقتصادية · القيمة الاجتماعية · القيمة الزمنية)</td></tr>
+        <tr><td>الفرد</td><td>دخل يشتري السعادة والنموّ ← خلق واستهلاك إيجابيّ ← تضاعف الحياة</td><td>ثلاثة في واحد</td></tr>
+      </table>
+      </div>
+    </div>
+    <div class="closing">
+      <p><b>الديون ازدهارٌ مستعار، أمّا حفظ القيمة فهو الازدهار الدائم.</b><br/>حين تصير النقود مقياسًا موحّدًا للقيم الثلاث الاقتصادية والاجتماعية والزمنية،<br/>يصير كلّ خلقٍ رصيدًا في معادلة الضرب، وكلّ ثقةٍ وقودًا للحلقة الحميدة.<br/><b>E وS وT معًا أكبر من 1 — هذه هي الشيفرة الجذرية لرابحٍ ثلاثي: الدول والشركات والأفراد.</b></p>
+    </div>
+
+    <div class="section-title" id="sec-insight"><span class="sn">07</span><h2>دروس التوأمة الاقتصادية-العاطفية</h2></div>
+    <div class="roles">
+      <div class="role"><span class="r-tag">درس الثروة</span><p>لا تَعُدَّ «الثروة الدفترية» قيمةً حقيقية. المبرّر الوحيد للاستثمار بالدين هو أن يخلق E وS وT معًا — وإلا فإنّ الازدهار المستعار يُسدَّد يومًا ما بأصله وفوائده.</p></div>
+      <div class="role"><span class="r-tag">درس العاطفة</span><p>أساس النقود هو الثقة. كلّ أزمة ديون تترك في أعماقها جرحًا عميقًا هو إرهاق الثقة — لإصلاح الاقتصاد أصلح أوّلًا الثقة بين الناس والمؤسسات.</p></div>
+      <div class="role"><span class="r-tag">حلّ التوأمة</span><p>اجعل المال يشتري المادة والسعادة والمستقبل معًا — فمعادلة الفرد f(m)×f(h)×f(t) ومعادلة الدولة E×S×T هي في جوهرها الشيء ذاته: <b>نموّ القيم الثلاث معًا هو النموّ الحقيقي</b>.</p></div>
+    </div>
+
+    <div class="section-title" id="sec-faq"><span class="sn">08</span><h2>الأسئلة الشائعة</h2></div>
+    <div class="faq">
+      <div class="faq-item">
+        <p class="q">س: ما الفكرة الجوهرية في «أزمة الديون» لداليو؟</p>
+        <p class="a">ج: الدورة الدَّيَنية تدفع الدورة الاقتصادية — توسّع الائتمان يجلب الازدهار، وحين لا تُسَدَّد الديون تحلّ الأزمة. وهو يدعو إلى «إزالة الرافعة الجميلة» عبر توليفة لطيفة لاستهلاك الدَّين.</p>
+      </div>
+      <div class="faq-item">
+        <p class="q">س: لماذا تتعافى بعض الدول بسرعة بعد الإنقاذ بينما تضيع أخرى ثلاثة عقود؟</p>
+        <p class="a">ج: لأنّ إصلاح E وحده (ضخّ السيولة والإسناد) دون إصلاح S (الثقة والتوزيع) وT (الابتكار والسكان) يُعالج العَرَض لا الداء. تتطلّب صيغة الضرب إصلاح العوامل الثلاثة معًا.</p>
+      </div>
+      <div class="faq-item">
+        <p class="q">س: ما معنى «مضامين النقود الجديدة» وكيف يستخدمها الفرد العادي؟</p>
+        <p class="a">ج: أن تحمل النقود القيم الثلاث الاقتصادية والاجتماعية والزمنية معًا، وأن يقترن كلّ فلسٍ بالثقة والمستقبل. على المستوى الفردي هي الصيغة الجزئية — لا تدع الديون تلتهم صحّتك وعلاقاتك وتراكمك طويل الأمد.</p>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<div class="foot">
+  <div class="brand-line">∞ معهد التوأمة الاقتصادية-العاطفية · Econ-Sentiment Twin Think Tank</div>
+  أُعدّ وفق «قانون حفظ القيمة لمضاعفة الثروة والعاطفة» · المحتوى متوافق مع متطلبات الامتثال الإعلاني · هذا المقال تأمّلٌ فكري، ولا يشكّل نصيحة استثمارية
+</div>
+
+<button id="toTop" title="العودة إلى الأعلى">↑</button>
+<div class="doc-nav">
+  <a class="doc-nav-link" href="../library.html">→ العودة إلى فهرس المكتبة</a>
+  <a class="doc-nav-link" href="index.html">الصفحة الرئيسية بالعربية</a>
+</div>
+</body>
+<script>
+  const bar = document.getElementById('progress');
+  const tocLinks = [...document.querySelectorAll('.toc a')];
+  const targets = tocLinks
+    .map(a => document.getElementById(a.getAttribute('href').slice(1)))
+    .filter(Boolean);
+
+  function updateToc() {
+    let cur = targets[0];
+    for (const el of targets) {
+      if (el.getBoundingClientRect().top <= 120) cur = el;
+    }
+    tocLinks.forEach(a => {
+      a.classList.toggle('active',
+        a.getAttribute('href') === '#' + cur.id);
+    });
+  }
+
+  window.addEventListener('scroll', () => {
+    const h = document.documentElement;
+    const p = h.scrollTop / (h.scrollHeight - h.clientHeight) * 100;
+    bar.style.width = p + '%';
+    document.getElementById('toTop').classList.toggle('show', h.scrollTop > 400);
+    updateToc();
+  }, { passive: true });
+  updateToc();
+
+  document.getElementById('toTop').addEventListener('click', () =>
+    window.scrollTo({ top: 0, behavior: 'smooth' }));
+</script>
+<script src="../assets/footer.js"></script>
+</body>
+</html>

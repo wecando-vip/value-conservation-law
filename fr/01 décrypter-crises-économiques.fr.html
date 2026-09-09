@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="fr" data-page-node-id="yCHEPCyQqtIUmJy04rEj2y">
+<head data-page-node-id="SvFjyjRZkH5OxPGCCE0azS">
+<meta charset="UTF-8" data-page-node-id="vriYtMAL6Dh12prpFV4IWj">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" data-page-node-id="rXO5lw8wABB8CiJlzf47zc">
+<title>Décrypter les Cinq Grandes Crises Économiques — Loi de Conservation de la Valeur Y=E×S×T</title>
+<style>
+  :root {
+    --paper: #faf9f6; --card: #ffffff;
+    --ink: #22272e; --ink-soft: #5b6472; --line: #e6e4dd;
+    --navy: #16324f; --navy-2: #2b5f8a;
+    --gold: #a67c2e; --gold-soft: #f3ead6; --blue-soft: #eef3f8;
+    --green: #2d6a4f; --green-soft: #eaf3e6; --red-soft: #f9ecec;
+    --radius: 12px;
+    --shadow: 0 1px 2px rgba(20,30,40,.05), 0 6px 20px rgba(20,30,40,.05);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font-family: "Alibaba PuHuiTi 2.0","Source Han Sans SC","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+    line-height: 1.9; font-size: 16.5px;
+  }
+  ::selection { background: rgba(166,124,46,.22); }
+  #progress { position: fixed; top: 0; left: 0; height: 2.5px; width: 0; z-index: 1200; background: linear-gradient(90deg, var(--gold), var(--navy-2)); }
+
+  .topbar { position: sticky; top: 0; z-index: 1000; background: rgba(250,249,246,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  .topbar-inner { max-width: 1080px; margin: 0 auto; padding: 10px 28px; display: flex; align-items: center; gap: 12px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--navy); font-size: 15px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .brand .dot { width: 26px; height: 26px; border-radius: 7px; background: linear-gradient(135deg, var(--navy), var(--navy-2)); display: grid; place-items: center; color: #fff; font-size: 13px; }
+  .topbar .meta { margin-left: auto; display: flex; gap: 8px; }
+  .pill { font-size: 12px; padding: 3px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-soft); background: #fff; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .pill.gold { color: var(--gold); border-color: #e2cfa3; background: var(--gold-soft); }
+
+  .hero { text-align: center; padding: 56px 24px 48px;
+    background: radial-gradient(900px 420px at 15% -20%, rgba(43,95,138,.08), transparent 65%),
+                radial-gradient(700px 380px at 88% 0%, rgba(166,124,46,.10), transparent 60%),
+                linear-gradient(180deg, #ffffff 0%, var(--paper) 100%);
+    border-bottom: 1px solid var(--line); }
+  .hero .kicker { display: inline-block; font-size: 13px; letter-spacing: 4px; color: var(--gold); margin-bottom: 16px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .hero h1 { margin: 0 auto 14px; max-width: 820px; font-size: clamp(26px, 4.2vw, 40px); line-height: 1.4; font-weight: 800; color: var(--navy); letter-spacing: 1px; }
+  .hero .divider { width: 64px; height: 3px; margin: 0 auto 16px; background: linear-gradient(90deg, var(--gold), transparent); }
+  .hero .sub { color: var(--ink-soft); font-size: 16.5px; margin: 0 auto 24px; max-width: 660px; }
+  .hero .chips { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+  .hero .chip { font-size: 13.5px; color: var(--navy); background: #fff; border: 1px solid #d8d4c8; padding: 6px 18px; border-radius: 999px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; box-shadow: 0 1px 3px rgba(20,30,40,.06); }
+  .hero .chip b { color: var(--gold); font-weight: 700; }
+
+  .layout { max-width: 1080px; margin: 0 auto; padding: 36px 28px 20px; display: grid; grid-template-columns: 228px minmax(0,1fr); gap: 34px; align-items: start; }
+  .content { min-width: 0; }
+  .content [id] { scroll-margin-top: 84px; }
+
+  .toc-wrap { position: sticky; top: 74px; }
+  .toc { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px 14px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .toc .toc-title { font-size: 12.5px; letter-spacing: 2px; color: var(--gold); margin: 0 0 12px; font-weight: 700; }
+  .toc ul { list-style: none; margin: 0; padding: 0; }
+  .toc li { margin: 1px 0; }
+  .toc a { display: block; padding: 6px 10px; border-radius: 6px; color: var(--ink); text-decoration: none; font-size: 13.5px; border-left: 2px solid transparent; transition: background .15s, color .15s; }
+  .toc a:hover { background: var(--blue-soft); color: var(--navy); }
+  .toc a.active { background: var(--blue-soft); color: var(--navy); border-left-color: var(--navy); font-weight: 700; }
+  .toc ul ul { margin: 2px 0 4px 12px; }
+  .toc ul ul a { font-size: 12.5px; color: var(--ink-soft); padding: 4px 10px; }
+
+  .answer-card { background: linear-gradient(180deg, #fffdf7, #fbf7ee); border: 1px solid #ece2c8; border-radius: var(--radius); padding: 26px 30px; margin-bottom: 36px; box-shadow: var(--shadow); }
+  .answer-card .label { display: inline-block; font-size: 12px; letter-spacing: 2px; color: var(--gold); font-weight: 700; margin-bottom: 10px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .answer-card p { margin: 0 0 10px; }
+  .answer-card p:last-child { margin-bottom: 0; }
+  .answer-card strong { color: var(--navy); }
+
+  .formula-box { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 36px; }
+  .formula-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; box-shadow: var(--shadow); }
+  .formula-card .f-label { font-size: 12.5px; font-weight: 700; letter-spacing: 1.5px; margin-bottom: 10px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .formula-card.mul .f-label { color: var(--green); }
+  .formula-card.div .f-label { color: #a32d2d; }
+  .formula { font-size: 19px; text-align: center; color: var(--navy); font-weight: 700; letter-spacing: 1px; margin: 6px 0 10px; font-family: "Alibaba PuHuiTi 2.0", Georgia, "Times New Roman", serif; }
+  .formula .var { color: var(--gold); }
+  .formula-card .f-note { font-size: 13.5px; color: var(--ink-soft); margin: 0; }
+  .formula-card .f-note b { color: var(--ink); }
+  .formula-card .f-note + .f-note { margin-top: 8px; }
+
+  .section-title { display: flex; align-items: center; gap: 14px; margin: 44px 0 22px; }
+  .section-title .sn { width: 34px; height: 34px; border-radius: 9px; background: linear-gradient(135deg, var(--navy), var(--navy-2)); color: #fff; display: grid; place-items: center; font-size: 14px; font-weight: 700; font-family: Georgia, serif; flex: none; }
+  .section-title h2 { margin: 0; font-size: 23px; color: var(--navy); font-weight: 800; letter-spacing: 1px; }
+
+  .crisis { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin-bottom: 18px; box-shadow: var(--shadow); }
+  .crisis .head { display: grid; grid-template-columns: 108px 1fr; gap: 0; background: linear-gradient(160deg, var(--navy), var(--navy-2)); color: #fff; }
+  .crisis .year { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 16px 8px; text-align: center; border-right: 1px solid rgba(255,255,255,.14); }
+  .crisis .year .yy { font-size: 18px; font-weight: 800; font-family: Georgia, serif; letter-spacing: 1px; }
+  .crisis .year .tag { font-size: 11px; margin-top: 5px; opacity: .85; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; letter-spacing: 2px; }
+  .crisis .title-box { display: flex; flex-direction: column; justify-content: center; padding: 14px 22px; }
+  .crisis .title-box h3 { margin: 0 0 4px; font-size: 18px; font-weight: 800; color: #fff; }
+  .crisis .title-box .lead { font-size: 13.5px; margin: 0; color: rgba(255,255,255,.82); line-height: 1.6; }
+  .crisis .body { padding: 20px 26px; }
+
+  .dim-table { width: 100%; border-collapse: collapse; margin-bottom: 14px; font-size: 13.5px; }
+  .dim-table th { background: var(--blue-soft); color: var(--navy); font-weight: 700; text-align: left; padding: 8px 12px; font-size: 13px; }
+  .dim-table th:first-child { border-radius: 8px 0 0 0; }
+  .dim-table th:last-child { border-radius: 0 8px 0 0; }
+  .dim-table td { padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+  .dim-table tr:last-child td { border-bottom: none; }
+  .dim-table td.dim { font-weight: 700; color: var(--navy); width: 74px; white-space: nowrap; }
+  .dim-table td.fake { color: var(--ink-soft); width: 38%; }
+  .dim-table td.truth { color: var(--ink); }
+  .dim-table td.truth b { color: #a32d2d; }
+  .dim-table .fake-tag, .dim-table .truth-tag { font-size: 11px; font-weight: 700; margin-right: 6px; }
+  .dim-table .fake-tag { color: #a32d2d; }
+  .dim-table .truth-tag { color: var(--green); }
+
+  .arg { background: var(--gold-soft); border-left: 3px solid var(--gold); border-radius: 0 10px 10px 0; padding: 14px 18px; margin-bottom: 14px; font-size: 14.5px; }
+  .arg .arg-label { display: block; font-size: 12px; font-weight: 700; color: var(--gold); letter-spacing: 1.5px; margin-bottom: 6px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .arg p { margin: 0; }
+  .arg p + p { margin-top: 8px; }
+
+  .fix { background: var(--green-soft); border-left: 3px solid var(--green); border-radius: 0 10px 10px 0; padding: 14px 18px; margin-bottom: 14px; font-size: 14.5px; }
+  .fix .fix-label { display: block; font-size: 12px; font-weight: 700; color: var(--green); letter-spacing: 1.5px; margin-bottom: 6px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .fix ul { margin: 0; padding-left: 20px; }
+  .fix li { margin: 4px 0; }
+
+  .twin { background: linear-gradient(180deg, #f4f8f6, #eef3f0); border: 1px solid #d3e3d6; border-radius: var(--radius); padding: 14px 18px; font-size: 14.5px; }
+  .twin .twin-label { display: block; font-size: 12px; font-weight: 700; color: var(--navy); letter-spacing: 1.5px; margin-bottom: 6px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .twin p { margin: 0; }
+
+  .overview { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 24px; margin-bottom: 18px; box-shadow: var(--shadow); }
+  .overview table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .overview th { background: var(--blue-soft); color: var(--navy); font-weight: 700; text-align: left; padding: 8px 10px; }
+  .overview td { padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.65; }
+  .overview tr:last-child td { border-bottom: none; }
+  .overview th:first-child, .overview td:first-child { white-space: nowrap; font-weight: 700; color: var(--navy); }
+  .overview-wrap { overflow-x: auto; }
+
+  .laws { margin: 10px 0 0; }
+  .laws .law { display: flex; gap: 14px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 20px; margin-bottom: 12px; box-shadow: var(--shadow); }
+  .laws .law .num { width: 30px; height: 30px; border-radius: 8px; background: linear-gradient(135deg, var(--navy), var(--navy-2)); color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 14px; flex: none; font-family: Georgia, serif; }
+  .laws .law p { margin: 0; font-size: 14.5px; }
+  .laws .law p b { color: var(--navy); }
+
+  .micro { background: linear-gradient(180deg, #f4f8f6, #eef3f0); border: 1px solid #d3e3d6; border-radius: var(--radius); padding: 24px 28px; margin: 30px 0; }
+  .micro h3 { margin: 0 0 12px; font-size: 17px; color: var(--navy); }
+  .micro .formula { font-size: 18px; }
+  .micro p { font-size: 14.5px; color: var(--ink-soft); margin: 8px 0 0; }
+
+  .roles { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+  .role { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; box-shadow: var(--shadow); }
+  .role .r-tag { display: inline-block; font-size: 12px; font-weight: 700; color: var(--gold); letter-spacing: 2px; margin-bottom: 8px; font-family: "Alibaba PuHuiTi 2.0","PingFang SC","Microsoft YaHei",sans-serif; }
+  .role p { margin: 0; font-size: 14px; line-height: 1.75; }
+
+  .closing { background: linear-gradient(160deg, var(--navy), var(--navy-2)); border-radius: var(--radius); padding: 28px 32px; color: #fff; margin: 20px 0 0; text-align: center; }
+  .closing p { margin: 0; font-size: 16.5px; line-height: 1.9; }
+  .closing b { color: #e8d5a8; }
+
+  .faq { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 28px; box-shadow: var(--shadow); }
+  .faq h3 { margin: 0 0 14px; font-size: 17px; color: var(--navy); }
+  .faq-item { padding: 12px 0; border-bottom: 1px dashed var(--line); }
+  .faq-item:last-child { border-bottom: none; }
+  .faq-item .q { font-weight: 700; color: var(--navy); margin: 0 0 6px; font-size: 15px; }
+  .faq-item .a { margin: 0; font-size: 14.5px; color: var(--ink-soft); }
+
+  .foot { border-top: 1px solid var(--line); text-align: center; padding: 26px 20px 40px; color: var(--ink-soft); font-size: 13.5px; background: #fff; }
+  .foot .brand-line { color: var(--navy); font-weight: 700; margin-bottom: 6px; }
+
+  #toTop { position: fixed; right: 24px; bottom: 24px; width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line); background: #fff; color: var(--navy); font-size: 17px; cursor: pointer; box-shadow: var(--shadow); opacity: 0; pointer-events: none; transition: opacity .25s; }
+  #toTop.show { opacity: 1; pointer-events: auto; }
+
+  @media (max-width: 860px) {
+    .layout { grid-template-columns: 1fr; }
+    .toc-wrap { display: none; }
+    .roles { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 760px) {
+    .formula-box { grid-template-columns: 1fr; }
+    .crisis .head { grid-template-columns: 1fr; }
+    .crisis .year { flex-direction: row; gap: 12px; padding: 10px; border-right: none; border-bottom: 1px solid rgba(255,255,255,.14); }
+    .layout { padding: 24px 16px 10px; }
+    .answer-card, .faq, .overview { padding: 18px; }
+  }
+
+  /* 返回文库导航 */
+  .doc-nav {
+    max-width: 960px; margin: 24px auto 0; padding: 14px 20px;
+    display: flex; gap: 12px; flex-wrap: wrap; justify-content: center;
+    background: var(--blue-soft, #eef3f8); border: 1px solid var(--line, #e6e4dd);
+    border-radius: 10px;
+  }
+  .doc-nav-link {
+    display: inline-block; padding: 6px 18px; border-radius: 999px;
+    font-size: 14px; font-weight: 700; text-decoration: none;
+    color: var(--navy, #16324f); background: #fff;
+    border: 1px solid var(--line, #e6e4dd);
+    transition: all .2s ease;
+  }
+  .doc-nav-link:hover { background: var(--navy, #16324f); color: #fff; text-decoration: none; }
+  /* ---------- La Loi de Conservation de la Valeur · trois cartes d'ouverture (synchro zh) ---------- */
+.law-block{max-width:1080px;margin:26px auto 0;display:flex;flex-direction:column;gap:12px;box-sizing:border-box;}
+.law-card{padding:14px 22px 14px 24px;border:1px solid var(--line,#e6e4dd);border-radius:10px;line-height:1.85;}
+.law-card-label{font-weight:800;font-size:14px;letter-spacing:1px;margin-bottom:8px;display:inline-block;padding:2px 10px;border-radius:4px;}
+.law-card p{margin:0;font-size:15px;line-height:1.9;color:var(--ink,#22272e);}
+.law-card p .ctx{margin-top:6px;display:block;padding:4px 12px;border-radius:4px;font-size:13.5px;line-height:1.7;color:#5c6068;}
+.law-card-concept{background:linear-gradient(135deg,#fbf6e8,#ffffff);border-left:4px solid var(--gold,#a67c2e);}
+.law-card-concept .law-card-label{background:rgba(166,124,46,.12);color:var(--gold,#a67c2e);}
+.law-card-concept .ctx{background:rgba(166,124,46,.08);border-left:3px solid var(--gold,#a67c2e);}
+.law-card-macro{background:linear-gradient(135deg,#eef4fb,#ffffff);border-left:4px solid #2a5a8f;}
+.law-card-macro .law-card-label{background:rgba(42,90,143,.12);color:#2a5a8f;}
+.law-card-macro .ctx{background:rgba(42,90,143,.08);border-left:3px solid #2a5a8f;}
+.law-card-micro{background:linear-gradient(135deg,#ecf3ed,#ffffff);border-left:4px solid #3f7a4a;}
+.law-card-micro .law-card-label{background:rgba(63,122,74,.12);color:#3f7a4a;}
+.law-card-micro .ctx{background:rgba(63,122,74,.08);border-left:3px solid #3f7a4a;}
+
+</style>
+</head>
+<body data-page-node-id="nZf53JvRonsG37RmWOcvZu">
+<div id="progress" data-page-node-id="zZ5TWjFWtv6rMm3W6lrDlf"></div>
+<header class="hero" data-page-node-id="zwDSsShdsxKzIyHWIZum7O">
+  <div class="kicker" data-page-node-id="2KTieCgW3oxSLxOJanFGa7">LOI DE CONSERVATION DE LA VALEUR</div>
+  <h1 data-page-node-id="bUwRXHDvGqaKkRUBdNsePR">Décrypter les Cinq Grandes Crises Économiques par la formule de conservation de la valeur</h1>
+  <div class="divider" data-page-node-id="wQoiW7HtOq2AziHsE8V7rS"></div>
+  <p class="sub" data-page-node-id="CRet1Bkm3HAM4ynF1rmWlm">Utiliser la Loi de Conservation de la Valeur Y = E × S × T pour décrypter comment les crises se forment et comment les résoudre. 1929 · 1990 · 1997 · 2008 · 2010 : cinq scénarios, un même code.</p>
+  <div class="chips" data-page-node-id="LtzwL3Yq7CyFWbsCDgLBrg">
+    <span class="chip" data-page-node-id="wk4dMEVexfkOjB5GkCwM3e">Valeur économique <b data-page-node-id="DgQMGsCmJC8QWIri3TjrUu">E</b></span>
+    <span class="chip" data-page-node-id="eoiP96hVMm3RhA7upEuAGZ">Valeur sociale <b data-page-node-id="8znKCXk4NH1rxEUB88ZvO0">S</b></span>
+    <span class="chip" data-page-node-id="L3d3XGizwaEsy9fMYBSusi">Valeur temporelle <b data-page-node-id="XxIRIE5IRBQ3DA44qDzj2c">T</b></span>
+    <span class="chip" data-page-node-id="fEZ1kPk0xk8bYWDF3rvFvC">Loi de multiplication <b data-page-node-id="FOLiVYxN21m68DjntOozYs">×</b></span>
+  </div>
+</header>
+
+<div class="law-block" data-page-node-id="vwethk7jCkjFRAP2JssvAR">
+  <div class="law-card law-card-concept" data-page-node-id="PCx2yOTi1hYAe3R9njwT7G">
+    <div class="law-card-label" data-page-node-id="9pOEr8yLHHUrGrNiJT2Gje">Loi de Conservation de la Valeur</div>
+    <p data-page-node-id="NnAScbHBU5VQzweUKYOJJU">De même que la loi de conservation de l'énergie est universelle dans la nature, dans la perspective globale de l'économie, de la société et du peuple, <b data-page-node-id="AuXWq5YTJ36QeSxsHClp2c">la valeur économique, la valeur sociale et la valeur temporelle</b> ne se créent ni ne se détruisent : elles ne font que se transformer d'une forme en une autre ou se transférer d'un sujet à un autre, tandis que <b data-page-node-id="1ruFjfb7Mho58KUd19k9nW">la quantité totale de valeur demeure inchangée</b>.</p>
+  </div>
+  <div class="law-card law-card-macro" data-page-node-id="GJJphiYoeCVZyBflGkET7Z">
+    <div class="law-card-label" data-page-node-id="eRdEAomoD3f3iXwrm0tMma">Formule Centrale · Macro</div>
+    <p data-page-node-id="xuF89i0ANev2SL5zgpBVUK"><b data-page-node-id="NNFxGMP00rb1nQpweRb7wC">Macro :</b> Y = E × S × T = <b data-page-node-id="ZWrsxmsCpME6qvRUEgvzvq">Valeur Économique × Valeur Sociale × Valeur Temporelle = Valeur économique et sociale totale</b> <span class="ctx" data-page-node-id="6XtH2tC6KgwyNZijemNpHP">(Dans cet article : E = monnaie · ressources · efficacité ; S = équité · confiance · institutions ; T = durabilité · transmission entre générations)</span></p>
+  </div>
+  <div class="law-card law-card-micro" data-page-node-id="zoANvBGXYLQucmCyMwEfeJ">
+    <div class="law-card-label" data-page-node-id="Sqw9wfURmBhq1tEUrBMYXP">Formule Centrale · Micro</div>
+    <p data-page-node-id="DTwcsSitTuVDCEI0EsXxJi"><b data-page-node-id="OZ1LAMrnPz5VTRzBk46hOF">Micro :</b> y = f(m,h,t) = f(m) × f(h) × f(t) = <b data-page-node-id="OoplsYVR0ySi7mW9oava1m">f(m)valeur monétaire × f(h)expérience de bonheur × f(t)valeur temporelle</b> <span class="ctx" data-page-node-id="VRsxAWzxg2V2dBmJkF2lmU">(Dans cet article : m = monnaie, ressources et efficacité ; h = équité, confiance et institutions ; t = durabilité et équité entre générations)</span></p>
+  </div>
+</div>
+
+<div class="layout" data-page-node-id="5nUuDlKL3CtuNtMLoBGnqJ">
+  <aside class="toc-wrap" data-page-node-id="x25Q4OBaWszKKkc0ZKZ1Ga">
+    <nav class="toc" data-page-node-id="ilmzc5ZZ8EpvFIrmsr7OkI">
+      <p class="toc-title" data-page-node-id="1wxUje5Cnm2bw6W5r8Z9En">SOMMAIRE</p>
+      <ul data-page-node-id="ORCCcUZIWoaZ01EcfmRuGO">
+        <li data-page-node-id="k8rWWENQhmFfJuHmO3DeW6"><a href="#sec-answer" data-page-node-id="ApeVlVKkMeswDQblANpQiU">La réponse en une phrase</a></li>
+        <li data-page-node-id="mG2eAh52MybP6NKjOBQ3U4"><a href="#sec-formula" data-page-node-id="wjRmAUs6zADwrEK1854rTp">D'abord l'étalon : le diagnostic de la loi</a></li>
+        <li data-page-node-id="MzuU8eBPQmiF8Lf9OdsHpl"><a href="#sec-crises" data-page-node-id="lWmxOD6zWPGG5eIja0EJlV">Cinq crises analysées</a>
+          <ul data-page-node-id="iTSV4gYmNcUUiT1c2aBHKw">
+            <li data-page-node-id="C6CpF7ApsKNEqaAvOHA26U"><a href="#crisis-1929" data-page-node-id="YTXczoTXe8pSNeDYwehBWM">1929 Grande Dépression</a></li>
+            <li data-page-node-id="FFWA8IR8BCx3WuNvO2gRAH"><a href="#crisis-1990" data-page-node-id="hpq0N3GUU4uH47NfUEEnOr">1990 Bulle japonaise</a></li>
+            <li data-page-node-id="4DpoalzoocZ01VvdjWCMdG"><a href="#crisis-1997" data-page-node-id="BM47FQ0UfuHtALstXRJVDp">1997 Crise asiatique</a></li>
+            <li data-page-node-id="dniHAC9M64M4X5mRLuzqrD"><a href="#crisis-2008" data-page-node-id="FH5gduQb4FqGR1XkY54rmE">2008 Crise mondiale</a></li>
+            <li data-page-node-id="CnV1Qt5FVC9H5Fxg0rTpST"><a href="#crisis-2010" data-page-node-id="pz6pa7etCPAvNpDZS96zFX">2010 Dette souveraine</a></li>
+          </ul>
+        </li>
+        <li data-page-node-id="6rULiJEKjByPRPdrs65n2X"><a href="#sec-overview" data-page-node-id="XCoJg7OaxFfRBCd9TDrMzw">Vue transversale : le code unifié</a></li>
+        <li data-page-node-id="DOTEyirDzGUUj9yphLAUde"><a href="#sec-insight" data-page-node-id="jVB6zijVeKdJDtkADO47UF">Enseignements universels de la double floraison</a></li>
+        <li data-page-node-id="HJZNXSKuHErdMc7keNBvPC"><a href="#sec-faq" data-page-node-id="21LJbzfrht5APWwOEKcE02">Questions fréquentes</a></li>
+      </ul>
+    </nav>
+  </aside>
+  <main class="content" data-page-node-id="r4yiU5JC0ictSZtnvIoGQV">
+
+    <div class="answer-card" id="sec-answer" data-page-node-id="S97xG23kG1o3jwBAUpDEWK">
+      <span class="label" data-page-node-id="E1GsRBhkpcYyaVU42Xc0Hg">RÉPONSE D'ABORD · UNE PHRASE</span>
+      <p data-page-node-id="cNBitJfXol08YafV7XBetP"><strong data-page-node-id="TLlHIvlcdbmqh6eMqzKBTc">Toute crise économique n'est pas, à l'origine, « l'effondrement soudain de E », mais E amplifié jusqu'à la distorsion, S et T rongés jusqu'à zéro, et finalement la chaîne de multiplication qui se brise.</strong> Ne secourir que E (injections de liquidités, soutien des prix) revient à donner un antipyrétique sans traiter l'inflammation — c'est pourquoi tant de crises connaissent « dix, trente ans perdus ».</p>
+      <p data-page-node-id="X1h3IdE9jzVWtr1phf95dh"><strong data-page-node-id="EzauiWHoAHEqvyPXRHdQFV">Une seule voie de sortie — revenir à la formule de multiplication</strong> : E « vrai » (du virtuel au réel), S « épais » (institutions et confiance), T « long » (durabilité et transmission) — les trois au-dessus de 1, Y se multiplie réellement.</p>
+    </div>
+
+    <div class="formula-box" id="sec-formula" data-page-node-id="Km0HOFlt8vFLNRYuV8Tp9x">
+      <div class="formula-card mul" data-page-node-id="9T1psyY1AT0OgI7BKZ3RCr">
+        <div class="f-label" data-page-node-id="6kJBcIDAorhpDVS1QEOdx4">LOI DE MULTIPLICATION · LES CONDITIONS DE LA PROSPÉRITÉ</div>
+        <div class="formula" data-page-node-id="tQvtjtZuqbA0it6QNudY2U">Y = E <span class="var" data-page-node-id="jOO64nR1hBTSG7FmPSK6GF">×</span> S <span class="var" data-page-node-id="FeI6t1fbiICUELDnGl2BrC">×</span> T</div>
+        <p class="f-note" data-page-node-id="dOJ6GgdisXECau1WJ7suTL"><b data-page-node-id="lBG2A75rDVEEARekUB90Ab">E</b> valeur économique (monnaie · ressources · efficacité) · <b data-page-node-id="4hP0cdqrRLvacjcLAfk1Fz">S</b> valeur sociale (équité · confiance · institutions) · <b data-page-node-id="YamzKTfhMbhSP1ajELzA6l">T</b> valeur temporelle (durabilité · transmission)</p>
+        <p class="f-note" data-page-node-id="S4Uvc1Em8U590CwNPBQSLf">Les trois au-dessus de 1 : entrée en phase de développement ; <b data-page-node-id="IXTIC0i8deLGu8u2n7Bktz">si l'une tombe à zéro ou devient négative, Y s'effondre ou devient négatif</b>.</p>
+      </div>
+      <div class="formula-card div" data-page-node-id="u1FtZZGVUJvW0Z0qeGRHq0">
+        <div class="f-label" data-page-node-id="KaZvPyvEtrCMW1FQgcbiKT">LOI DE DIVISION · L'ORIGINE DES CRISES</div>
+        <div class="formula" data-page-node-id="Nxkdm5D1LhxYDSbhlAQX2c">E = Y / (S <span class="var" data-page-node-id="bfchq7WwE5FhuyxkroKWZ2">×</span> T)</div>
+        <p class="f-note" data-page-node-id="zTQtTAapYZEnP3GlGF69o3">Quand les acteurs de marché <b data-page-node-id="IP1SyR7dKDZzcbc91V4r3K">n'ont pas à répondre de S et T</b>, ils sacrifient instinctivement la valeur sociale et le temps long pour maximiser le E de court terme.</p>
+        <p class="f-note" data-page-node-id="2nIpDHaH2P8XaqIRaCCwl8"><b data-page-node-id="g95itNxvek9y81U8ttoiWy">Réduire le dénominateur, gonfler le numérateur</b> : E paraît superbe, mais les fondations de Y sont minées.</p>
+      </div>
+    </div>
+
+    <div class="section-title" id="sec-crises" data-page-node-id="kic8TuDdcyaPvlxobwyzOo"><span class="sn" data-page-node-id="ChPihSpmQKnsY6Kwjto6zJ">01</span><h2 data-page-node-id="8Ep5tGA3T11usQeXG64uDf">Les cinq crises, une à une</h2></div>
+
+    <div class="crisis" id="crisis-1929" data-page-node-id="k8diRqNImNJbWuTylza3AI">
+      <div class="head" data-page-node-id="A60sfiKQ5XiggyPnMtHRAq">
+        <div class="year" data-page-node-id="ADGqhDNJFz2nTGascFkbeE"><div class="yy" data-page-node-id="bKY2Qh98YAYxXN3YCTMwdN">1929</div><div class="tag" data-page-node-id="uZ83bZYWEd13tYD0OLH3vw">Grande Dépression</div></div>
+        <div class="title-box" data-page-node-id="g1haac0CUbJ4zE2FDjHVVg">
+          <h3 data-page-node-id="GsZ4TbriYAd9fH7omxXaVJ">La prospérité des riches, la consommation des pauvres décrochée</h3>
+          <p class="lead" data-page-node-id="Xk3D03aqNpjzxEPK2E1Gyo">La spéculation à crédit gonfle E, le pouvoir d'achat social (S) et la durabilité institutionnelle (T) sont vidés ; l'éclatement conduit à la liquidation générale.</p>
+        </div>
+      </div>
+      <div class="body" data-page-node-id="hC7Ojztix5qGyPGtw9Ylct">
+        <table class="dim-table" data-page-node-id="rTy06XOGVHAbJqVnzulMsu">
+          <tr data-page-node-id="899JCi5CcuX2c6NPmquF57"><th data-page-node-id="k6D8X7sQ7I8EFMvrGTfYoT">Dimension</th><th data-page-node-id="Xs67SCz5ugf36RCTAIgDih">L'illusion de la prospérité</th><th data-page-node-id="SGpITrmCZsuEfpiC9SrSZb">La vérité de la crise</th></tr>
+          <tr data-page-node-id="XeicdKZRuw1U7pqkuHvuML"><td class="dim" data-page-node-id="qaTJc4OoQowFBWXisWfAWP">E</td><td class="fake" data-page-node-id="uv3KXsFybMGaxxDvalkyLL"><span class="fake-tag" data-page-node-id="Qe9CKoabJGf2oXpQjHnjp0">Illusion</span>Bourse en hausse continue, achat à marge, crédit facile</td><td class="truth" data-page-node-id="T4pcSULFHUgloO1fTHcvLP"><span class="truth-tag" data-page-node-id="2cXAHfzF4gWWOrfJnVF1xh">Vérité</span>E amplifié par la spéculation : le Dow Jones culmine à <b data-page-node-id="TcX9gM2FNKTWU9ZRm8sn3u">381 points</b> en septembre 1929</td></tr>
+          <tr data-page-node-id="gETEC1V2GNbTRIwyzeTXX1"><td class="dim" data-page-node-id="wd0oT9EkVfWyRGlX4JngwW">S</td><td class="fake" data-page-node-id="AihFm3jchZqCHql0ZE51lX"><span class="fake-tag" data-page-node-id="4s1LV0riGKWvge8mpz0ZiN">Illusion</span>Les « années folles »</td><td class="truth" data-page-node-id="6zmQVK8pSEqKsfnN7Gc5V5"><span class="truth-tag" data-page-node-id="omB1ppa3H1jHaMOautBrL7">Vérité</span>Le top 1 % détient <b data-page-node-id="0R8IUXXHcszHT5evyOlXMa">plus de 40 %</b> de la richesse américaine, salaires ouvriers stagnants, pouvoir d'achat vidé</td></tr>
+          <tr data-page-node-id="jx9Gx2uHyNHh33Sonup0Jm"><td class="dim" data-page-node-id="FZK7GydidjVBry6Nin2nXv">T</td><td class="fake" data-page-node-id="KMp3Pu6MARbF0TLeZNegZ2"><span class="fake-tag" data-page-node-id="wx3zB6fpoe9VEgAsr1pzMw">Illusion</span>L'optimisme « tout le monde est génie de la Bourse »</td><td class="truth" data-page-node-id="lC7NKF3RKv3yLu7IFWYU9G"><span class="truth-tag" data-page-node-id="OpB3mZ5CmK5w3yXOKqUZIL">Vérité</span>Levier insoutenable, rigidité de l'étalon-or, guerre douanière : le crédit long terme est hypothéqué</td></tr>
+        </table>
+        <div class="arg" data-page-node-id="O5RYWb2bBxkQRkYRuqlw1n"><span class="arg-label" data-page-node-id="C0cCRmDvv8J9LN6gFQDAr9">Formation · Division</span><p data-page-node-id="f7LhlUhb4JJ4yjRdqjnxcz">Dans la loi de multiplication, E est gonflé par le levier, mais S (pouvoir d'achat social) passe sous 1, T (durabilité institutionnelle) approche 0. À l'éclatement, E s'effondre et Y s'annule en chaîne — la Grande Dépression est fondamentalement le décrochage entre « la prospérité des riches » et « la consommation des pauvres ».</p></div>
+        <div class="fix" data-page-node-id="AwGHnmJHk8EFkyW4sJSBz0"><span class="fix-label" data-page-node-id="BYh3UY4ZWdiehoYZKS8nh2">Solution · Le New Deal</span><ul data-page-node-id="MoMB4jw7iJ9Fwfn4d4Lij3">
+          <li data-page-node-id="Npq4lAn3GeV4wMpc9AzJPe"><b data-page-node-id="Qn60l6lFy5n5lzqKNIj9TV">Réparer S</b> : loi sur la sécurité sociale, secours aux chômeurs, loi sur les relations de travail — rendre le pouvoir d'achat au peuple</li>
+          <li data-page-node-id="mcGbew4gvxgn1mz9UQVdj9"><b data-page-node-id="uuozIvygOvUU13g6I0zcvW">Réparer T</b> : régulation bancaire (Glass-Steagall), assurance des dépôts, sortie de l'étalon-or — reconstruire le crédit long terme</li>
+          <li data-page-node-id="yX50bIcr08T2qAwlF3x2e4"><b data-page-node-id="K6r0cfWjqt736PC5MXSNRC">Réparer E</b> : travaux publics, « travail contre secours » — ramener E vers la création réelle, loin de la spéculation</li>
+        </ul></div>
+        <div class="twin" data-page-node-id="Fzzi92HZhTe0MsTuGA8Sc1"><span class="twin-label" data-page-node-id="qKJ4yPhsF1NIajf8NYCxr3">Perspective de la double floraison</span><p data-page-node-id="4bQkFbuMTx6vmYp7U4aR1i">La sagesse du New Deal : <b data-page-node-id="5QlHMtfKA1Zd1RQN9cfS6e">secourir l'économie, d'abord secourir les gens</b>. Une fois S réparé, E revient réellement.</p></div>
+      </div>
+    </div>
+
+    <div class="crisis" id="crisis-1990" data-page-node-id="VHsMMSF0lAe2uUtKqsooBg">
+      <div class="head" data-page-node-id="EorUxk96gDE3VSsTAh4K2U">
+        <div class="year" data-page-node-id="IyKc4tQdrrkLJ0lPCyPgZ3"><div class="yy" data-page-node-id="1CB8z3VkcvaBqo1bfi1j6S">1990</div><div class="tag" data-page-node-id="NxQcASaUGSD7nfBJBGWWom">Bulle japonaise</div></div>
+        <div class="title-box" data-page-node-id="vT6OzV9BrGETV09oIkiSb8">
+          <h3 data-page-node-id="nLp0mb2YhPxjJNDAdnPkOB">Trente ans de leçon : « la richesse » seule, « le lien humain » absent</h3>
+          <p class="lead" data-page-node-id="4BhnR9Nd9FznhHsBGkjSBY">Prix des actifs gonflés (E), sentiment d'équité sociale érodé (S), durabilité intergénérationnelle à zéro (T) — l'exemple d'un échec qui n'a sauvé que E.</p>
+        </div>
+      </div>
+      <div class="body" data-page-node-id="U8PJfw2kProg2pmSWONCEm">
+        <table class="dim-table" data-page-node-id="GbsRvLnaREmQucAOpFKYoH">
+          <tr data-page-node-id="1G7tBdqpvoUoNx5ReUfAEB"><th data-page-node-id="vMU9eLcwtwsYDMBvq6cBgQ">Dimension</th><th data-page-node-id="pzPkFBxIgm9CW7jVkYAVSq">L'illusion de la prospérité</th><th data-page-node-id="EaJMFuQmNvAtCBnm8CAr5K">La vérité de la crise</th></tr>
+          <tr data-page-node-id="ZIwxpGxuM4kD7k1p59b337"><td class="dim" data-page-node-id="B7Qyh2d3TdRi5bhcrV41Br">E</td><td class="fake" data-page-node-id="URUP2wHoI5binDo1tgjCUc"><span class="fake-tag" data-page-node-id="xfiIXTix2EFFPexgbd3DKN">Illusion</span>Le Nikkei 225 monte à <b data-page-node-id="LSI0I7PLo4qs4iOAMN9jo3">38 915 points</b>, le foncier de Tokyo « pourrait acheter tous les États-Unis »</td><td class="truth" data-page-node-id="kmffwx6fGkt4fENw6iVI6w"><span class="truth-tag" data-page-node-id="X89U9PDNkmBSEIB0e8Eb7Q">Vérité</span>Une grande part de la capitalisation repose sur le foncier et la finance tournant à vide — E très surévalué</td></tr>
+          <tr data-page-node-id="cb1mMnrSFzFHR8UR96ZCgG"><td class="dim" data-page-node-id="7etI5RBdT9COAeqYpVGWoL">S</td><td class="fake" data-page-node-id="OBFHKArbhFfBIpxUYkkW2Q"><span class="fake-tag" data-page-node-id="YjdNzdl9Ded1YPp1DJqNqK">Illusion</span>Emploi à vie, mythe des « cent millions de classes moyennes »</td><td class="truth" data-page-node-id="z1bslFGgQCglnagiwddz6Q"><span class="truth-tag" data-page-node-id="upCEG3qkkfJkoPo5wxtuoK">Vérité</span>Les jeunes ne peuvent acheter un logement, la richesse se concentre dans la classe foncière — équité érodée</td></tr>
+          <tr data-page-node-id="eLppDSVfSYDnDNPgltNl3d"><td class="dim" data-page-node-id="JabjaYgiKmJUpmJ5pnjAro">T</td><td class="fake" data-page-node-id="2tHiOXZp0wUFs7AMvCImoN"><span class="fake-tag" data-page-node-id="4w9S6MUW7Uul9HE4wZrGcm">Illusion</span>Après les accords du Plaza, assouplissement excessif, consensus « toujours monter »</td><td class="truth" data-page-node-id="F8l33eMdG59xOtTzi52mBL"><span class="truth-tag" data-page-node-id="TuGKS1q5I72kv0LgJabZbv">Vérité</span>Fonds détournés du réel, <b data-page-node-id="VippZGFXrdXDdIfbvzP8Cz">vieillissement + hypothèque de la bulle = durabilité intergénérationnelle à zéro</b></td></tr>
+        </table>
+        <div class="arg" data-page-node-id="EeqQeHUDXbMkag95efqdpO"><span class="arg-label" data-page-node-id="Hm1OFHmfh8IMXD4SSkZVPd">Formation · Division</span><p data-page-node-id="bnhECLHcKrIRxKFX50dyWJ">Après les accords du Plaza de 1985, le yen s'apprécie, la banque centrale baisse ses taux : des capitaux massifs se ruent en Bourse et dans l'immobilier. E semble bouillir, mais l'industrie réelle (le support de l'emploi, S) se vide et les prix des actifs (la durabilité, T) sont hypothéqués. L'éclatement de 1990 laisse des créances douteuses massives ; les entreprises entrent dans la « récession de bilan » — E s'effondre, S et T saignent ensemble : la spirale déflationniste de 30 ans.</p></div>
+        <div class="fix" data-page-node-id="IOn9hOnkG74TkAG4XcfuSB"><span class="fix-label" data-page-node-id="IM9GZLCnpYFAMRjoq1dSDC">Solution · La leçon des trente années perdues</span><ul data-page-node-id="UQVT6J450pc2arEUCRTSll">
+          <li data-page-node-id="T9Egzs1BBkpYMuxUMFTdw6"><b data-page-node-id="zLfpm43rqCAsy4aiXsdqAQ">L'exemple d'un échec qui n'a sauvé que E</b> : taux zéro pendant des décennies, QQE massive — mais la demande, la confiance des entreprises (S) et l'élan d'innovation (T) n'ont jamais été réparés</li>
+          <li data-page-node-id="WS80TUCxeVEvwnOfMHqvk4"><b data-page-node-id="hwq1UOBd6mrPKE65MvluAM">La bonne voie</b> : réparer en même temps S (restructuration de la dette, emploi et protection sociale) et T (natalité, industries d'innovation, nouveaux moteurs) — hélas, 20 ans de retard</li>
+        </ul></div>
+        <div class="twin" data-page-node-id="yUJy6f8CwjDv8EiwUXhzkQ"><span class="twin-label" data-page-node-id="Jg1dOJMJ2V5vIWSHg2deJz">Perspective de la double floraison</span><p data-page-node-id="B5ILBAavVGW8VMsyuxDpem">Le Japon est l'anti-modèle par excellence : <b data-page-node-id="svU9y365ySNsyDuetQFXig">« la richesse » seule, « le lien humain » (confiance sociale et espoir de vie) absent depuis longtemps</b>.</p></div>
+      </div>
+    </div>
+
+    <div class="crisis" id="crisis-1997" data-page-node-id="oA6HfynDItxGz5rftqsDAo">
+      <div class="head" data-page-node-id="OZK415e5dOFMng8qlq85zX">
+        <div class="year" data-page-node-id="TsoYvczX8kpT67feUs2AHN"><div class="yy" data-page-node-id="GskiVxnSB0ZJjJncoXCLdT">1997</div><div class="tag" data-page-node-id="7XlzelAAOIAgEl7jbaEpDG">Crise asiatique</div></div>
+        <div class="title-box" data-page-node-id="oEFViP3dcyf1ruuUP8LhUr">
+          <h3 data-page-node-id="sivMcBGZPpydOfAkqDyaVg">La prospérité bâtie sur l'argent rapide, dévorée par l'argent rapide qui s'en va</h3>
+          <p class="lead" data-page-node-id="h65pmTXqVnx52O2RyCMzYQ">Les capitaux chauds à court terme empilent E, la transparence institutionnelle (S) et la durabilité (T) sont faibles ; la fuite panique déclenche les défauts en chaîne.</p>
+        </div>
+      </div>
+      <div class="body" data-page-node-id="xRxf3bJRKJURk0FGRAYyI3">
+        <table class="dim-table" data-page-node-id="pCLAAbAFqfYhTVMEPrtlvS">
+          <tr data-page-node-id="fyESnXzLg5vdQWBZ7itqj0"><th data-page-node-id="PkDPXOGWDvDWxTE0AwtVSZ">Dimension</th><th data-page-node-id="g23AIjEQFZgPlCP98QaYJb">L'illusion de la prospérité</th><th data-page-node-id="KVDIk7Kj2OrqDmem1q9GLc">La vérité de la crise</th></tr>
+          <tr data-page-node-id="3vAxQvFwVklEwSJBLpElHm"><td class="dim" data-page-node-id="DWVangNhjyDrgrl3YRuA4P">E</td><td class="fake" data-page-node-id="fH3DKi2ZMnnG2bNC6suXeK"><span class="fake-tag" data-page-node-id="MmFyv9IzmGXOXqrVSAPX90">Illusion</span>Le « miracle asiatique » : forte croissance, capitaux étrangers affluant</td><td class="truth" data-page-node-id="8NVYKawBYgYv269OwI8sG7"><span class="truth-tag" data-page-node-id="A7Qai8qFtuZ0CfHa4fNhvf">Vérité</span>E bâti sur l'argent chaud : dette extérieure thaïlandaise à court terme disproportionnée, déficit courant persistant</td></tr>
+          <tr data-page-node-id="PWDs6Zn3tCe7lmUisgp7gL"><td class="dim" data-page-node-id="sk7G3GeszbAWSRMzfEZO9t">S</td><td class="fake" data-page-node-id="hz97GIRan8SWtG3KOHbjB4"><span class="fake-tag" data-page-node-id="nDSNAHtT2mgkQdErdenKuv">Illusion</span>La halo de la croissance pilotée par l'État</td><td class="truth" data-page-node-id="w3EaPhUVlDZgujeJhK4ki5"><span class="truth-tag" data-page-node-id="aATzy12V4WlcCtnKbKAFiX">Vérité</span>Capitalisme de copinage, corruption financière, opacité — confiance institutionnelle fragile</td></tr>
+          <tr data-page-node-id="POgpBMNgPrIAsHl4CxcjVG"><td class="dim" data-page-node-id="fJ4HC8S1d4mKJqR2fGgJOA">T</td><td class="fake" data-page-node-id="MI0YtWGuK41sAm2nCKa0J8"><span class="fake-tag" data-page-node-id="AcWixECqDVwf4WHWXjIUii">Illusion</span>Taux fixe + libre circulation des capitaux, le « triangle impossible »</td><td class="truth" data-page-node-id="R6SZx8E5qrxGYmYzqrUs6M"><span class="truth-tag" data-page-node-id="Ufik3zSWlbxUifT5wo4AHJ">Vérité</span>Dette extérieure courte et surcapacités s'accumulent — la soutenabilité extérieure est hypothéquée</td></tr>
+        </table>
+        <div class="arg" data-page-node-id="gDcxSyQw6Me8QZsPdBkAdU"><span class="arg-label" data-page-node-id="r82E2GjY0Tm7qs5cBxmxRl">Formation · Division</span><p data-page-node-id="Od1EQmkV4HzSNuMR7rlYuQ">Les pays d'Asie du Sud-Est attirent les capitaux chauds mondiaux par « taux fixe + taux élevé » : E s'envole à court terme. Mais quand les fondamentaux ne tiennent plus, S (transparence et régulation) ne peut arrêter la fuite, T (soutenabilité extérieure) se dégrade le premier. Attaque sur le baht → panique → effondrement du change → défauts en chaîne.</p></div>
+        <div class="fix" data-page-node-id="v2K7o4DSxbwXKSQdcerreq"><span class="fix-label" data-page-node-id="ir6ZCPYgvdWQtDuiSvBlSk">Solution</span><ul data-page-node-id="MZZ1835hEdMe2DXFkYdKFI">
+          <li data-page-node-id="WONclE7ml1gzOB4cQ0D0me"><b data-page-node-id="NxPT1412lDEO7dW02EDVv7">Aide internationale + réformes structurelles</b> : le FMI stabilise E ; les clés restent la refonte de la régulation financière (S), la flexibilité du change et la montée en gamme (T)</li>
+          <li data-page-node-id="BaLT5VGsTAVzGHg9ZRfCt2"><b data-page-node-id="lAWJPTdLumcG9mIinNJQIS">Cas témoin</b> : la Chine, grâce au contrôle des capitaux (protégeant la stabilité de S et l'autonomie de T), y échappe — preuve de la valeur d'une institution qui empêche la division de courir nue</li>
+        </ul></div>
+        <div class="twin" data-page-node-id="y1yXrAaQEx6NfAigEqHjNL"><span class="twin-label" data-page-node-id="n5XFysRn2fLMLSu8CCiIxi">Perspective de la double floraison</span><p data-page-node-id="gLQDbWWS7zJgas3oCC7j8A">La leçon profonde de la crise asiatique : <b data-page-node-id="bCDCsVCNCqffsg6l08ZRYs">« croître » n'est pas « se développer »</b> — une croissance sans institutions (S) ni durabilité (T) n'est qu'une prospérité empruntée.</p></div>
+      </div>
+    </div>
+
+    <div class="crisis" id="crisis-2008" data-page-node-id="kxijJhFz49MAkZteJaejCL">
+      <div class="head" data-page-node-id="CE4mga4oEWARmlRocixJwc">
+        <div class="year" data-page-node-id="HzPLH1qBQwhqIf7KmqWmUV"><div class="yy" data-page-node-id="uqZANKfbD0cu7c4Uv7JXD7">2008</div><div class="tag" data-page-node-id="Aoy9pYgGiDKwiEuUb7cM5B">Crise mondiale</div></div>
+        <div class="title-box" data-page-node-id="FRAbGrTqAaQDYpy8Ob5LdO">
+          <h3 data-page-node-id="UGgG4xR16M24RbhidzvnK3">Ce n'est pas l'immobilier qui s'est effondré, c'est la « confiance »</h3>
+          <p class="lead" data-page-node-id="RDHtGsBKcUZPB0vm3PauEC">L'innovation financière gonfle E jusqu'au chaos, la confiance (S) est découpée et titrisée, le risque systémique (T) est reporté sans fin — l'apogée de la loi de division.</p>
+        </div>
+      </div>
+      <div class="body" data-page-node-id="eAEiwBL2HGwI0UYHkSNeGp">
+        <table class="dim-table" data-page-node-id="xZU9wKsFWZ1GPxBLDTKMou">
+          <tr data-page-node-id="l9aEL8kkqXG3xkC6ntLD86"><th data-page-node-id="Uzu8eHDafcQK9EmGcRPZJW">Dimension</th><th data-page-node-id="TyJ29HrJ6zOxyF1Xd7L6gf">L'illusion de la prospérité</th><th data-page-node-id="QrfTiF51O8LnlBECvPxa55">La vérité de la crise</th></tr>
+          <tr data-page-node-id="SEO2FsYpVmHXI8rTuTpoJj"><td class="dim" data-page-node-id="TobMxu7TDHUFCZXF5xg3me">E</td><td class="fake" data-page-node-id="n39rjGHyZuRBoS3HvWDJme"><span class="fake-tag" data-page-node-id="tBATIUugsLgkqOg3cE3hte">Illusion</span>Prix immobiliers américains ×2 en 10 ans, dérivés à des dizaines de milliers de milliards</td><td class="truth" data-page-node-id="ASVTCa1p7kgAzTYMXl2IYE"><span class="truth-tag" data-page-node-id="Iqn1toccI0vzl5tAAkPWHT">Vérité</span>E amplifié par l'innovation : levier de Lehman au-delà de <b data-page-node-id="mdfaXDbQg8PM14wBef48FC">30×</b>, banque parallèle hors régulation</td></tr>
+          <tr data-page-node-id="4qFuZN9WrHUG5UeKDyYxD3"><td class="dim" data-page-node-id="3KlGEzB0EmHdlqnpzUDQjA">S</td><td class="fake" data-page-node-id="0B02LkW0tb7BwL1DNVNLLx"><span class="fake-tag" data-page-node-id="gQvEHoC3zQhp9Qncnx8MKL">Illusion</span>Le récit de « la maison pour chacun » par le crédit</td><td class="truth" data-page-node-id="CRlId9UOf4XRXz9vA6TFBk"><span class="truth-tag" data-page-node-id="CG4sIBsaueXABdx64AuNai">Vérité</span>Prêts frauduleux, agences de notation labellisant AAA des actifs toxiques — <b data-page-node-id="k0sY5qHNr9d8DMOkyk7wTB">la confiance sociale systématiquement brisée</b></td></tr>
+          <tr data-page-node-id="BcJKl9v9nJ4nyoHAW3FV7n"><td class="dim" data-page-node-id="sutWucA0wTCMY5uMy6tsF0">T</td><td class="fake" data-page-node-id="eE0ygqpDG3fbvUz0DyWM6Z"><span class="fake-tag" data-page-node-id="Wuh7SME9S1oJJ1SgyazeVZ">Illusion</span>Immobilier « toujours en hausse », risques cédés en cascade</td><td class="truth" data-page-node-id="rvstIa1cjvcTztQe4us3zz"><span class="truth-tag" data-page-node-id="5FpQFUFFBabYfzWcB8VQam">Vérité</span>La chaîne de levier (MBS→CDO→CDS) reporte le risque sans fin — risque systémique hypothéqué</td></tr>
+        </table>
+        <div class="arg" data-page-node-id="3fJuxJX31G6OMjb4DNFuEE"><span class="arg-label" data-page-node-id="7fJEVmYD25aUor6ENB2K9f">Formation · Division</span><p data-page-node-id="FETjb3IBfkimoI3PY45UyP">Les financiers découpent, empaquettent et titrisent cette précieuse valeur S qu'est la confiance, contre un E de court terme astronomique ; en reportant le risque aux générations futures (T gravement hypothéqué). Quand le prix de l'immobilier, seule ancre, baisse, la chaîne CDO/CDS explose en série et la liquidité mondiale gèle. <b data-page-node-id="FDmkwo0MMEmUExevPXfvAo">En un mot : ce n'est pas l'immobilier qui s'est effondré, c'est la « confiance » — et la confiance (S) est précisément le socle de tout le système financier.</b></p></div>
+        <div class="fix" data-page-node-id="kCeLtZ7mdDKiXXSxVSPOMw"><span class="fix-label" data-page-node-id="hTUeQT3rupColWBeG7UEkX">Solution</span><ul data-page-node-id="faO0ECRFZcL2Oj9E8LuAPS">
+          <li data-page-node-id="OC8D9iBP7MV3UQDCgWsQkS"><b data-page-node-id="zkEVE1DxXRGVJa36NG7dpj">Secourir E</b> : trois vagues de QE, sauvetage d'AIG et abandon de Lehman — éviter une nouvelle Grande Dépression</li>
+          <li data-page-node-id="fy2R3H1bzlN8SPfQf4oK34"><b data-page-node-id="fMMEfQMgrRJN4W4AFdZA2c">Réparer S</b> : loi Dodd-Frank, règle Volcker, bureau de protection du consommateur financier — refonder l'éthique financière</li>
+          <li data-page-node-id="tO1ctZDaV7eD8ehhhezgAG"><b data-page-node-id="fvRZ4U5MBsXGGpCP9eVTxR">Réparer T</b> : supervision macroprudentielle, capital supplémentaire pour les établissements systémiques, stress tests — « verrouiller » le levier</li>
+        </ul></div>
+        <div class="twin" data-page-node-id="OhkkkKPdOfF70DCLSHJ80R"><span class="twin-label" data-page-node-id="TZBoXmdAdnCvnjk7zoDlGF">Perspective de la double floraison</span><p data-page-node-id="SDLrO7f5qNJ4ItRsjYrkME">2008 est l'exemple extrême de « la richesse » (ingénierie financière) triomphant de « l'affect » (confiance et humain). Depuis, le monde ramène la finance au service de l'économie réelle : un retour à la formule de multiplication.</p></div>
+      </div>
+    </div>
+
+    <div class="crisis" id="crisis-2010" data-page-node-id="0yJcKiGJT3cKv5fomxiIPo">
+      <div class="head" data-page-node-id="hEnZNeQoFZ95nZwLp9vuex">
+        <div class="year" data-page-node-id="if7pWMIcJxWMZTz73Yk9nD"><div class="yy" data-page-node-id="BhBIruAJ4ekxU45voYv9qh">2010</div><div class="tag" data-page-node-id="ZAsQY8mdm9dtx3Kqa4pVhW">Dette souveraine</div></div>
+        <div class="title-box" data-page-node-id="E4mzv2JDzWvDOnKN3K74NF">
+          <h3 data-page-node-id="58GdN5V6aPGIwzxYGqKvdZ">« Ensemble » sans être « unis » : la crise de la dette par l'absence d'institutions</h3>
+          <p class="lead" data-page-node-id="r368jweYrYSSSeDciMl9Pv">La dette souveraine soutient E à bout de bras, la discipline budgétaire (S) n'est appliquée par personne, la durabilité intergénérationnelle (T) se dégrade — le défaut d'institutions est le mal commun à toutes les crises de dette souveraine.</p>
+        </div>
+      </div>
+      <div class="body" data-page-node-id="M1HFiNXNDH99rCMQcP824m">
+        <table class="dim-table" data-page-node-id="Pq54bkA9Bq0uQKFg5Xkekn">
+          <tr data-page-node-id="ljPqxcS2DsCZqbgYIG8TCD"><th data-page-node-id="M7cW7UBmEsSGs9n4t2pP5x">Dimension</th><th data-page-node-id="lbeapDBl6aa4inhjKlDbPM">L'illusion de la prospérité</th><th data-page-node-id="FACUxCdj7sy3qSCXCmHEvr">La vérité de la crise</th></tr>
+          <tr data-page-node-id="nOFzxRsQKgKaRBFXbvFTvi"><td class="dim" data-page-node-id="pyGlIyIiiTEQUzx140RA9r">E</td><td class="fake" data-page-node-id="EB3ItaNo2Csfh1b2Td0GIK"><span class="fake-tag" data-page-node-id="TOPJUn0yufcHThGUFmZiZl">Illusion</span>Euro unique, haute protection sociale et consommation au sud, coût d'emprunt très bas</td><td class="truth" data-page-node-id="5apBgCJShuzo3zS3KRZQH0"><span class="truth-tag" data-page-node-id="4YSOVnq9vuUaJlwkwazdjC">Vérité</span>E soutenu par la dette : dette publique grecque / PIB au-delà de <b data-page-node-id="8BNTDHqHfNeuT8667KWqwM">150 %</b>, remboursement par emprunt renouvelé</td></tr>
+          <tr data-page-node-id="6sDAszPAmOCgiN9XWtko2s"><td class="dim" data-page-node-id="MhMieGCAD7bKVv6ry2vuKi">S</td><td class="fake" data-page-node-id="jByBNsNPIvQ7i4QEF0Onyr"><span class="fake-tag" data-page-node-id="O7p3fQhAUmF9mG1c3HOflK">Illusion</span>Le halo institutionnel de l'intégration européenne</td><td class="truth" data-page-node-id="da8973kIOys3Ew5mP2IIav"><span class="truth-tag" data-page-node-id="JhiMwsgG9PrWjE1w5qRn1R">Vérité</span>Discipline budgétaire absente, déséquilibres structurels Allemagne / Sud — <b data-page-node-id="WgIJK9kNzhABU7jkhLwVkd">le « bassin de confiance » de l'intégration est vidé</b></td></tr>
+          <tr data-page-node-id="wArYNRW3qhpoBjZ1lPcBSa"><td class="dim" data-page-node-id="zUmzahwZ39FhyLiCCsrPgU">T</td><td class="fake" data-page-node-id="Ooq4BHdGDmd0DJLXKLogfe"><span class="fake-tag" data-page-node-id="yoOQnTNSTl643EtLWjrRYa">Illusion</span>L'euro = la foi du non-défaut</td><td class="truth" data-page-node-id="fsbhFnYlVlbzqiDLPLXP1b"><span class="truth-tag" data-page-node-id="dIYE2BDEWIBbDgCCJESTFj">Vérité</span>Vieillissement, charges de retraite, écarts de productivité croissants — durabilité intergénérationnelle en déclin</td></tr>
+        </table>
+        <div class="arg" data-page-node-id="NdTE0OIyHLmTG67MU4OtSA"><span class="arg-label" data-page-node-id="xwoJnoNeKPgHeoP8NFfWwh">Formation · Division</span><p data-page-node-id="UEHJlpeCdd4aczQW40G7qK">La Grèce et d'autres pays du Sud surfent sur les taux bas de l'euro pour financer un État-providence élevé par l'emprunt : E prospère en apparence. Mais la discipline budgétaire (S) n'est appliquée par personne, la soutenabilité de la dette (T) se dégrade. La crise de 2008 révèle la vérité : dégradation de la note → envolée du coût de financement → rupture du remboursement → crise de défaut. <b data-page-node-id="e7Yx7q0EEhXL8NuKYn2xoe">La monnaie est unifiée, mais la responsabilité budgétaire et la confiance sociale ne le sont pas.</b></p></div>
+        <div class="fix" data-page-node-id="NeLEt3EzOLSee15dlTHuZ4"><span class="fix-label" data-page-node-id="mGF7BmdBk6lyfzoQCs3R9a">Solution</span><ul data-page-node-id="M1oQc35jyQAUZZqp9B8pzB">
+          <li data-page-node-id="JZnglsEBmgISC9wrueZ2gn"><b data-page-node-id="bhcHv90oYrB0k58zxSAD54">Secourir E</b> : OMT de la BCE, LTRO, le « whatever it takes » de Draghi</li>
+          <li data-page-node-id="979ytHLqMQDhcwQ6K6uFOn"><b data-page-node-id="C1Of3NCeTFzbH2XwIC1B1b">Réparer S</b> : pacte budgétaire contraignant les déficits, MES, austérité et réforme des retraites</li>
+          <li data-page-node-id="eVxOtd3BzLDoSOn7J6cXKc"><b data-page-node-id="rKRTfwuBvGsYqj7hh7Yo6o">Réparer T</b> : réformes structurelles (marché du travail, compétitivité, transformation industrielle) pour refonder l'élan de croissance long terme</li>
+        </ul></div>
+        <div class="twin" data-page-node-id="NXIY2XjQTDaGlbDX5YqCHX"><span class="twin-label" data-page-node-id="glOiLtZ0EA0Zv1Co3fmLJp">Perspective de la double floraison</span><p data-page-node-id="KmqDjGdzhN94vIt1w8TC7i">La crise de la dette européenne nous rappelle : <b data-page-node-id="T48ULTmFX1jipIB3XLNfgi">« être ensemble » (marché unifié de E) sans « être unis » (consensus institutionnel de S) ni « marcher loin ensemble » (durabilité intergénérationnelle de T), c'est dormir dans le même lit en rêvant différemment.</b></p></div>
+      </div>
+    </div>
+
+    <div class="section-title" id="sec-overview" data-page-node-id="EdQy6XNuiWMTvJABYfOUQ5"><span class="sn" data-page-node-id="1nayfpvoK5SDVVc0uoh6fX">02</span><h2 data-page-node-id="VzTvJtdvMUE8rHDyHHkG79">Vue transversale : le code unifié des cinq crises</h2></div>
+    <div class="overview" data-page-node-id="WALCqcw3DjY1CMTilCs671">
+      <div class="overview-wrap" data-page-node-id="p1Wy41Fi4pD5Q7cG25WBIL">
+      <table data-page-node-id="xJQAxc07jaCof5B5yFwslD">
+        <tr data-page-node-id="ZJEaOJ50OlTydAMAICviGK"><th data-page-node-id="eVoq0HKii0fypHQ9CkEmhh">Crise</th><th data-page-node-id="Rzr2O2gl30KWB2MFV3Rhxr">Comment E s'est gonflé</th><th data-page-node-id="zBLZMqnJcU0JBv2udXlqoG">S érodé</th><th data-page-node-id="5M2sxJCT5T5qCJCPR1mftW">T hypothéqué</th><th data-page-node-id="HIrBx2fqUuyp1ySSKnDVOM">Clé de la réussite du sauvetage</th></tr>
+        <tr data-page-node-id="gqeRMGO46F6UQDRiaSTgvq"><td data-page-node-id="44qz1BDFalVEHQpShLHVRv">1929 Grande Dépression</td><td data-page-node-id="ymTBAPrRYwjUNDfWVDharH">Spéculation boursière à levier</td><td data-page-node-id="ikDS7LgTFRq0iHW5Wcd61D">Pouvoir d'achat / équité</td><td data-page-node-id="DQTy97AtREHcQqIk1ONVbu">Institutions financières / étalon-or</td><td data-page-node-id="eNBRDo3bECplrLtALsh8N8">Réparer S (pouvoir d'achat) → succès</td></tr>
+        <tr data-page-node-id="BVbp08vw6ALAmKu8fxgWzd"><td data-page-node-id="i2MmIDcZ1FdQvQZDh3HL7t">1990 Japon</td><td data-page-node-id="MrG8axDSGV0IZeYRuvgZAs">Actifs fonciers et boursiers à vide</td><td data-page-node-id="kCQpclDo0FGyHPPVmoIRXc">Équité sociale / emploi réel</td><td data-page-node-id="LIVgMd3aKTRekAhIWbtREM">Démographie / montée en gamme</td><td data-page-node-id="RFOytGidondQHBmSwtBjha">Ne sauver que E → 30 ans d'échec</td></tr>
+        <tr data-page-node-id="O5ENRtqousNDiuetdC06Mz"><td data-page-node-id="4kWGvNYYKfGjv2v9PAk44A">1997 Asie</td><td data-page-node-id="SB86t957RALw2jERP5DWQz">Afflux d'argent chaud court terme</td><td data-page-node-id="ARdIb2Nc3vsR5anPdOtql4">Transparence / régulation</td><td data-page-node-id="Zhf5rcOsEWbR2T8ECVpXT3">Balance extérieure / réserves</td><td data-page-node-id="CTrtKdTYSnqvD9cjKt8nyC">Réparer S + T → reprise</td></tr>
+        <tr data-page-node-id="Q4RpWmvnqCApN1QHB64rMp"><td data-page-node-id="DfD5HZGCShAAY7aT4yqc5k">2008 Monde</td><td data-page-node-id="8M7UzHfJC054LC3lm0lN4G">Innovation des dérivés</td><td data-page-node-id="khTmngu7JzFsnDgFbFnoPE">Confiance / éthique financière</td><td data-page-node-id="ax2K7NS87miznhE2epcwsd">Chaîne de levier / risque systémique</td><td data-page-node-id="48GcdwD7D48taKtZlV1L0r">Institutionnaliser S + T → réparation progressive</td></tr>
+        <tr data-page-node-id="gOs79nVwHyjVrb2iZWYTaF"><td data-page-node-id="AVdYsF7xJwmbEgZ4dprgS4">2010 Dette euro</td><td data-page-node-id="7gsJql9JvJSz1DGyUVHB3K">Expansion de la dette souveraine</td><td data-page-node-id="waWYjBHBuokS29lFdVJeMj">Discipline budgétaire / confiance de l'intégration</td><td data-page-node-id="NcxCEOd5GkJckDKI99EFHD">Dette / structure démographique</td><td data-page-node-id="eX2IXAgCSUFr3euEhFYKc6">Contraintes institutionnelles + réformes structurelles</td></tr>
+      </table>
+      </div>
+    </div>
+    <div class="laws" data-page-node-id="4NSFg8MbM6inBqfWg8sl8f">
+      <div class="law" data-page-node-id="ht8GXJ4I2UcL2vADnMeKo8"><div class="num" data-page-node-id="3ojUtGznGcsEjHVQ2mpLmH">1</div><p data-page-node-id="VdaldyIkrW6RhQoQR6yyYW"><b data-page-node-id="maVXGM4q4PJeKiATrw8yWa">La crise « fuit » toujours d'abord sur S ou T, et ne « s'effondre » qu'ensuite sur E.</b> On fixe la Bourse, l'immobilier, le change — ces indicateurs de E — mais on ignore l'équité, la confiance, les institutions, la durabilité qui se dégradent d'abord.</p></div>
+      <div class="law" data-page-node-id="EbhIaTUksTmel15WFCut9O"><div class="num" data-page-node-id="qVZyNmg5piiEQoroWW7RMA">2</div><p data-page-node-id="Qf3UfSxf4OG8pfKuLXkYun"><b data-page-node-id="6rGuyFruDVYpsnDMYrSAva">La loi de division est la source de tous les maux.</b> Tant que les institutions permettent de « ne répondre que du profit, pas de la société ni de l'avenir », les acteurs choisissent spontanément de sacrifier S et T pour E — mécanisme intime de l'aveuglement et du retard du marché.</p></div>
+      <div class="law" data-page-node-id="D1RtB9XPXGcKQgbATTs9cg"><div class="num" data-page-node-id="p2dbJTi98n1DGJD4sqtJpb">3</div><p data-page-node-id="DoRvMhAMBxyLJaHNxsOgkH"><b data-page-node-id="wD1HUHoLeXy3zdFNqA7ivT">La bonne gouvernance est toujours le retour de la multiplication.</b> E « vrai » (du virtuel au réel), S « épais » (institutions et confiance), T « long » (durabilité et transmission) — les trois au-dessus de 1, Y se multiplie réellement.</p></div>
+    </div>
+
+    <div class="section-title" id="sec-insight" data-page-node-id="IznfG9hQXC2sE2nE798nZr"><span class="sn" data-page-node-id="tYPKa1JY1KIyEDi4IsfWW9">03</span><h2 data-page-node-id="qoztrt6TAudOCdeuBmq1SN">Enseignements universels de la double floraison</h2></div>
+    <div class="roles" data-page-node-id="s1zpy8Yhm8W4dnO8gWXPGH">
+      <div class="role" data-page-node-id="wcrOSApEgqbcjQNO0QUECS"><span class="r-tag" data-page-node-id="GDNhq66qETtButOBlzPYWa">Pour les décideurs</span><p data-page-node-id="cQzAGzvRAXq07tOWzTbA0t">La politique macro ne doit pas fixer le seul PIB (E). Quand inégalités, confiance sociale, qualité institutionnelle et soutenabilité de la dette (S, T) s'alarment ensemble, toute « stimulation par la liquidité » réduit le dénominateur et mine l'avenir. <b data-page-node-id="ifu3fuGCOwbBcNhShYrO3e">La vraie croissance de qualité est une croissance de multiplication où E, S, T avancent de concert.</b></p></div>
+      <div class="role" data-page-node-id="4ajLE2QbtPeyWfgdqi6PFL"><span class="r-tag" data-page-node-id="JovyKz9H0iaSgFrrY1A3nB">Pour les entreprises</span><p data-page-node-id="nyVDLkm6LmRD9EXwhY0Lq6">Courir le profit (E) n'est pas une faute ; mais au prix du bien-être des salariés, de la confiance des clients, de la réputation (S) et de la marque long terme, de la transmission (T), l'argent gagné sera rendu avec intérêts à la première crise. <b data-page-node-id="q2YNwAaQkn2hmzslJ03rt6">Les entreprises qui durent sont celles où « richesse » et « affect » composent ensemble dans le temps.</b></p></div>
+      <div class="role" data-page-node-id="ErFOhoJEMHCgD1cZZ74tXy"><span class="r-tag" data-page-node-id="QEm1xNglAwYdEnRPw3FoGt">Pour l'individu</span><p data-page-node-id="sFYYITKT9nGJlEY3gFXMuF">La formule micro y = f(m) × f(h) × f(t) vaut pareillement — courir le seul revenu (f(m)) en hypothéquant la santé, les relations (f(h)) et l'accumulation long terme (f(t)) expose la vie à sa propre « crise économique ». <b data-page-node-id="ok6zvW47tyUlX3suwBzU9E">La double floraison, c'est faire passer valeur monétaire, expérience du bonheur et intérêts composés du temps au-dessus de 1 ensemble.</b></p></div>
+    </div>
+    <div class="closing" data-page-node-id="C9VcclOmyNzMHRfyZ5pspb">
+      <p data-page-node-id="grC6LxHIuNZj88B90ljNSq"><b data-page-node-id="IBmGPrd7ucBOKMuSpBXSrq">L'histoire ne se répète pas, mais la loi de conservation de la valeur ne manque jamais.</b> Les cinq crises le prouvent : quand « la richesse » (E) oublie qu'elle doit répondre de « l'affect » (S) et de « l'avenir » (T), la multiplication devient division, la prospérité devient crise.<br data-page-node-id="WSK7T0RplghJQ2qprEjSVE"/>Et la voie de sortie est toujours unique : <b data-page-node-id="bjFVDH66jkyNAKgxT7yUbK">faire revenir la valeur à la conservation, ramener la croissance sur la voie multiplicative de E × S × T.</b></p>
+    </div>
+
+    <div class="section-title" id="sec-faq" data-page-node-id="wXJthrgGl1LAI4UlzN7Xsl"><span class="sn" data-page-node-id="eTwrvBxcK90G5hvK6Fqix0">04</span><h2 data-page-node-id="nEjU1zZmGXWCEes4dDnDVL">Questions fréquentes</h2></div>
+    <div class="faq" data-page-node-id="HX3ttTjsNK6ine54Amxyrv">
+      <div class="faq-item" data-page-node-id="3VDb86PkTn06NoSvQ6df6i">
+        <p class="q" data-page-node-id="6DaQguGhKx0FeLHmPysLc6">Q : Pourquoi dire que la crise n'est pas « l'effondrement soudain de E » ?</p>
+        <p class="a" data-page-node-id="v6KZsczo8UpQShhJR02GBk">A : Parce que l'effondrement de E n'est que la surface. Ce qui se dégrade d'abord, c'est S (répartition, confiance, institutions) et T (durabilité) — une fois rongés jusqu'au point critique, le moindre vent fait exploser la chaîne de multiplication.</p>
+      </div>
+      <div class="faq-item" data-page-node-id="JOAgTDvKKmyRBdRa7MFbyW">
+        <p class="q" data-page-node-id="BsZnAV0VinExdl0AVKIahR">Q : Pourquoi les sauvetages échouent-ils souvent, comme les trente années perdues du Japon ?</p>
+        <p class="a" data-page-node-id="Z5MnBgah55IxwYy7pFmSad">A : Parce qu'on « répare E sans réparer S, T ». La liquidité peut soutenir les prix d'actifs, mais pas la demande, la confiance des entreprises (S) ni l'élan d'innovation (T). Donner un antipyrétique sans traiter l'inflammation : la racine du mal demeure.</p>
+      </div>
+      <div class="faq-item" data-page-node-id="fl1GFV3wut0hMOqvqkGEUj">
+        <p class="q" data-page-node-id="39ID5rCmZmk1MuKvblXM5F">Q : Comment une personne ordinaire applique-t-elle cette formule ?</p>
+        <p class="a" data-page-node-id="iTWCN8zT29tKPTwD5xc4as">A : En gérant sa valeur personnelle, regardez en même temps le revenu (f(m)), l'expérience du bonheur (f(h)) et l'accumulation long terme (f(t)) ; ne troquez pas la santé et les relations contre un chiffre comptable de court terme.</p>
+      </div>
+      <div class="faq-item" data-page-node-id="O7VDwCPuqp0Ejn4bdu55Ut">
+        <p class="q" data-page-node-id="sNXQxwDmfYeRjJ1r9qKcM0">Q : D'où viennent les données de cet article ?</p>
+        <p class="a" data-page-node-id="ZUcUGVpEaHFFiXPxmubBgG">A : Les 381 points du Dow, les 38 915 points du Nikkei, la dette grecque au-delà de 150 % du PIB, le levier de Lehman au-delà de 30× sont des données historiques publiques, citées pour l'argumentation — ne constituent pas un conseil en investissement.</p>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<div class="foot" data-page-node-id="Zh3aMwWMmHBSxtKvw9YjGQ">
+  <div class="brand-line" data-page-node-id="0Aw4fx2rnRpovOy5UlOdT0">∞ 财情双生智库 · Econ-Sentiment Twin Think Tank</div>
+  Rédigé selon <i data-page-node-id="AjHNg2F1DAPPlBDwxYCiTv">La Loi de Conservation de la Valeur pour la Multiplication de Richesse et de Bien-être</i> · Contenu conforme à la réglementation publicitaire
+</div>
+
+<button id="toTop" title="Retour en haut" data-page-node-id="ejJhnMtc3ULKlNsyEQIrUA">↑</button>
+<div class="doc-nav" data-page-node-id="1jhbtuL2tpKzDKIyO3lwk0">
+  <a class="doc-nav-link" href="../library.html" data-page-node-id="uj5oo2INSdeQPxCScgtPwJ">← Retour à la Bibliothèque</a>
+  <a class="doc-nav-link" href="../index.html" data-page-node-id="HWMcAF61Ot8hiicW3IopDT">Accueil</a>
+</div>
+
+
+<script src="../assets/footer.js"></script>
+</body>
+<script>
+  const bar = document.getElementById('progress');
+  const tocLinks = [...document.querySelectorAll('.toc a')];
+  const targets = tocLinks
+    .map(a => document.getElementById(a.getAttribute('href').slice(1)))
+    .filter(Boolean);
+
+  function updateToc() {
+    let cur = targets[0];
+    for (const el of targets) {
+      if (el.getBoundingClientRect().top <= 120) cur = el;
+    }
+    tocLinks.forEach(a => {
+      a.classList.toggle('active',
+        a.getAttribute('href') === '#' + cur.id);
+    });
+  }
+
+  window.addEventListener('scroll', () => {
+    const h = document.documentElement;
+    const p = h.scrollTop / (h.scrollHeight - h.clientHeight) * 100;
+    bar.style.width = p + '%';
+    document.getElementById('toTop').classList.toggle('show', h.scrollTop > 400);
+    updateToc();
+  }, { passive: true });
+  updateToc();
+
+  document.getElementById('toTop').addEventListener('click', () =>
+    window.scrollTo({ top: 0, behavior: 'smooth' }));
+</script>
+</html>
