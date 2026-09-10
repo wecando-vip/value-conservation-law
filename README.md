@@ -20,9 +20,17 @@
 
 ![Website](https://img.shields.io/badge/Website-wecando.vip-2b5f8a?logo=google-chrome)
 
-![Files](https://img.shields.io/badge/Pages-154-blue)
+![Files](https://img.shields.io/badge/Pages-300-blue)
 
-> **在线阅读**：[GitHub Pages](https://wecando.vip/value-conservation-law/) · [文库索引 library.html](library.html) · [GitHub 仓库](https://github.com/wecando-vip/value-conservation-law)
+> **🔗 完整导航 · 在线阅读**
+>
+> | 入口 | 链接 |
+> | --- | --- |
+> | 🚀 **项目演示**（官网镜像） | [https://wecando.vip/value-conservation-law/](https://wecando.vip/value-conservation-law/) |
+> | 📚 **文库索引**（语言 × 主题总入口） | [library.html](library.html) |
+> | 🎬 **落地课程**（12 讲 · 4 幕） | [course/index.html](course/index.html) |
+> | 💻 **GitHub 仓库**（源码 · Issue） | [wecando-vip/value-conservation-law](https://github.com/wecando-vip/value-conservation-law) |
+> | 🌐 **GitHub Pages**（静态托管） | [wecando-vip.github.io/value-conservation-law](https://wecando-vip.github.io/value-conservation-law/) |
 
 ---
 
