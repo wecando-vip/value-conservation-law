@@ -5,10 +5,10 @@
    "经济危机解码",
    "The Five Economic Crises Decoded",
    "危机本质 = 除法公式滥用(只对 E 负责)；解药 = 乘法公式",
-   "en/S01 five-economic-crises-value-conservation.en.html",
-   "es/01 descifrando-crisis-economicas.es.html",
-   "fr/01 décrypter-crises-économiques.fr.html",
-   "ar/01 crises-economiques.ar.html"
+   "en/s01-five-economic-crises.en.html",
+   "es/01-descifrando-crisis-economicas.es.html",
+   "fr/01-decrypter-crises-economiques.fr.html",
+   "ar/01-crises-economiques.ar.html"
   ],
   [
    "S02",
@@ -28,7 +28,7 @@
    null,
    null,
    null,
-   "ar/S03 macroeconomics.ar.html"
+   "ar/s03-macroeconomics.ar.html"
   ],
   [
    "S04",
@@ -38,7 +38,7 @@
    null,
    null,
    null,
-   "ar/S04 microeconomics.ar.html"
+   "ar/s04-microeconomics.ar.html"
   ],
   [
    "S05",
@@ -65,9 +65,9 @@
    "中央帝国的财政密码",
    "The Fiscal Code of Central Empires",
    "王朝兴衰 = 经济汲取 E 的边界；破解 = 财政与民共生",
-   "en/S07 fiscal-code-central-empires-value-conservation.en.html",
-   "es/06 codigo-fiscal-imperios-centrales.es.html",
-   "fr/06 code-fiscal-empires-centraux.fr.html",
+   "en/s07-fiscal-code-central-empires.en.html",
+   "es/06-codigo-fiscal-imperios-centrales.es.html",
+   "fr/06-code-fiscal-empires-centraux.fr.html",
    null
   ],
   [
@@ -75,9 +75,9 @@
    "中央帝国三部曲",
    "The Central Empire Trilogy",
    "财政(基础)/军事(骨架)/哲学(灵魂) = E、S、T 的乘除",
-   "en/S08 central-empire-trilogy-value-conservation.en.html",
-   "es/07 trilogia-imperio-central.es.html",
-   "fr/07 trilogie-empire-central.fr.html",
+   "en/s08-central-empire-trilogy.en.html",
+   "es/07-trilogia-imperio-central.es.html",
+   "fr/07-trilogie-empire-central.fr.html",
    null
   ],
   [
@@ -85,9 +85,9 @@
    "历代经济变革得失",
    "Economic Reforms Through the Dynasties",
    "变革成败 = 政府汲取 E 与民间活力 S 的平衡 + 制度稳定 T",
-   "en/S09 economic-reforms-dynasties-value-conservation.en.html",
-   "es/08 reformas-economicas-dinastias.es.html",
-   "fr/08 réformes-économiques-dynasties.fr.html",
+   "en/s09-economic-reforms-dynasties.en.html",
+   "es/08-reformas-economicas-dinastias.es.html",
+   "fr/08-reformes-economiques-dynasties.fr.html",
    null
   ],
   [
@@ -95,9 +95,9 @@
    "中国历代政治得失",
    "The Gains and Losses of Chinese Dynastic Politics",
    "制度兴衰 = 制度与人事配合、与时代配合；破解 = 制度常新",
-   "en/S10 political-gains-losses-dynasties-value-conservation.en.html",
-   "es/09 politica-dinastias-chinas.es.html",
-   "fr/09 politique-dynasties-chinoises.fr.html",
+   "en/s10-political-gains-losses-dynasties.en.html",
+   "es/09-politica-dinastias-chinas.es.html",
+   "fr/09-politique-dynasties-chinoises.fr.html",
    null
   ],
   [
@@ -105,9 +105,9 @@
    "置身事内",
    "Inside the Game: Government and Economic Development",
    "发展型政府 = \"E 单兵突进\"的除法史；破解 = 服务型政府",
-   "en/S11 inside-the-game-value-conservation.en.html",
-   "es/10 dentro-del-juego.es.html",
-   "fr/10 au-coeur-du-jeu.fr.html",
+   "en/s11-inside-the-game.en.html",
+   "es/10-dentro-del-juego.es.html",
+   "fr/10-au-coeur-du-jeu.fr.html",
    null
   ],
   [
@@ -115,9 +115,9 @@
    "大国大城",
    "Great Nation, Great City",
    "人地错配 = 行政干预扭曲要素配置；破解 = 市场决定集聚",
-   "en/S12 great-nation-great-city-value-conservation.en.html",
-   "es/11 gran-nacion-gran-ciudad.es.html",
-   "fr/11 grande-nation-grande-ville.fr.html",
+   "en/s12-great-nation-great-city.en.html",
+   "es/11-gran-nacion-gran-ciudad.es.html",
+   "fr/11-grande-nation-grande-ville.fr.html",
    null
   ],
   [
@@ -135,10 +135,10 @@
    "债务危机与新货币价值内涵",
    "Debt Crises and the New Connotation of Money",
    "债务危机 = E 的时差账(S、T 被透支)；破解 = 新货币价值内涵",
-   "en/S14 debt-crises-new-currency-value.en.html",
-   "es/05 crisis-deuda-nueva-moneda.es.html",
-   "fr/05 crise-dette-nouvelle-monnaie.fr.html",
-   "ar/05 crise-dette-nouvelle-valeur-monetaire.ar.html"
+   "en/s14-debt-crises-new-currency-value.en.html",
+   "es/05-crisis-deuda-nueva-moneda.es.html",
+   "fr/05-crise-dette-nouvelle-monnaie.fr.html",
+   "ar/05-crise-dette-nouvelle-valeur-monetaire.ar.html"
   ],
   [
    "S15",
@@ -245,20 +245,20 @@
    "金融史方法论",
    "Methodology of Financial History",
    "金融史 = 价值的跨时空守恒实验：信用乘法、股份公司与泡沫除法警示",
-   "en/S25 financial-history-methodology-value-conservation.en.html",
-   "es/25 metodologia-historia-financiera.es.html",
-   "fr/25 histoire-financiere-conservation-valeur.fr.html",
-   "ar/S25 financial-history-methodology.ar.html"
+   "en/s25-financial-history-methodology.en.html",
+   "es/25-metodologia-historia-financiera.es.html",
+   "fr/25-histoire-financiere.fr.html",
+   "ar/s25-financial-history-methodology.ar.html"
   ],
   [
    "S26",
    "科技史兴衰",
    "The Rise and Fall of Science and Technology",
    "科技兴衰 = 知识 E、制度 S、时间 T 三乘数的乘除博弈",
-   "en/S26 science-tech-history-rise-fall-value-conservation.en.html",
-   "es/26 historia-ciencia-tecnologia.es.html",
-   "fr/26 essor-declin-technologies-conservation-valeur.fr.html",
-   "ar/S26 science-tech-history-rise-fall.ar.html"
+   "en/s26-science-tech-history-rise-fall.en.html",
+   "es/26-historia-ciencia-tecnologia.es.html",
+   "fr/26-essor-declin-technologies.fr.html",
+   "ar/s26-science-tech-history-rise-fall.ar.html"
   ],
   [
    "S27",
@@ -315,10 +315,10 @@
    "战争论应用",
    "On War in Application",
    "战争是政治的继续：目标·重心·集中的乘法原则与摩擦迷雾",
-   "en/S32 on-war-value-conservation.en.html",
-   "es/30 de-la-guerra-clausewitz.es.html",
-   "fr/44 de-la-guerre-application-conservation-valeur.fr.html",
-   "ar/S32 on-war-application.ar.html"
+   "en/s32-on-war.en.html",
+   "es/30-de-la-guerra-clausewitz.es.html",
+   "fr/44-de-la-guerre-application.fr.html",
+   "ar/s32-on-war-application.ar.html"
   ],
   [
    "S33",
@@ -327,7 +327,7 @@
    "慎战先胜的战略操作系统：不战而屈人之兵的 S 最优解",
    null,
    null,
-   "fr/35 art-de-la-guerre-application-conservation-valeur.fr.html",
+   "fr/35-art-de-la-guerre-application.fr.html",
    null
   ],
   [
@@ -365,50 +365,50 @@
    "群体心理方法论",
    "Methodology of Crowd Psychology",
    "群体心理如何被除法、又如何被乘法：乌合之众到狂热分子的七层坐标",
-   "en/S37 crowd-psychology-methodology-value-conservation.en.html",
-   "es/20 metodologia-psicologia-masas.es.html",
-   "fr/21 psychologie-des-foules-conservation-valeur.fr.html",
-   "ar/S37 crowd-psychology-methodology.ar.html"
+   "en/s37-crowd-psychology-methodology.en.html",
+   "es/20-metodologia-psicologia-masas.es.html",
+   "fr/21-psychologie-des-foules.fr.html",
+   "ar/s37-crowd-psychology-methodology.ar.html"
   ],
   [
    "S38",
    "英语语系国家史",
    "History of English-Speaking Nations",
    "王国到帝国的乘除兴衰：英、美、加、澳、新与七大类经典同一公式",
-   "en/S38 english-speaking-countries-history-value-conservation.en.html",
-   "es/24 historia-paises-angloparlantes.es.html",
+   "en/s38-english-speaking-countries-history.en.html",
+   "es/24-historia-paises-angloparlantes.es.html",
    null,
-   "ar/S38 english-speaking-history.ar.html"
+   "ar/s38-english-speaking-history.ar.html"
   ],
   [
    "S39",
    "西班牙语系国家史",
    "History of Spanish-Speaking Nations",
    "白银帝国的乘除兴衰：西班牙与西属美洲六类经典同一公式",
-   "en/S39 spanish-speaking-world-history-value-conservation.en.html",
-   "es/16 historia-paises-hispanohablantes.es.html",
+   "en/s39-spanish-speaking-world-history.en.html",
+   "es/16-historia-paises-hispanohablantes.es.html",
    null,
-   "ar/S39 hispanic-world-history.ar.html"
+   "ar/s39-hispanic-world-history.ar.html"
   ],
   [
    "S40",
    "阿拉伯语语系国家史",
    "History of Arabic-Speaking Nations",
    "从麦加到巴格达的乘除史诗：半岛、黎凡特、埃及、马格里布六类经典同一公式",
-   "en/S40 arabic-speaking-world-history-value-conservation.en.html",
-   "es/32 historia-paises-arabes.es.html",
-   "fr/17 histoire-monde-arabophone-conservation-valeur.fr.html",
-   "ar/40 nations-arabes.ar.html"
+   "en/s40-arabic-speaking-world-history.en.html",
+   "es/32-historia-paises-arabes.es.html",
+   "fr/17-histoire-monde-arabophone.fr.html",
+   "ar/40-nations-arabes.ar.html"
   ],
   [
    "S41",
    "法语语系国家史",
    "History of French-Speaking Nations",
    "从太阳王到第五共和国的乘除兴衰：法国与法语世界七类经典同一公式",
-   "en/S41 french-speaking-world-history-value-conservation.en.html",
-   "es/29 historia-paises-francofonos.es.html",
-   "fr/16 histoire-monde-francophone-conservation-valeur.fr.html",
-   "ar/S41 francophone-history.ar.html"
+   "en/s41-french-speaking-world-history.en.html",
+   "es/29-historia-paises-francofonos.es.html",
+   "fr/16-histoire-monde-francophone.fr.html",
+   "ar/s41-francophone-history.ar.html"
   ],
   [
    "S42",
@@ -445,17 +445,17 @@
    "日本史方法论",
    "Methodology of Japanese History",
    "圣德太子到明治维新的乘除兴衰：日本史上人物浮沉与王朝更替",
-   "en/S45 japanese-history-methodology-value-conservation.en.html",
-   "es/33 metodologia-historia-japon.es.html",
-   "fr/43 histoire-du-japon-conservation-valeur.fr.html",
-   "ar/S45 japan-history-methodology.ar.html"
+   "en/s45-japanese-history-methodology.en.html",
+   "es/33-metodologia-historia-japon.es.html",
+   "fr/43-histoire-du-japon.fr.html",
+   "ar/s45-japan-history-methodology.ar.html"
   ],
   [
    "S46",
    "犹太教与以色列历史",
    "Judaism and the History of Israel",
    "流散与复国的价值守恒样本：从神殿到文本、从土地到商团",
-   "en/S46 judaism-israel-history-value-conservation.en.html",
+   "en/s46-judaism-israel-history.en.html",
    null,
    null,
    null
@@ -465,30 +465,30 @@
    "美国史方法论",
    "Methodology of American History",
    "建国立宪到冷战霸权的四百年乘除：美国人物浮沉与国家兴衰",
-   "en/S47 american-history-methodology-value-conservation.en.html",
-   "es/22 metodologia-historia-eeuu.es.html",
-   "fr/30 histoire-americaine-conservation-valeur.fr.html",
-   "ar/S47 american-history-methodology.ar.html"
+   "en/s47-american-history-methodology.en.html",
+   "es/22-metodologia-historia-eeuu.es.html",
+   "fr/30-histoire-americaine.fr.html",
+   "ar/s47-american-history-methodology.ar.html"
   ],
   [
    "S48",
    "苏联俄罗斯历史",
    "History of the Soviet Union and Russia",
    "留里克到苏联解体的千年乘除：帝国扩张与制度崩解的价值清算",
-   "en/S48 soviet-russia-history-value-conservation.en.html",
-   "es/28 historia-sovietica-rusa.es.html",
+   "en/s48-soviet-russia-history.en.html",
+   "es/28-historia-sovietica-rusa.es.html",
    null,
-   "ar/S48 soviet-russia-history.ar.html"
+   "ar/s48-soviet-russia-history.ar.html"
   ],
   [
    "S49",
    "英国史方法论",
    "Methodology of English History",
    "大宪章到日不落帝国的乘除兴衰：英国人物浮沉与王朝更替",
-   "en/S49 british-history-methodology-value-conservation.en.html",
-   "es/27 metodologia-historia-britanica.es.html",
-   "fr/33 histoire-britannique-conservation-valeur.fr.html",
-   "ar/S49 british-history-methodology.ar.html"
+   "en/s49-british-history-methodology.en.html",
+   "es/27-metodologia-historia-britanica.es.html",
+   "fr/33-histoire-britannique.fr.html",
+   "ar/s49-british-history-methodology.ar.html"
   ],
   [
    "S50",
@@ -496,9 +496,9 @@
    "Methodology of The Dictator's Handbook",
    "选择人理论与政治生存算法：W/S 联盟比下的乘除兴衰",
    null,
-   "es/21 manual-del-dictador.es.html",
+   "es/21-manual-del-dictador.es.html",
    null,
-   "ar/S50 dictator-handbook.ar.html"
+   "ar/s50-dictator-handbook.ar.html"
   ],
   [
    "S51",
@@ -525,20 +525,20 @@
    "MBTI 十六型人格方法论",
    "Methodology of the MBTI 16-Type Personality",
    "人格类型学的乘除两面：标签化用法是除法、认知地图用法是乘法——从 MBTI 字母到荣格八维功能动力学",
-   "en/S53 mbti-personality-types-value-conservation.en.html",
-   "es/17 metodologia-mbti-16-tipos.es.html",
-   "fr/22 mbti-personnalites-conservation-valeur.fr.html",
-   "ar/S53 mbti-personality-types.ar.html"
+   "en/s53-mbti-personality-types.en.html",
+   "es/17-metodologia-mbti-16-tipos.es.html",
+   "fr/22-mbti-personnalites.fr.html",
+   "ar/s53-mbti-personality-types.ar.html"
   ],
   [
    "S54",
    "星座占星学方法论",
    "Methodology of Astrology",
    "占星作为象征语言体系：宿命标签是除法、象征镜子是乘法——文化产业与自我叙事的 E/S/T 拆解",
-   "en/S54 zodiac-astrology-methodology-value-conservation.en.html",
-   "es/18 metodologia-astrologia.es.html",
-   "fr/34 astrologie-zodiaque-conservation-valeur.fr.html",
-   "ar/S54 astrology-methodology.ar.html"
+   "en/s54-zodiac-astrology-methodology.en.html",
+   "es/18-metodologia-astrologia.es.html",
+   "fr/34-astrologie-zodiaque.fr.html",
+   "ar/s54-astrology-methodology.ar.html"
   ],
   [
    "S55",
@@ -609,6 +609,16 @@
    null,
    null,
    null
+  ],
+  [
+   "S62",
+   "老师困境方法论",
+   "The Methodology of the Teacher's Dilemma",
+   "老师的累不是跑得慢，而是背得太多、借力太少——迎检填表留痕与摊派在乘法底数上做除法；乘法=把时间还给讲台·把成长还给教师（修复时间/尊严/成长/关系四个账户），除法=形式主义层层占用与指标透支（非教学事务·投诉风险·编外阻断·家庭时间被切碎）",
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "E": [
@@ -617,40 +627,40 @@
    "德鲁克管理",
    "Drucker on Management",
    "目标与使命 · 管理 = 让 E 服务于 S 与 T",
-   "en/E01 drucker-management-value-conservation.en.html",
-   "es/34 gestion-drucker.es.html",
-   "fr/18 drucker-management-conservation-valeur.fr.html",
-   "ar/E01 drucker-management.ar.html"
+   "en/e01-drucker-management.en.html",
+   "es/34-gestion-drucker.es.html",
+   "fr/18-drucker-management.fr.html",
+   "ar/e01-drucker-management.ar.html"
   ],
   [
    "E02",
    "战略简史",
    "A Brief History of Strategy",
    "十大战略流派 × 价值守恒 · 战略 = 三价值的长期乘法",
-   "en/E02 brief-history-of-strategy-value-conservation.en.html",
-   "es/35 breve-historia-estrategia.es.html",
-   "fr/39 histoire-de-la-strategie-conservation-valeur.fr.html",
-   "ar/E02 brief-history-of-strategy.ar.html"
+   "en/e02-brief-history-of-strategy.en.html",
+   "es/35-breve-historia-estrategia.es.html",
+   "fr/39-histoire-de-la-strategie.fr.html",
+   "ar/e02-brief-history-of-strategy.ar.html"
   ],
   [
    "E03",
    "组织管理",
    "Organizational Management",
    "价值与组织 · 组织设计 = E/S/T 的协同结构",
-   "en/E03 organizational-management-value-conservation.en.html",
-   "es/40 gestion-organizacional.es.html",
-   "fr/41 management-des-organisations-conservation-valeur.fr.html",
-   "ar/E03 organizational-management.ar.html"
+   "en/e03-organizational-management.en.html",
+   "es/40-gestion-organizacional.es.html",
+   "fr/41-management-des-organisations.fr.html",
+   "ar/e03-organizational-management.ar.html"
   ],
   [
    "E04",
    "人力资源管理",
    "Human Resource Management",
    "组织活力引擎 · 人 = 一切价值的承载者",
-   "en/E04 human-resource-management-value-conservation.en.html",
-   "es/41 gestion-recursos-humanos.es.html",
+   "en/e04-human-resource-management.en.html",
+   "es/41-gestion-recursos-humanos.es.html",
    null,
-   "ar/E04 human-resource-management.ar.html"
+   "ar/e04-human-resource-management.ar.html"
   ],
   [
    "E05",
@@ -660,37 +670,37 @@
    null,
    null,
    null,
-   "ar/E05 compensation-performance.ar.html"
+   "ar/e05-compensation-performance.ar.html"
   ],
   [
    "E06",
    "财务管理",
    "Financial Management",
    "财智双增 · 财务 = 企业 E 的记账与 S/T 的平衡",
-   "en/E06 financial-management-value-conservation.en.html",
-   "es/42 gestion-financiera.es.html",
+   "en/e06-financial-management.en.html",
+   "es/42-gestion-financiera.es.html",
    null,
-   "ar/E06 financial-management.ar.html"
+   "ar/e06-financial-management.ar.html"
   ],
   [
    "E07",
    "营销管理",
    "Marketing Management",
    "价值与顾客 · 营销 = 创造并交付三价值",
-   "en/E07 marketing-management-value-conservation.en.html",
-   "es/43 gestion-marketing.es.html",
-   "fr/29 marketing-management-conservation-valeur.fr.html",
-   "ar/E07 marketing-management.ar.html"
+   "en/e07-marketing-management.en.html",
+   "es/43-gestion-marketing.es.html",
+   "fr/29-marketing-management.fr.html",
+   "ar/e07-marketing-management.ar.html"
   ],
   [
    "E08",
    "企业ESG",
    "Corporate ESG",
    "ESG × E/S/T · 环境、社会、治理 = 企业长期价值的度量衡",
-   "en/E08 corporate-esg-value-conservation.en.html",
-   "es/36 esg-empresarial.es.html",
-   "fr/19 esg-entreprises-conservation-valeur.fr.html",
-   "ar/08 esg-entreprises.ar.html"
+   "en/e08-corporate-esg.en.html",
+   "es/36-esg-empresarial.es.html",
+   "fr/19-esg-entreprises.fr.html",
+   "ar/08-esg-entreprises.ar.html"
   ],
   [
    "E09",
@@ -700,7 +710,7 @@
    null,
    null,
    null,
-   "ar/E09 huawei-methodology.ar.html"
+   "ar/e09-huawei-methodology.ar.html"
   ],
   [
    "E10",
@@ -710,27 +720,27 @@
    null,
    null,
    null,
-   "ar/E10 hejun-consulting.ar.html"
+   "ar/e10-hejun-consulting.ar.html"
   ],
   [
    "E11",
    "麦肯锡方法论",
    "McKinsey Methodology",
    "八本经典 × 价值守恒 · 咨询 = 结构化解决三价值问题",
-   "en/E11 mckinsey-methodology-value-conservation.en.html",
-   "es/31 metodologia-mckinsey.es.html",
-   "fr/38 methodologie-mckinsey-conservation-valeur.fr.html",
-   "ar/E11 mckinsey-methodology.ar.html"
+   "en/e11-mckinsey-methodology.en.html",
+   "es/31-metodologia-mckinsey.es.html",
+   "fr/38-methodologie-mckinsey.fr.html",
+   "ar/e11-mckinsey-methodology.ar.html"
   ],
   [
    "E12",
    "企业兴衰规律",
    "The Rise and Fall of Enterprises",
    "企业兴衰 = 三乘数同步与否：吴晓波四部企业史为案例的乘除纵深",
-   "en/E12 business-rise-fall-patterns-value-conservation.en.html",
-   "es/37 auge-caida-empresas.es.html",
-   "fr/27 essor-declin-entreprises-conservation-valeur.fr.html",
-   "ar/E12 business-rise-fall-patterns.ar.html"
+   "en/e12-business-rise-fall-patterns.en.html",
+   "es/37-auge-caida-empresas.es.html",
+   "fr/27-essor-declin-entreprises.fr.html",
+   "ar/e12-business-rise-fall-patterns.ar.html"
   ],
   [
    "E13",
@@ -740,7 +750,7 @@
    null,
    null,
    null,
-   "ar/E13 ecommerce-industry.ar.html"
+   "ar/e13-ecommerce-industry.ar.html"
   ],
   [
    "E14",
@@ -809,9 +819,9 @@
    "情感婚恋",
    "Emotion and Marriage",
    "心动价值 · 婚恋 = 家庭 S 与 T 的起点",
-   "en/F01 love-and-marriage-value-conservation.en.html",
-   "es/44 amor-y-matrimonio.es.html",
-   "fr/23 amour-et-mariage-conservation-valeur.fr.html",
+   "en/f01-love-and-marriage.en.html",
+   "es/44-amor-y-matrimonio.es.html",
+   "fr/23-amour-et-mariage.fr.html",
    null
   ],
   [
@@ -821,7 +831,7 @@
    "识家·治家·立家的系统之道：婚姻是制度、家庭是系统的微观三因子论证",
    null,
    null,
-   "fr/37 mariage-et-famille-conservation-valeur.fr.html",
+   "fr/37-mariage-et-famille.fr.html",
    null
   ],
   [
@@ -829,9 +839,9 @@
    "亲密关系方法论",
    "Methodology of Intimate Relationships",
    "在爱中经营财情综合价值的跨主体守恒：依恋、沟通与冲突修复",
-   "en/F03 intimate-relationships-methodology-value-conservation.en.html",
-   "es/45 metodologia-relaciones-intimas.es.html",
-   "fr/28 relations-intimes-conservation-valeur.fr.html",
+   "en/f03-intimate-relationships-methodology.en.html",
+   "es/45-metodologia-relaciones-intimas.es.html",
+   "fr/28-relations-intimes.fr.html",
    null
   ],
   [
@@ -839,9 +849,9 @@
    "亲子教育方法论",
    "Methodology of Parenting",
    "亲子关系与子女教育：发展心理学奠基、7 层深度 × 六维画像",
-   "en/F04 parenting-and-education-methodology-value-conservation.en.html",
-   "es/46 metodologia-crianza-hijos.es.html",
-   "fr/24 education-parentale-conservation-valeur.fr.html",
+   "en/f04-parenting-and-education-methodology.en.html",
+   "es/46-metodologia-crianza-hijos.es.html",
+   "fr/24-education-parentale.fr.html",
    null
   ],
   [
@@ -851,7 +861,7 @@
    "婚内财产的乘除论证：法定与约定、共建积累与失守损耗",
    null,
    null,
-   "fr/40 patrimoine-marital-conservation-valeur.fr.html",
+   "fr/40-patrimoine-marital.fr.html",
    null
   ],
   [
@@ -891,49 +901,49 @@
    "突破墨菲定律",
    "Breaking Free of Murphy's Law",
    "墨菲定律 = 除法自动运行；破解 = 清单/备份/余量",
-   "en/P01 break-free-murphys-law-value-conservation.en.html",
-   "es/02 rompiendo-ley-murphy.es.html",
-   "fr/02 briser-loi-murphy.fr.html",
-   "ar/P01 break-free-murphys-law.ar.html"
+   "en/p01-break-free-murphys-law.en.html",
+   "es/02-rompiendo-ley-murphy.es.html",
+   "fr/02-briser-loi-murphy.fr.html",
+   "ar/p01-break-free-murphys-law.ar.html"
   ],
   [
    "P02",
    "帕金森定律",
    "Parkinson's Law",
    "帕金森定律 = 时间价值 T 失效；破解 = 时间盒/交付标准",
-   "en/P02 parkinsons-law-value-conservation.en.html",
-   "es/03 ley-parkinson.es.html",
-   "fr/03 loi-parkinson.fr.html",
-   "ar/P02 parkinsons-law.ar.html"
+   "en/p02-parkinsons-law.en.html",
+   "es/03-ley-parkinson.es.html",
+   "fr/03-loi-parkinson.fr.html",
+   "ar/p02-parkinsons-law.ar.html"
   ],
   [
    "P03",
    "彼得原理",
    "The Peter Principle",
    "彼得原理 = 晋升只看过去 E；破解 = 胜任力晋升/双轨制",
-   "en/P03 peter-principle-value-conservation.en.html",
-   "es/04 principio-peter.es.html",
-   "fr/04 principe-peter.fr.html",
-   "ar/P03 peter-principle.ar.html"
+   "en/p03-peter-principle.en.html",
+   "es/04-principio-peter.es.html",
+   "fr/04-principe-peter.fr.html",
+   "ar/p03-peter-principle.ar.html"
   ],
   [
    "P04",
    "熵增定律",
    "The Law of Entropy Increase",
    "熵增 = 孤立系统必然失序；破解 = 负熵输入(开放+做功+秩序)",
-   "en/P04 entropy-law-value-conservation.en.html",
-   "es/12 ley-entropia.es.html",
-   "fr/12 loi-entropie.fr.html",
-   "ar/12 loi-entropie.ar.html"
+   "en/p04-entropy-law.en.html",
+   "es/12-ley-entropia.es.html",
+   "fr/12-loi-entropie.fr.html",
+   "ar/12-loi-entropie.ar.html"
   ],
   [
    "P05",
    "易经三易",
    "The Three Changes of the I Ching",
    "简易(一个公式)/变易(与时偕行)/不易(乘法定律)",
-   "en/P05 yi-jing-three-changes-value-conservation.en.html",
-   "es/13 tres-cambios-iching.es.html",
-   "fr/13 trois-changements-iching.fr.html",
+   "en/p05-yi-jing-three-changes.en.html",
+   "es/13-tres-cambios-iching.es.html",
+   "fr/13-trois-changements-iching.fr.html",
    null
   ],
   [
@@ -941,9 +951,9 @@
    "道德经天道人道",
    "The Heavenly Way and the Human Way",
    "天道损有余补不足；人道损不足奉有余；破解 = 以有余奉天下",
-   "en/P06 tao-te-ching-heavenly-way-value-conservation.en.html",
-   "es/14 camino-cielo-camino-humano.es.html",
-   "fr/14 voie-céleste-voie-humaine.fr.html",
+   "en/p06-tao-te-ching-heavenly-way.en.html",
+   "es/14-camino-cielo-camino-humano.es.html",
+   "fr/14-voie-celeste-voie-humaine.fr.html",
    null
   ],
   [
@@ -951,19 +961,19 @@
    "人类简史",
    "Sapiens: A Brief History of Humankind",
    "虚构故事构建协作(S)；金钱只计量 E；破解 = 三价值统一计量",
-   "en/P07 sapiens-value-conservation.en.html",
-   "es/15 sapiens.es.html",
-   "fr/15 sapiens.fr.html",
-   "ar/P07 sapiens.ar.html"
+   "en/p07-sapiens.en.html",
+   "es/15-sapiens.es.html",
+   "fr/15-sapiens.fr.html",
+   "ar/p07-sapiens.ar.html"
   ],
   [
    "P08",
    "佛家思想应用",
    "Buddhist Thought in Application",
    "看破除法、实证乘法的的心性科学系统：缘起性空与八正道阶梯",
-   "en/P08 buddhism-thought-value-conservation.en.html",
-   "es/39 aplicacion-budismo.es.html",
-   "fr/31 pensee-bouddhiste-conservation-valeur.fr.html",
+   "en/p08-buddhism-thought.en.html",
+   "es/39-aplicacion-budismo.es.html",
+   "fr/31-pensee-bouddhiste.fr.html",
    null
   ],
   [
@@ -971,9 +981,9 @@
    "儒家思想应用",
    "Confucian Thought in Application",
    "内圣外王的心性操作系统：修齐治平的 E/S/T 扩展链",
-   "en/P09 confucianism-thought-value-conservation.en.html",
-   "es/47 aplicacion-confucianismo.es.html",
-   "fr/32 pensee-confucienne-conservation-valeur.fr.html",
+   "en/p09-confucianism-thought.en.html",
+   "es/47-aplicacion-confucianismo.es.html",
+   "fr/32-pensee-confucienne.fr.html",
    null
   ],
   [
@@ -981,9 +991,9 @@
    "道家思想应用",
    "Taoist Thought in Application",
    "道法自然的调衡系统：无为而治的最小干预乘法与周期预警",
-   "en/P10 taoism-thought-value-conservation.en.html",
-   "es/38 aplicacion-taoismo.es.html",
-   "fr/42 pensee-taoiste-conservation-valeur.fr.html",
+   "en/p10-taoism-thought.en.html",
+   "es/38-aplicacion-taoismo.es.html",
+   "fr/42-pensee-taoiste.fr.html",
    null
   ],
   [
@@ -1001,10 +1011,10 @@
    "西方哲学史方法论",
    "Methodology of Western Philosophy",
    "意义与价值的 2500 年守恒史：从古希腊逻各斯到尼采的乘除演进",
-   "en/P12 western-philosophy-history-value-conservation.en.html",
-   "es/19 metodologia-historia-filosofia.es.html",
-   "fr/20 philosophie-occidentale-conservation-valeur.fr.html",
-   "ar/P12 western-philosophy-history.ar.html"
+   "en/p12-western-philosophy-history.en.html",
+   "es/19-metodologia-historia-filosofia.es.html",
+   "fr/20-philosophie-occidentale.fr.html",
+   "ar/p12-western-philosophy-history.ar.html"
   ],
   [
    "P13",
@@ -1013,7 +1023,7 @@
    "精神价值的跨时空守恒：抒情与叙事传统、经典化的乘法机制",
    null,
    null,
-   "fr/45 histoire-de-la-litterature-conservation-valeur.fr.html",
+   "fr/45-histoire-de-la-litterature.fr.html",
    null
   ],
   [
@@ -1022,8 +1032,8 @@
    "Methodology of Art History",
    "把不可言说之美固化为形并跨时空守恒：写意与写实的乘除对照",
    null,
-   "es/23 metodologia-historia-arte.es.html",
-   "fr/36 histoire-de-lart-conservation-valeur.fr.html",
+   "es/23-metodologia-historia-arte.es.html",
+   "fr/36-histoire-de-lart.fr.html",
    null
   ],
   [

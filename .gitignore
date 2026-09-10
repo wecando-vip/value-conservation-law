@@ -16,6 +16,7 @@ Thumbs.db
 !/es/
 !/fr/
 !/ar/
+!/course/
 !/assets/
 !/images/
 !/embed/
@@ -26,7 +27,7 @@ Thumbs.db
 !/library-enterprise.html
 !/library-family.html
 !/library-personal.html
-!/价值守恒定律_量化统计系统分析.html
+!/quant-analysis-value-conservation.html
 !/README.md
 !/LICENSE
 !/llms.txt
