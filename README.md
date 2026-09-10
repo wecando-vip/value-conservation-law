@@ -4,23 +4,7 @@
 
 > 财情倍增，价值守恒 —— 重构经济社会度量衡，开辟统一大市场新路径
 
-![Static Badge](https://img.shields.io/badge/%E6%96%87%E6%A1%A3-Document-16324f)
-
-
-
-![English](https://img.shields.io/badge/English-Readme%20EN-2b5f8a)
-
-
-
-![License](https://img.shields.io/badge/License-CC%20BY--NC%204.0-a67c2e)
-
-![Pure HTML](https://img.shields.io/badge/Pure-HTML%2FCSS%2FJS-f3ead6)
-
-![GitHub](https://img.shields.io/badge/GitHub-wecando--vip%2Fvalue--conservation--law-16324f?logo=github)
-
-![Website](https://img.shields.io/badge/Website-wecando.vip-2b5f8a?logo=google-chrome)
-
-![Files](https://img.shields.io/badge/Pages-300-blue)
+![Static Badge](https://img.shields.io/badge/%E6%96%87%E6%A1%A3-Document-16324f) ![English](https://img.shields.io/badge/English-Readme%20EN-2b5f8a) ![License](https://img.shields.io/badge/License-CC%20BY--NC%204.0-a67c2e) ![Pure HTML](https://img.shields.io/badge/Pure-HTML%2FCSS%2FJS-f3ead6) ![GitHub](https://img.shields.io/badge/GitHub-wecando--vip%2Fvalue--conservation--law-16324f?logo=github) ![Website](https://img.shields.io/badge/Website-wecando.vip-2b5f8a?logo=google-chrome) ![Files](https://img.shields.io/badge/Pages-300-blue)
 
 > **🔗 完整导航 · 在线阅读**
 >
