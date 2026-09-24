@@ -2,7 +2,7 @@
 
 > 统一大市场价值计量及价值倍增引导系统：以价值守恒定律 `Y = E × S × T`（经济价值 × 社会价值 × 时间价值）论证经济、社会、企业与个人的兴衰规律。价值既不会凭空产生，也不会凭空消失，只会转化与转移，总量守恒；乘则兴，除则衰。
 >
-> 语言：中文（zh，106 篇）/ English（46）/ Español（47）/ Français（45）/ العربية（38）· 许可：CC BY-NC 4.0（署名-非商业性使用）· 作者：财情双生智库 Econ-Sentiment Twin Think Tank · 仓库：https://github.com/wecando-vip/value-conservation-law
+> 语言：中文（zh，115 篇）/ English（46）/ Español（47）/ Français（45）/ العربية（38）· 许可：CC BY-NC 4.0（署名-非商业性使用）· 作者：财情双生智库 Econ-Sentiment Twin Think Tank · 仓库：https://github.com/wecando-vip/value-conservation-law
 
 ## 核心入口 Core Pages
 - [首页 · 中文](https://wecando.vip/value-conservation-law/index.html): 理论总纲 · 宏观公式 Y=E×S×T 与微观公式 y=f(m)×f(h)×f(t) · 三色三卡开篇
@@ -14,7 +14,7 @@
 - 课程分幕：[第一幕 开场·换脑宣言 01–05 讲](https://wecando.vip/value-conservation-law/course/act1-opening-ep01-05.html) · [第二幕 冲突·除法的世界 06–09 讲](https://wecando.vip/value-conservation-law/course/act2-conflict-ep06-09.html) · [第三幕 逆转·把乘法装回家 10–11 讲](https://wecando.vip/value-conservation-law/course/act3-reversal-ep10-11.html) · [第四幕 结局·给人生换脑 第12讲](https://wecando.vip/value-conservation-law/course/act4-finale-ep12.html)
 
 
-## 中文文库 · 国家 · 经济社会（S01–S62，62 篇）
+## 中文文库 · 国家 · 经济社会（S01–S65，65 篇）
 - [S01 经济危机解码](https://wecando.vip/value-conservation-law/zh/s01-economic-crises.html): 危机本质 = 除法公式滥用(只对 E 负责)；解药 = 乘法公式
 - [S02 政治经济学](https://wecando.vip/value-conservation-law/zh/s02-political-economy.html): 中国特色社会主义政治经济学 · 宏观价值分配的理论根基
 - [S03 宏观经济学](https://wecando.vip/value-conservation-law/zh/s03-macroeconomics.html): 总量视角 · 增长、就业、通胀 = 宏观经济三价值
@@ -77,8 +77,11 @@
 - [S60 宋词方法论](https://wecando.vip/value-conservation-law/zh/s60-song-ci.html): 读原作·依谱试声·知人论世·兴发感动·由词入道是乘法；只背不读·贴标签·应试模板是除法——《全宋词》近两万首 × 千年流传 × 跨代复利
 - [S61 走出隐性奴役创造共赢方法论](https://wecando.vip/value-conservation-law/zh/s61-hidden-servitude.html): 不是没有自由，而是只有「选择的名义」没有「承担代价的能力」——七重软性控制 × Y=E×S×T；乘法=能力自由（退出基金·可迁移技能·认知主权·真实支配·主动劳动·代际开放），除法=隐性依附（高退出成本·受限流动·财产侵蚀·负债循环·恐惧驱动·选择窄化）
 - [S62 老师困境方法论](https://wecando.vip/value-conservation-law/zh/s62-teacher-dilemma.html): 老师的累不是跑得慢，而是背得太多、借力太少——迎检填表留痕与摊派在乘法底数上做除法；乘法=把时间还给讲台·把成长还给教师（修复时间/尊严/成长/关系四个账户），除法=形式主义层层占用与指标透支（非教学事务·投诉风险·编外阻断·家庭时间被切碎）
+- [S63 性萧条关联分析](https://wecando.vip/value-conservation-law/zh/s63-sex-recession.html): 性萧条与经济、社会、治安、个人成长、幸福的关联结构——美国成年人口「每周至少一次性生活」比例由 1990 年约 55% 降至 2024 年约 37%、18—29 岁过去一年无性比例由 12% 升至 24%；中国 27—35 岁「无性者」15 年间男性增近 5 倍、女性增近 14 倍。乘法=夺回时间与注意力（破局六力），除法=工时挤压·屏幕重分配·竞争性储蓄·羞耻叙事·冲突升级·关系被降级为「队友/共育」
+- [S64 反腐方法论分析](https://wecando.vip/value-conservation-law/zh/s64-anti-corruption.html): 腐败是机会结构的稳定产出，不是道德波动——克利特加德公式 C=M+D−A（垄断＋自由裁量−问责）；王春瑜《中国反贪史》总结的王朝周期率（初期狠抓→中期有名无实→末期失控→覆灭）；麦克莫兰「公共权威的私家化」；张宏杰「高薪未必养廉，但低薪一定腐败」。乘法=透明化·降低自由裁量·问责可追溯·俸禄匹配·规则确定性·元制度建设，除法=信息封闭·财权事权错配·俸禄脱节·垄断裁量叠加·问责缺失·运动式治理依赖
+- [S65 组织兴衰方法论](https://wecando.vip/value-conservation-law/zh/s65-organization-rise-fall.html): 组织不是死于敌人而是死于结构——米歇尔斯「寡头统治铁律」（「组织处处意味着寡头统治」，寡头化最关键的根源是「领导人在技术上的不可或缺性」）；帕尼比昂科「形成史与制度化」（制度化程度越高，越可能建立来源多样化、定期的资金流，从而免于外部控制）；迪韦尔热定律；朱子彦《中国朋党史》的「血缘地缘宗法纽带 + 权力财富再分配」。乘法=资源多元化·制度化沉淀·降低不可替代性·开放晋升·目标校准·交接制度化，除法=单一资源依赖·寡头化·人身依附·目标漂移·忠诚高于能力·交接无规则
 
-## 中文文库 · 企业（E01–E19）
+## 中文文库 · 企业（E01–E20）
 - [E01 德鲁克管理](https://wecando.vip/value-conservation-law/zh/e01-drucker-management.html): 目标与使命 · 管理 = 让 E 服务于 S 与 T
 - [E02 战略简史](https://wecando.vip/value-conservation-law/zh/e02-strategy-history.html): 十大战略流派 × 价值守恒 · 战略 = 三价值的长期乘法
 - [E03 组织管理](https://wecando.vip/value-conservation-law/zh/e03-organization-management.html): 价值与组织 · 组织设计 = E/S/T 的协同结构
@@ -98,8 +101,9 @@
 - [E17 危机管理与危机公关方法论](https://wecando.vip/value-conservation-law/zh/e17-crisis-pr-management.html): 危机公关让被冲击的价值回到守恒位置：坦诚修复是乘法，掩盖拖延是除法
 - [E18 并购重组方法论](https://wecando.vip/value-conservation-law/zh/e18-mergers-acquisitions.html): 并购重组让价值在主体与时间之间再配置：协同兑现把 1+1 乘成大于 2 是整合的乘法；溢价转移与商誉减值只是除法的守恒清算
 - [E19 不良资产方法论](https://wecando.vip/value-conservation-law/zh/e19-distressed-assets.html): 不良资产不是没有价值，而是价值的错配与再配置：把错配冻结的价值放回现金流轨道是处置的乘法；贱卖拖烂耗光是处置的除法
+- [E20 胖东来方法论](https://wecando.vip/value-conservation-law/zh/e20-pangdonglai-methodology.html): 顺序决定结果——把价值配置顺序从「先要利润（E→S→T）」反转为「先分给人（S→E→T）」，再由员工把待遇转化为顾客信任、让 E 作为结果出现。依据：中欧国际工商学院蔡舒恒《胖东来模式，是否可复制？》提出「活的组织记忆」「皮相／骨相」「组织基因排异」，并披露 2026 年 3 月资产分配方案（净资产约 37.93 亿元、员工 10194 人按管理层与普通员工各约 50% 划分）；王安智关于「家文化一体两面」的分析；贾利军等《商场即道场》（《管理学报》2025,22(8):1387）；张洁梅、韩雨婷《服务主导逻辑下的胖东来价值共创机制研究》（《许昌学院学报》2026,45(4):141-146，「员工成为价值合伙人」）；以及于东来官方「胖东来文化分享系列」图书。乘法=治理允许慢·分配前置·关怀与要求同步·标准密度·尊严兜底·信任记账，除法=只学照顾不学要求·用加薪代替顺序调整·学皮相不换骨相·表里不一·把尊严当公关·在该克制时扩张
 
-## 中文文库 · 家庭（F01–F08）
+## 中文文库 · 家庭（F01–F13）
 - [F01 情感婚恋](https://wecando.vip/value-conservation-law/zh/f01-love-marriage.html): 心动价值 · 婚恋 = 家庭 S 与 T 的起点
 - [F02 婚姻家庭方法论](https://wecando.vip/value-conservation-law/zh/f02-marriage-family.html): 识家·治家·立家的系统之道：婚姻是制度、家庭是系统的微观三因子论证
 - [F03 亲密关系方法论](https://wecando.vip/value-conservation-law/zh/f03-intimate-relationship.html): 在爱中经营财情综合价值的跨主体守恒：依恋、沟通与冲突修复
@@ -108,6 +112,11 @@
 - [F06 出轨离婚方法论](https://wecando.vip/value-conservation-law/zh/f06-infidelity-divorce.html): 识伤·抉择·重生的守恒路径：修复与离开的决策框架
 - [F07 红楼梦家族兴衰](https://wecando.vip/value-conservation-law/zh/f07-dream-red-chamber.html): 贾府百年乘法塌缩为除法的百科全书：经济账、人伦账与传承账
 - [F08 婚姻情感生育家族](https://wecando.vip/value-conservation-law/zh/f08-marriage-fertility.html): 婚姻家庭制度如何经宏观乘除影响家族与王朝命运：中观商业与微观三因子
+- [F09 单亲家庭孩子成长方法论](https://wecando.vip/value-conservation-law/zh/f09-single-parent-child-growth.html): 结构变化下的子女成长守恒：决定结果的是亲子联结、冲突水平与资源保障，而非家庭形态
+- [F10 父爱缺失弥补方法论](https://wecando.vip/value-conservation-law/zh/f10-father-absence.html): 缺席不是不在，而是「用供养替代了亲近」——社会学家 Townsend《The Package Deal》提出的「父职四面向」（情感亲近 emotional closeness·供养 provision·保护 protection·传承 endowment），并揭示「工作成为情感亲近的替代品」这一核心错配；演化人类学家 Hrdy《Father Time》指出男性养育行为有生物学基础、与婴儿长期亲密接触的男性身体与大脑反应与母亲几乎相同（养育能力可被「启动」）；精神分析师 Diamond《何以为父》提出「足够好的父亲」。乘法=在场固定化·情感命名与表达·替代性依恋对象·身体性互动·代际叙事重写·自我养育，除法=用供养替代陪伴·沉默规则·严厉替代亲近·内化为「我不值得」·代际复制·舞台式补偿
+- [F11 留守儿童成长方法论](https://wecando.vip/value-conservation-law/zh/f11-left-behind-children.html): 留守本身不决定结果，决定结果的是「照护连续性」（continuum of care）——UNICEF 工作论文《Children “Left Behind”》提出的核心机制：父母即便不在身边，仍可通过持续联系与国内监护人、社区支持，帮助孩子达成健康的社会心理发展；该文件同时明确提示避免污名化儿童、避免把外出父母描述为抛弃者。风险侧依据：Fellmeth 等《The Lancet》2018 元分析（检索 10,284 条、纳入 111 项研究、264,967 名儿童，其中 91 项研究在中国）显示留守儿童抑郁 RR 1.52、焦虑 RR 1.85、自杀意念 RR 1.70、物质使用 RR 1.24、消瘦 RR 1.13、生长迟缓 RR 1.12，而超重或肥胖·贫血·意外伤害·腹泻·虐待未见显著差异——营养变差而物资相关结局不变差，证明「汇款≠照护」。数据基线：民政部、教育部、公安部 2016 年全国摸底排查 902 万（祖辈监护 89.3%·无人监护 36 万·监护情况较差近 32 万）；全国妇联 2013 年报告 6102.55 万；《中国留守儿童心灵状况白皮书（2015）》（15.1% 一年见不到父母·4.3% 一年连电话也接不到）。乘法=联系规律化·照护者固定化·替代性依恋·情感可命名·家庭史讲述·自我叙事重写，除法=把汇款当陪伴·只在出事时联系·只问成绩不问感受·把「懂事」当作不许有需求·照护者频繁更换·用标签替孩子下结论
+- [F12 母爱方法论](https://wecando.vip/value-conservation-law/zh/f12-mother-love-methodology.html): 母爱不是无限资源——决定孩子成长质量的是「回应性」而非投入总量，而回应性取决于照护者本人是否还有余量；须把「作为体验的母爱」（mothering）与「作为制度的母职」（motherhood）分开，前者需被尊重，后者需被共同分担。依据：Maselko, Kubzansky, Lipsitt & Buka (2011, <i>J Epidemiol Community Health</i> 65(7):621-625) 对美国普罗维登斯出生队列 N=482 的近三十年追踪——婴儿 8 个月时的母婴互动情感质量与成年（平均 34 岁）后痛苦水平显著相关（约 1/2 个标准差；b=-4.76, se=1.7, p<0.01），与焦虑分量表关联最强，且母亲温情似乎不在「低 SES → 子代痛苦」路径上（该研究发表后有同行提出方法学质疑，页面已并列呈现）；里奇《女人所生》（1976）提出的「作为制度的母性 vs 作为体验的母性」区分；乔多罗《母职的再生产》（1978）关于性别分工如何在心理层面被再生产，主张男性须与女性一样完全介入育儿；奥克利《初为人母》（66 位伦敦初产妇访谈、545 小时实录，约八成受访者经历过理想化育儿叙事与真实困境的割裂）；麦克布莱德《母爱的羁绊》（母性自恋，“在不去指责自恋母亲的前提下提供克服方法”）；科里《为何母爱会伤人》（情感缺席的母亲；“以成年人的身份去调解与母亲的关系”）；以及 WHO/UNICEF/世界银行《养育照护框架》（2018，五要素中「回应性照护」为唯一描述关系质量者）。乘法=先接信号再处理事情·可预期陪伴·角色随年龄转换·照护成本共担·卸下完美标准·保住母亲自己的成长轨迹，除法=用投入量替代表达·把无条件误读为无边界·把孩子成败当作自己的成绩单·只让一个人扛·禁止诚实·把隔阂当作背叛
+- [F13 婆媳关系方法论](https://wecando.vip/value-conservation-law/zh/f13-mother-in-law-daughter-in-law.html): 婆媳不是两个对手，而是同一套结构的两个承租期：李博柏《社会学研究》1992 提出婆媳冲突是「制度性冲突」因而不可避免，笑冬 2002 指出双方实为各自「母体家庭」争夺有限养老资源，邹鑫等《北京大学学报（自然科学版）》2015 实测冲突三大成因＝争夺权力和资源 89.1%·观念和行为差异 83.2%·「自己人／外人」的区分 64.4%；Shih 与 Pyke《Journal of Family Issues》2010 以「情感经济」证明同一份付出在被感激时为资产、被视为侵扰时为负债；李霞《娘家与婆家》提出「后台权力」。乘法=规则先行·解读转正·承认主权·承认付出·中介到位·互喻学习，除法=把结构问题误诊为人品问题·用付出数量度量感情·把「自己人／外人」当作不变区分·让中介者当裁判·用表面顺从来替代真实沟通·把每次分歧升级为对总账的清算
 
 ## 中文文库 · 个人（P01–P17）
 - [P01 突破墨菲定律](https://wecando.vip/value-conservation-law/zh/p01-murphys-law.html): 墨菲定律 = 除法自动运行；破解 = 清单/备份/余量
@@ -314,7 +323,7 @@
 
 ## 数据与资源 Resources
 - [structure.json](https://wecando.vip/value-conservation-law/structure.json): 文档结构化数据（blocks + images 索引）
-- [zh_meta.json](https://wecando.vip/value-conservation-law/zh_meta.json): 中文文库元数据（106 篇编号/标题/描述/多语言链接）
+- [zh_meta.json](https://wecando.vip/value-conservation-law/zh_meta.json): 中文文库元数据（115 篇编号/标题/描述/多语言链接）
 - [sitemap.xml](https://wecando.vip/value-conservation-law/sitemap.xml): 全站站点地图（300 URL）· [valuesitemap.xml](https://wecando.vip/value-conservation-law/valuesitemap.xml): 文库站点地图（300 URL + hreflang）
 - [robots.txt](https://wecando.vip/value-conservation-law/robots.txt): 爬虫协议（开放国内外搜索引擎与 AI 大模型爬虫）
 - [LICENSE](https://wecando.vip/value-conservation-law/LICENSE): CC BY-NC 4.0 · [GitHub 仓库](https://github.com/wecando-vip/value-conservation-law)

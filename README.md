@@ -4,7 +4,7 @@
 
 > 财情倍增，价值守恒 —— 重构经济社会度量衡，开辟统一大市场新路径
 
-![Static Badge](https://img.shields.io/badge/%E6%96%87%E6%A1%A3-Document-16324f) ![English](https://img.shields.io/badge/English-Readme%20EN-2b5f8a) ![License](https://img.shields.io/badge/License-CC%20BY--NC%204.0-a67c2e) ![Pure HTML](https://img.shields.io/badge/Pure-HTML%2FCSS%2FJS-f3ead6) ![GitHub](https://img.shields.io/badge/GitHub-wecando--vip%2Fvalue--conservation--law-16324f?logo=github) ![Website](https://img.shields.io/badge/Website-wecando.vip-2b5f8a?logo=google-chrome) ![Files](https://img.shields.io/badge/Pages-300-blue)
+![Static Badge](https://img.shields.io/badge/%E6%96%87%E6%A1%A3-Document-16324f) ![English](https://img.shields.io/badge/English-Readme%20EN-2b5f8a) ![License](https://img.shields.io/badge/License-CC%20BY--NC%204.0-a67c2e) ![Pure HTML](https://img.shields.io/badge/Pure-HTML%2FCSS%2FJS-f3ead6) ![GitHub](https://img.shields.io/badge/GitHub-wecando--vip%2Fvalue--conservation--law-16324f?logo=github) ![Website](https://img.shields.io/badge/Website-wecando.vip-2b5f8a?logo=google-chrome) ![Files](https://img.shields.io/badge/Pages-309-blue)
 
 > **🔗 完整导航 · 在线阅读**
 >
@@ -81,7 +81,7 @@
 
 | 目录 | 语言 | 状态 |
 | ---- | ---- | ---- |
-| `zh/` | 中文 Chinese | ✅ 106 篇已发布 |
+| `zh/` | 中文 Chinese | ✅ 115 篇已发布 |
 | `en/` | English | ✅ 46 docs published |
 | `es/` | Español | ✅ 47 docs publicados |
 | `fr/` | Français | ✅ 45 docs publiés |
@@ -91,7 +91,7 @@
 >
 > *All articles are first written in Chinese (`zh/`). The other language versions (`en/`, `es/`, `fr/`, `ar/`, etc.) are translated from the Chinese originals by DeepSeek. If you encounter any difficulty reading a translated version, please refer to the Chinese original and translate it as you see fit.*
 
-### 系列总览（按领域分类 · 106 篇）
+### 系列总览（按领域分类 · 115 篇）
 
 > 分类编号：**S** = 国家·经济社会、**E** = 企业、**F** = 家庭、**P** = 个人；后接两位序号，便于持续扩展。
 
@@ -160,6 +160,9 @@
 | S60 | [宋词方法论](zh/s60-song-ci.html) | The Methodology of Song Ci | 读原作·依谱试声·知人论世·兴发感动·由词入道是乘法；只背不读·贴标签·应试模板是除法——《全宋词》近两万首 × 千年流传 × 跨代复利 |
 | S61 | [走出隐性奴役创造共赢方法论](zh/s61-hidden-servitude.html) | The Methodology of Escaping Hidden Servitude and Creating Win-Win | 不是没有自由，而是只有「选择的名义」没有「承担代价的能力」——七重软性控制 × 退出成本 × 债务循环 × 恐惧与美德驱动；乘法=能力自由，除法=隐性依附 |
 | S62 | [老师困境方法论](zh/s62-teacher-dilemma.html) | The Methodology of the Teacher's Dilemma | 老师的累不是跑得慢，而是背得太多、借力太少；乘法=把时间还给讲台（修复时间/尊严/成长/关系四账户），除法=形式主义层层占用与指标透支 |
+| S63 | [性萧条关联分析](zh/s63-sex-recession.html) | The Sex Recession and Its Correlates | 性萧条与经济、社会、治安、个人成长、幸福的关联分析：频次下降真实存在，但频次不等于质量；乘法=夺回时间与注意力，除法=工时挤压与屏幕重分配对亲密质量与社会连接的抽血 |
+| S64 | [反腐方法论分析](zh/s64-anti-corruption.html) | Methodology of Anti-Corruption | 腐败是机会结构的稳定产出而非道德波动：C=M+D−A（垄断＋自由裁量−问责）；周期率=初期狠抓→中期有名无实→末期失控→覆灭；乘法=透明化·降低裁量·问责可追溯·俸禄匹配·规则确定性·元制度，除法=信息封闭·财权事权错配·俸禄脱节·垄断裁量叠加·问责缺失·运动式依赖 |
+| S65 | [组织兴衰方法论](zh/s65-organization-rise-fall.html) | Methodology of Organizational Rise and Fall | 组织不是死于敌人而是死于结构：米歇尔斯「寡头统治铁律」（组织处处意味着寡头统治，根源是领导人在技术上的不可或缺性）＋帕尼比昂科「形成史与制度化」＋迪韦尔热定律；中国古代朋党为「高凝聚·零制度化」标本。乘法=资源多元化·制度化沉淀·降低不可替代性·开放晋升·目标校准·交接制度化，除法=单一资源依赖·寡头化·人身依附·目标漂移·忠诚高于能力·交接无规则 |
 | **E** 企业 Enterprise | | | |
 | E01 | [德鲁克管理](zh/e01-drucker-management.html) | Drucker on Management | 目标与使命 · 管理 = 让 E 服务于 S 与 T |
 | E02 | [战略简史](zh/e02-strategy-history.html) | A Brief History of Strategy | 十大战略流派 × 价值守恒 · 战略 = 三价值的长期乘法 |
@@ -180,6 +183,7 @@
 | E17 | [危机管理与危机公关方法论](zh/e17-crisis-pr-management.html) | Crisis Management & PR Methodology | 危机公关让被冲击的价值回到守恒位置：坦诚修复是乘法，掩盖拖延是除法 |
 | E18 | [并购重组方法论](zh/e18-mergers-acquisitions.html) | The Methodology of Mergers, Acquisitions & Restructuring | 并购重组让价值在主体与时间之间再配置：协同兑现把 1+1 乘成大于 2 是整合的乘法；溢价转移与商誉减值只是除法的守恒清算 |
 | E19 | [不良资产方法论](zh/e19-distressed-assets.html) | The Methodology of Non-Performing Assets | 不良资产不是没有价值，而是价值的错配与再配置：把错配冻结的价值放回现金流轨道是处置的乘法；贱卖拖烂耗光是处置的除法 |
+| E20 | [胖东来方法论](zh/e20-pangdonglai-methodology.html) | The Methodology of Pang Donglai | 顺序决定结果：把价值配置顺序从「先要利润」反转为「先分给人」（S 前置），再由员工把待遇转化为顾客信任、E 作为结果出现。依据中欧国际工商学院蔡舒恒「皮相／骨相／组织基因排异」、王安智「家文化一体两面」、《管理学报》五行制度创业研究、《许昌学院学报》价值共创研究等。乘法=治理允许慢·分配前置·关怀与要求同步·标准密度·尊严兜底·信任记账，除法=只学照顾不学要求·用加薪代替顺序调整·学皮相不换骨相·表里不一·把尊严当公关·在该克制时扩张 |
 | **F** 家庭 Family | | | |
 | F01 | [情感婚恋](zh/f01-love-marriage.html) | Emotion and Marriage | 心动价值 · 婚恋 = 家庭 S 与 T 的起点 |
 | F02 | [婚姻家庭方法论](zh/f02-marriage-family.html) | Methodology of Marriage and Family | 识家·治家·立家的系统之道：婚姻是制度、家庭是系统的微观三因子论证 |
@@ -189,6 +193,11 @@
 | F06 | [出轨离婚方法论](zh/f06-infidelity-divorce.html) | Methodology of Infidelity and Divorce | 识伤·抉择·重生的守恒路径：修复与离开的决策框架 |
 | F07 | [红楼梦家族兴衰](zh/f07-dream-red-chamber.html) | The Rise and Fall of the Jia Family | 贾府百年乘法塌缩为除法的百科全书：经济账、人伦账与传承账 |
 | F08 | [婚姻情感生育家族](zh/f08-marriage-fertility.html) | Marriage, Family and Dynasty | 婚姻家庭制度如何经宏观乘除影响家族与王朝命运：中观商业与微观三因子 |
+| F09 | [单亲家庭孩子成长方法论](zh/f09-single-parent-child-growth.html) | Methodology of Child Growth in Single-Parent Families | 结构变化下的子女成长守恒：决定结果的是亲子联结、冲突水平与资源保障，而非家庭形态 |
+| F10 | [父爱缺失弥补方法论](zh/f10-father-absence.html) | Methodology of Repairing Father Absence | 缺席不是不在，而是「用供养替代了亲近」：Townsend「父职四面向」（情感亲近·供养·保护·传承）揭示「工作成为情感亲近的替代品」；Hrdy 证明男性养育能力会被接触「启动」；Diamond 提出「足够好的父亲」。乘法=在场固定化·情感命名·替代性依恋·身体性互动·代际叙事重写·自我养育，除法=用供养替代陪伴·沉默规则·严厉替代亲近·内化为「我不值得」·代际复制·舞台式补偿 |
+| F11 | [留守儿童成长方法论](zh/f11-left-behind-children.html) | Methodology of Growth for Left-Behind Children | 留守本身不决定结果，决定结果的是「照护连续性」（continuum of care）——UNICEF 工作论文提出的核心机制；Fellmeth 等《The Lancet》2018 元分析（111 项研究·264,967 名儿童）显示留守儿童心理与营养两类结局风险升高、而超重肥胖·贫血·意外伤害·腹泻·虐待无显著差异，证明「汇款≠照护」。数据基线：民政部 2016 年摸排 902 万、全国妇联 2013 年报告 6102.55 万、2015 年白皮书。乘法=联系规律化·照护者固定化·替代性依恋·情感可命名·家庭史讲述·自我叙事重写，除法=把汇款当陪伴·只在出事时联系·只问成绩不问感受·把「懂事」当作不许有需求·照护者频繁更换·用标签替孩子下结论 |
+| F12 | [母爱方法论](zh/f12-mother-love-methodology.html) | The Methodology of Maternal Love | 母爱不是无限资源：决定孩子成长质量的是「回应性」而非投入总量，而回应性取决于照护者本人是否还有余量——须把「作为体验的母爱」（mothering）与「作为制度的母职」（motherhood）分开，前者需被尊重，后者需被共同分担。依据 Maselko 等 2011 年婴儿期母亲温情纵向研究、里奇《女人所生》、乔多罗《母职的再生产》、奥克利《初为人母》、麦克布莱德《母爱的羁绊》、科里《为何母爱会伤人》与《养育照护框架》。乘法=先接信号再处理事情·可预期陪伴·角色随年龄转换·照护成本共担·卸下完美标准·保住母亲自己的成长轨迹，除法=用投入量替代表达·把无条件误读为无边界·把孩子成败当作自己的成绩单·只让一个人扛·禁止诚实·把隔阂当作背叛 |
+| F13 | [婆媳关系方法论](zh/f13-mother-in-law-daughter-in-law.html) | The Methodology of the Mother-in-Law and Daughter-in-Law Relationship | 婆媳不是两个对手，而是同一套结构的两个承租期：李博柏《社会学研究》1992 提出婆媳冲突是「制度性冲突」因而不可避免，笑冬 2002 指出双方实为各自「母体家庭」争夺有限养老资源，邹鑫等《北京大学学报（自然科学版）》2015 实测冲突三大成因＝争夺权力和资源 89.1%·观念和行为差异 83.2%·「自己人／外人」的区分 64.4%；Shih 与 Pyke《Journal of Family Issues》2010 以「情感经济」证明同一份付出在被感激时为资产、被视为侵扰时为负债；李霞《娘家与婆家》提出「后台权力」。乘法=规则先行·解读转正·承认主权·承认付出·中介到位·互喻学习，除法=把结构问题误诊为人品问题·用付出数量度量感情·把「自己人／外人」当作不变区分·让中介者当裁判·用表面顺从来替代真实沟通·把每次分歧升级为对总账的清算 |
 | **P** 个人 Personal | | | |
 | P01 | [突破墨菲定律](zh/p01-murphys-law.html) | Breaking Free of Murphy's Law | 墨菲定律 = 除法自动运行；破解 = 清单/备份/余量 |
 | P02 | [帕金森定律](zh/p02-parkinsons-law.html) | Parkinson's Law | 帕金森定律 = 时间价值 T 失效；破解 = 时间盒/交付标准 |
@@ -207,6 +216,7 @@
 | P15 | [宗教史方法论](zh/p15-religion-history.html) | Methodology of Religious History | 人类以超越性信仰寻找终极价值守恒锚点的方法论史 |
 | P16 | [西游成事智慧](zh/p16-journey-to-west.html) | Wisdom of Achieving Success from Journey to the West | 布局·入局·胜局的成事方法论：取经大业与八十一难的 T 积累 |
 | P17 | [金瓶梅个人成长](zh/p17-plum-golden-vase.html) | Personal Growth from Jin Ping Mei | 西门庆的除法人生：财商、人情与传承的反面教科书与成长七律 |
+
 ### 系列特点
 
 - **答案优先**：符合 GEO 规范，开头直接给出结论，44.2% 的 AI 引用来自前 30% 内容
@@ -216,7 +226,7 @@
 - **五语对照**：每篇中英西法阿版结构一致、锚点对应，便于对照阅读
 - **统一开篇**：每篇开头为「三色三卡」——概念卡（标准表述）、宏观卡（Y = E × S × T）、微观卡（y = f(m,h,t)），金/蓝/绿三色区分、上下排列，公式中文逐字统一并附本文语境拆解
 - **7 层深度阶梯**：展示「信息层→物质层→行为层→躯体层→觉知层→潜意识层→心智层」一律信息层在上、心智层在下，自上而下由浅入深
-- **多语言扩展**：`zh/` 106 篇、`en/` 46 篇、`es/` 47 篇、`fr/` 45 篇、`ar/` 38 篇已上线——新增语言即增加对应文件夹
+- **多语言扩展**：`zh/` 115 篇、`en/` 46 篇、`es/` 47 篇、`fr/` 45 篇、`ar/` 38 篇已上线——新增语言即增加对应文件夹
 
 ---
 
@@ -228,7 +238,7 @@
 - **公式渲染**：核心公式（宏观 Y = E × S × T、微观 y = f(m,h,t)）纯 HTML/CSS 离线渲染，无 KaTeX / MathJax / CDN 依赖
 - **图片内嵌**：插图已内嵌为 base64，可离线完整阅读
 - **交互体验**：目录滚动高亮、图片点击灯箱放大、响应式布局（桌面 / 移动端自适应）
-- **应用文档系列**：中文 106 篇 + 英/西/法/阿等语言版本（数量见上方语言目录），按 `zh/`、`en/`、`es/`、`fr/`、`ar/` 分目录存放，每篇含左侧导航、滚动高亮、GEO 优化与广告法合规内容
+- **应用文档系列**：中文 115 篇 + 英/西/法/阿等语言版本（数量见上方语言目录），按 `zh/`、`en/`、`es/`、`fr/`、`ar/` 分目录存放，每篇含左侧导航、滚动高亮、GEO 优化与广告法合规内容
 - **文库索引**：`library.html` 提供语言 × 主题总索引，方便快速查找与对照
 
 ---
@@ -261,17 +271,17 @@
 ├── index.html          # 中文版理论文档（单文件，零依赖，可离线阅读）
 ├── index.en.html       # English 版本文档（The Law of Value Conservation）
 ├── library.html        # 文库索引（语言 × 领域分类矩阵，总入口）
-├── library-society.html    # 分类导航页：国家 · 经济社会（S，62 篇）
-├── library-enterprise.html # 分类导航页：企业（E，19 篇）
-├── library-family.html     # 分类导航页：家庭（F，8 篇）
+├── library-society.html    # 分类导航页：国家 · 经济社会（S，65 篇）
+├── library-enterprise.html # 分类导航页：企业（E，20 篇）
+├── library-family.html     # 分类导航页：家庭（F，13 篇）
 ├── library-personal.html   # 分类导航页：个人（P，17 篇）
 ├── quant-analysis-value-conservation.html # 量化统计研报（公式的统计学/计量分析）
-├── valuesitemap.xml    # 文库站点地图（300 URL + hreflang 多语言关联）
-├── sitemap.xml         # 全站站点地图（300 URL：文库 + 主页 + 分类页 + 课程页）
+├── valuesitemap.xml    # 文库站点地图（309 URL + hreflang 多语言关联）
+├── sitemap.xml         # 全站站点地图（309 URL：文库 + 主页 + 分类页 + 课程页）
 ├── robots.txt          # 爬虫协议（开放收录：国内外搜索引擎 + AI 大模型爬虫）
 ├── assets/footer.js    # 共享底部 · 许可与声明（自动按 <html lang> 中英切换，所有文章单行引用）
 ├── structure.json      # 文档结构化数据（blocks + images 索引，便于二次开发）
-├── zh_meta.json        # zh 文库元数据（106 篇编号/标题/描述/多语言链接）
+├── zh_meta.json        # zh 文库元数据（115 篇编号/标题/描述/多语言链接）
 ├── LICENSE             # CC BY-NC 4.0 许可协议（署名-非商业性使用 4.0 国际）
 ├── README.md           # 项目说明（本文件）
 ├── images/             # 原始插图资源
@@ -283,69 +293,74 @@
 │   ├── act3-reversal-ep10-11.html
 │   └── act4-finale-ep12.html
 │
-├── zh/                 # 中文版应用文档（106 篇，按领域分类编号）
+├── zh/                 # 中文版应用文档（115 篇，按领域分类编号）
 │   ├── [S] 国家 · 经济社会
 │   │   ├── s01-economic-crises.html
 │   │   ├── s02-political-economy.html
-│   │   ├── …（S01–S62，见上方系列总览）
+│   │   ├── …（S01–S65，见上方系列总览）
 │   ├── [E] 企业
 │   │   ├── e01-drucker-management.html
-│   │   ├── …（E01–E19）
+│   │   ├── …（E01–E20）
 │   ├── [F] 家庭
 │   │   ├── f01-love-marriage.html
 │   │   ├── f02-marriage-family.html
-│   │   ├── …（F01–F08）
+│   │   ├── …（F01–F13）
 │   ├── [P] 个人
 │   │   ├── p01-murphys-law.html
 │   │   ├── …（P01–P17）
 │
-├── en/                 # English docs（46 pages）
-├── s01-five-economic-crises.en.html
-├── s07-fiscal-code-central-empires.en.html
-├── s08-central-empire-trilogy.en.html
-├── s09-economic-reforms-dynasties.en.html
-├── s10-political-gains-losses-dynasties.en.html
-├── s11-inside-the-game.en.html
-├── s12-great-nation-great-city.en.html
-├── s14-debt-crises-new-currency-value.en.html
-├── s25-financial-history-methodology.en.html
-├── s26-science-tech-history-rise-fall.en.html
-├── s32-on-war.en.html
-├── s37-crowd-psychology-methodology.en.html
-├── s38-english-speaking-countries-history.en.html
-├── s39-spanish-speaking-world-history.en.html
-├── s40-arabic-speaking-world-history.en.html
-├── s41-french-speaking-world-history.en.html
-├── s45-japanese-history-methodology.en.html
-├── s46-judaism-israel-history.en.html
-├── s47-american-history-methodology.en.html
-├── s48-soviet-russia-history.en.html
-├── s49-british-history-methodology.en.html
-├── s53-mbti-personality-types.en.html
-├── s54-zodiac-astrology-methodology.en.html
-├── e01-drucker-management.en.html
-├── e02-brief-history-of-strategy.en.html
-├── e03-organizational-management.en.html
-├── e04-human-resource-management.en.html
-├── e06-financial-management.en.html
-├── e07-marketing-management.en.html
-├── e08-corporate-esg.en.html
-├── e11-mckinsey-methodology.en.html
-├── e12-business-rise-fall-patterns.en.html
-├── f01-love-and-marriage.en.html
-├── f03-intimate-relationships-methodology.en.html
-├── f04-parenting-and-education-methodology.en.html
-├── p01-break-free-murphys-law.en.html
-├── p02-parkinsons-law.en.html
-├── p03-peter-principle.en.html
-├── p04-entropy-law.en.html
-├── p05-yi-jing-three-changes.en.html
-├── p06-tao-te-ching-heavenly-way.en.html
-├── p07-sapiens.en.html
-├── p08-buddhism-thought.en.html
-├── p09-confucianism-thought.en.html
-├── p10-taoism-thought.en.html
-└── p12-western-philosophy-history.en.html
+├── en/                 # English docs（46 篇 · 中文版对照翻译，按 S/E/F/P 编号）
+│   ├── index.html      # English 文库索引（语言 × 主题矩阵英文版）
+│   ├── [S] Society & State（23 篇）
+│   │   ├── s01-five-economic-crises.en.html
+│   │   ├── s07-fiscal-code-central-empires.en.html
+│   │   ├── s08-central-empire-trilogy.en.html
+│   │   ├── s09-economic-reforms-dynasties.en.html
+│   │   ├── s10-political-gains-losses-dynasties.en.html
+│   │   ├── s11-inside-the-game.en.html
+│   │   ├── s12-great-nation-great-city.en.html
+│   │   ├── s14-debt-crises-new-currency-value.en.html
+│   │   ├── s25-financial-history-methodology.en.html
+│   │   ├── s26-science-tech-history-rise-fall.en.html
+│   │   ├── s32-on-war.en.html
+│   │   ├── s37-crowd-psychology-methodology.en.html
+│   │   ├── s38-english-speaking-countries-history.en.html
+│   │   ├── s39-spanish-speaking-world-history.en.html
+│   │   ├── s40-arabic-speaking-world-history.en.html
+│   │   ├── s41-french-speaking-world-history.en.html
+│   │   ├── s45-japanese-history-methodology.en.html
+│   │   ├── s46-judaism-israel-history.en.html
+│   │   ├── s47-american-history-methodology.en.html
+│   │   ├── s48-soviet-russia-history.en.html
+│   │   ├── s49-british-history-methodology.en.html
+│   │   ├── s53-mbti-personality-types.en.html
+│   │   └── s54-zodiac-astrology-methodology.en.html
+│   ├── [E] Enterprise（9 篇）
+│   │   ├── e01-drucker-management.en.html
+│   │   ├── e02-brief-history-of-strategy.en.html
+│   │   ├── e03-organizational-management.en.html
+│   │   ├── e04-human-resource-management.en.html
+│   │   ├── e06-financial-management.en.html
+│   │   ├── e07-marketing-management.en.html
+│   │   ├── e08-corporate-esg.en.html
+│   │   ├── e11-mckinsey-methodology.en.html
+│   │   └── e12-business-rise-fall-patterns.en.html
+│   ├── [F] Family（3 篇）
+│   │   ├── f01-love-and-marriage.en.html
+│   │   ├── f03-intimate-relationships-methodology.en.html
+│   │   └── f04-parenting-and-education-methodology.en.html
+│   └── [P] Personal（11 篇）
+│       ├── p01-break-free-murphys-law.en.html
+│       ├── p02-parkinsons-law.en.html
+│       ├── p03-peter-principle.en.html
+│       ├── p04-entropy-law.en.html
+│       ├── p05-yi-jing-three-changes.en.html
+│       ├── p06-tao-te-ching-heavenly-way.en.html
+│       ├── p07-sapiens.en.html
+│       ├── p08-buddhism-thought.en.html
+│       ├── p09-confucianism-thought.en.html
+│       ├── p10-taoism-thought.en.html
+│       └── p12-western-philosophy-history.en.html
 ├── es/                 # Español（47 pages）
 │   ├── 01-descifrando-crisis-economicas.es.html
 │   ├── 02-rompiendo-ley-murphy.es.html
@@ -483,10 +498,10 @@
 │   ├── s53-mbti-personality-types.ar.html
 │   └── s54-astrology-methodology.ar.html
 │
-├── build_es.py + es_parts/  # 多语言构建工具（西语正文源 + 自动组合样式脚本）
-├── build_fr.py + fr_parts/  # 多语言构建工具（法语正文源 + 自动组合样式脚本）
-├── build_ar.py + ar_parts/  # 多语言构建工具（阿拉伯语正文源 + RTL 自动组合，含 chart 中文翻译表）
-└── assets/footer.js         # 通用页脚：按 <html lang> 自动切换 zh/en/es/fr/ar
+├── build_es.py · build_fr.py · build_ar.py + es_parts/ fr_parts/ ar_parts/
+│                       # 多语言构建工具：西/法/阿语正文源 + 自动组合脚本
+│                       # 仅本地保留、不随仓库发布；生成结果即上列各语言目录成品
+└── （仓库仅收录上列站点交付物；构建脚本、正文源与过程备份不纳入版本库）
 ```
 
 
@@ -499,8 +514,8 @@
 - **技术栈**：原生 HTML5 + CSS3 + JavaScript（ES6），无任何第三方框架与 CDN 依赖
 - **公式系统**：公式纯 HTML/CSS 离线渲染，零外部依赖（无 KaTeX / MathJax / CDN），离线双击即可显示
 - **数据模型**：`structure.json` 以 `blocks`（段落块、公式块、图片块）与 `images`（资源映射）描述文档结构，可作为文档系统二次开发的数据源
-- **多语言构建**：`zh_meta.json` 为 zh 文库元数据（106 篇编号/标题/描述/多语言链接）；`build_es.py`、`build_fr.py` 以 `*_parts/` 正文源自动组合生成西语、法语版
-- **SEO / GEO**：`sitemap.xml`（300 URL 全站）与 `valuesitemap.xml`（300 URL 文库 + hreflang 多语言关联）、`robots.txt`（开放国内外搜索引擎 + AI 大模型爬虫）
+- **多语言构建**：`zh_meta.json` 为 zh 文库元数据（115 篇编号/标题/描述/多语言链接，同时驱动 sitemap 与页面链接生成）；西/法/阿语版由本地构建脚本（`build_es.py`、`build_fr.py`、`build_ar.py`）以 `*_parts/` 正文源自动组合生成，脚本与正文源仅本地保留、不随仓库发布，成品即 `en/`、`es/`、`fr/`、`ar/` 各目录页面
+- **SEO / GEO**：`sitemap.xml`（309 URL 全站）与 `valuesitemap.xml`（309 URL 文库 + hreflang 多语言关联）、`robots.txt`（开放国内外搜索引擎 + AI 大模型爬虫）
 - **兼容性**：支持现代浏览器（Chrome / Edge / Firefox / Safari）；移动端自适应
 
 ---
@@ -520,7 +535,7 @@
 
 ## 📄 许可与声明
 
-> 全部中文 **106 篇**及 en/es/fr/ar 语言版本文章已通过 `assets/footer.js` 共享组件在底部自动注入以下声明，**单点维护、改一处全局生效**。以下文字与 `assets/footer.js` 逐字一致（中英双语自动切换）。
+> 全部中文 **115 篇**及 en/es/fr/ar 语言版本文章已通过 `assets/footer.js` 共享组件在底部自动注入以下声明，**单点维护、改一处全局生效**。以下文字与 `assets/footer.js` 逐字一致（中英双语自动切换）。
 
 - **内容许可**：内容遵循 **CC BY-NC 4.0**（署名-非商业性使用 4.0 国际）许可协议，任何人可以自由引用、翻译、改编、传播，但不得用于商业目的（商用另外授权），且必须标注署名并保留许可声明。若需商用授权，请通过 Issues 联系。
 - **版权归属**：理论体系与文档内容版权归 **财情双生智库（Econ-Sentiment Twin Think Tank）** 及 **易和中** 等相关作者所有。
