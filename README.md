@@ -12,6 +12,7 @@
 > | --- | --- |
 > | 🚀 **项目演示**（官网镜像） | [https://wecando.vip/value-conservation-law/](https://wecando.vip/value-conservation-law/) |
 > | 📚 **文库索引**（语言 × 主题总入口） | [library.html](library.html) |
+> | 🧊 **核心公式延伸阅读**（价值立方体 · 三次读法 · 五语） | [vcl-cube-reading.html](vcl-cube-reading.html) |
 > | 🎬 **落地课程**（12 讲 · 4 幕） | [course/index.html](course/index.html) |
 > | 💻 **GitHub 仓库**（源码 · Issue） | [wecando-vip/value-conservation-law](https://github.com/wecando-vip/value-conservation-law) |
 > | 🌐 **GitHub Pages**（静态托管） | [wecando-vip.github.io/value-conservation-law](https://wecando-vip.github.io/value-conservation-law/) |
@@ -90,6 +91,20 @@
 > **📌 多语言说明（Translation Note）**：所有文章的第一个版本均为**中文版**（`zh/`）；其它语言版本（`en/`、`es/`、`fr/`、`ar/` 等），皆是在中文版的基础上，用 **DeepSeek** 翻译而成。若在翻译版中阅读有障碍，请在中文版上自行翻译对照阅读。
 >
 > *All articles are first written in Chinese (`zh/`). The other language versions (`en/`, `es/`, `fr/`, `ar/`, etc.) are translated from the Chinese originals by DeepSeek. If you encounter any difficulty reading a translated version, please refer to the Chinese original and translate it as you see fit.*
+
+### 核心公式延伸阅读：《价值立方体 · 公式的三次读法》
+
+把核心公式折回几何的图版页——**每一个变量是一条棱，乘号就是体积**。含三条读法、12 幅等轴测图版（2160×2880）与可直接照读的逐字口播稿，另附 A/B/C 三方向设计初稿存档。**五种语言各自成套：图版按该语种重新渲染，不是中文版的翻拍**，阿拉伯语版为完整 RTL 重排。
+
+| 语言 | 入口 | Language | Entry |
+| ---- | ---- | -------- | ----- |
+| 中文 | [vcl-cube-reading.html](vcl-cube-reading.html) | English | [vcl-cube-reading.en.html](vcl-cube-reading.en.html) |
+| Español | [vcl-cube-reading.es.html](vcl-cube-reading.es.html) | Français | [vcl-cube-reading.fr.html](vcl-cube-reading.fr.html) |
+| العربية | [vcl-cube-reading.ar.html](vcl-cube-reading.ar.html) | — | — |
+
+> **三条读法**：① 宏观算加法 · 微观算乘法；② 价值不会消失，只会换个形状；③ **1 是乘法世界唯一的分水岭**。
+>
+> **📌 本页为延伸阅读，不计入上文 S / E / F / P 文库编号与总篇数（全站 301 篇 / 319 URL 均不含它，站点地图亦不收录）。** 入口同时挂在 `index.html` 核心公式区、`library.html` 文库索引的「核心公式 · 延伸阅读」区块，以及**全部文章页**核心公式三卡之后的「核心公式拓展阅读」卡片上（可按语种切换）。
 
 ### 系列总览（按领域分类 · 125 篇）
 
@@ -250,6 +265,7 @@
 - **交互体验**：目录滚动高亮、图片点击灯箱放大、响应式布局（桌面 / 移动端自适应）
 - **应用文档系列**：中文 125 篇 + 英/西/法/阿等语言版本（数量见上方语言目录），按 `zh/`、`en/`、`es/`、`fr/`、`ar/` 分目录存放，每篇含左侧导航、滚动高亮、GEO 优化与广告法合规内容
 - **文库索引**：`library.html` 提供语言 × 主题总索引，方便快速查找与对照
+- **核心公式延伸阅读**：五语《价值立方体 · 公式的三次读法》（`vcl-cube-reading.html` + `.en/.es/.fr/.ar`），把两条公式折回几何；60 张 WebP 图版均按语种重新渲染，阿拉伯语版完整 RTL；入口已嵌入全部文章页的公式三卡之后
 
 ---
 
@@ -286,6 +302,11 @@
 ├── library-family.html     # 分类导航页：家庭（F，13 篇）
 ├── library-personal.html   # 分类导航页：个人（P，17 篇）
 ├── quant-analysis-value-conservation.html # 量化统计研报（公式的统计学/计量分析）
+├── vcl-cube-reading.html      # 核心公式延伸阅读 · 价值立方体三读（中文）
+├── vcl-cube-reading.en.html   # 同上 · English
+├── vcl-cube-reading.es.html   # 同上 · Español
+├── vcl-cube-reading.fr.html   # 同上 · Français
+├── vcl-cube-reading.ar.html   # 同上 · العربية（完整 RTL）
 ├── valuesitemap.xml    # 文库站点地图（319 URL + hreflang 多语言关联）
 ├── sitemap.xml         # 全站站点地图（319 URL：文库 + 主页 + 分类页 + 课程页）
 ├── robots.txt          # 爬虫协议（开放收录：国内外搜索引擎 + AI 大模型爬虫）
@@ -294,7 +315,8 @@
 ├── zh_meta.json        # zh 文库元数据（125 篇编号/标题/描述/多语言链接）
 ├── LICENSE             # CC BY-NC 4.0 许可协议（署名-非商业性使用 4.0 国际）
 ├── README.md           # 项目说明（本文件）
-├── images/             # 原始插图资源
+├── images/             # 插图与图版资源
+│   └── vcl-cube/       # 延伸阅读页图版（WebP；中文 + en/es/fr/ar 各 12 张，共 60 张）
 ├── embed/              # 内嵌图片副本
 ├── course/             # 「价值守恒定律」课程页（12 讲 4 幕：开场/冲突/逆转/结局）
 │   ├── index.html      # 课程首页（12 讲总览）

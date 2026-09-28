@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you reference, cite, or reuse this work, please use the metadata below."
+title: "财情倍增的价值守恒定律 (The Law of Value Conservation for Wealth–Wellbeing Multiplication)"
+abstract: >-
+  以 Y = E × S × T（宏观：经济价值 × 社会价值 × 时间价值）与 y = f(m) × f(h) × f(t)
+  （微观：货币价值 × 幸福体验 × 时间价值）为核心的价值计量模型，论证「价值既不凭空创造、也不凭空消失，
+  只会转化或转移」。含理论主页、按 S/E/F/P 四类编号的论证文库（中文 125 篇，另有 English 46 /
+  Español 47 / Français 45 / العربية 38 篇译本）、五语《价值立方体 · 公式的三次读法》延伸阅读图版页，
+  以及 12 讲 4 幕课程页。全部页面为纯 HTML/CSS/JS 单文件、零依赖、可离线阅读。
+authors:
+  - name: "财情双生智库 (Econ-Sentiment Twin Think Tank)"
+    website: "https://wecando.vip"
+contact:
+  - name: "财情双生智库 (Econ-Sentiment Twin Think Tank)"
+    website: "https://wecando.vip"
+type: report
+license: CC-BY-NC-4.0
+repository-code: "https://github.com/wecando-vip/value-conservation-law"
+url: "https://wecando.vip/value-conservation-law/"
+date-released: "2026-09-28"
+keywords:
+  - 价值守恒定律
+  - 财情双生
+  - 统一大市场
+  - 价值计量
+  - 价值倍增
+  - 宏观经济
+  - value conservation law
+  - unified market
+  - value measurement
+  - well-being economics
