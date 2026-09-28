@@ -321,6 +321,12 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--navy-2);outline-off
 }
   .lead{font-size:17px;color:var(--ink-soft);line-height:1.9}
   .note{background:var(--blue-soft);border:1px solid rgba(43,95,138,.2);border-radius:var(--radius);padding:14px 20px;font-size:14px;color:var(--ink-soft);margin-bottom:26px}
+
+/* ========== 核心公式拓展阅读（延伸阅读入口，新窗口打开） ========== */
+.law-card-read{background:linear-gradient(135deg,#f2f7fb,#ffffff);border-left:4px solid var(--navy-2,#2b5f8a);}
+.law-card-read .law-card-label{background:rgba(43,95,138,.12);color:var(--navy-2,#2b5f8a);}
+.law-card-read a{color:var(--navy-2,#2b5f8a);font-weight:700;text-decoration:underline;text-underline-offset:3px;}
+.law-card-read a:hover{color:var(--gold,#a67c2e);}
 </style>
 </head>
 <body>
@@ -395,7 +401,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--navy-2);outline-off
         <div class="law-card-label">核心公式 · 微观</div>
         <p><b>微观：</b>y = f(m,h,t) = f(m) × f(h) × f(t) = <b>f(m)货币价值 × f(h)幸福体验 × f(t)时间价值</b> <span class="ctx">（本文：m＝疾病对家庭财务与个人收入的冲击——不只是花掉的钱，还有因停工、降职、退出劳动力市场而失去的钱；h＝痛苦是否被听见、被接住——身体疼痛与「没人懂我在经历什么」的孤独是两种不同的痛苦；t＝还能自己支配的时间——能否保住工作节奏、睡眠、社会角色与对生活的基本掌控）。<b>三因子相乘：m 被一次性击穿、h 被「只医疾病不闻疾痛」忽略、t 被长期治疗反复切割，是疾病致损最常见的三重通道。</b></span></p>
       </div>
-    </div>
+      <div class="law-card law-card-read">
+    <div class="law-card-label">核心公式拓展阅读</div>
+    <p><a href="../vcl-cube-reading.html" target="_blank" rel="noopener">《价值立方体，公式的三次读法》</a>——把上面两条公式折回几何：<b>每一个变量是一条棱，乘号就是体积</b>。含三条读法（宏观算加法·微观算乘法 ／ 价值不会消失·只会换个形状 ／ 1 是乘法世界唯一的分水岭）、12 幅等轴测图版与可照读的逐字口播稿。</p>
+  </div>
+</div>
 
     <div id="sec-answer">
       <div class="section-title"><span class="sn">Ⅰ</span><h2>一句话结论</h2></div>
@@ -1142,7 +1152,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--navy-2);outline-off
 window.VCL_NAV = {
   back: { href: '../library.html', title: '返回文库' },
   home: { href: '../index.html', title: '首页' },
-  prev: { href: 's70-aging-eldercare-methodology.html', title: 'S70 变老与养老方法论' }
+  prev: { href: 's70-aging-eldercare-methodology.html', title: 'S70 变老与养老方法论' },
+  next: { href: 's72-will-testament-methodology.html', title: 'S72 遗嘱方法论' }
 };
 </script>
 <script src="../assets/footer.js"></script>

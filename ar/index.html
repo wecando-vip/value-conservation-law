@@ -52,7 +52,30 @@
   .back { display: inline-block; margin: 0 0 18px; font-size: 14px; }
   .brand-line { font-weight: 700; color: var(--navy); }
   @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
-</style>
+
+    /* ---------- 核心公式 · 延伸阅读（不计入 S/E/F/P 文库编号与总篇数） ---------- */
+    .ext-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 14px; margin-bottom: 12px; }
+    .ext-card { display: block; background: linear-gradient(135deg, #fbf6e8, #fff); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: var(--radius); padding: 16px 20px; }
+    .ext-card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(20,30,40,.10); text-decoration: none; }
+    .ext-card:hover .ext-title { color: var(--gold); }
+    .ext-no { font-family: Georgia, serif; font-size: 15px; font-weight: 700; color: var(--gold); letter-spacing: 1px; }
+    .ext-title { display: block; margin: 6px 0 4px; font-size: 17px; font-weight: 700; color: var(--navy); }
+    .ext-en { display: block; font-size: 13.5px; font-style: italic; color: var(--ink-soft); margin: 0 0 8px; }
+    .ext-desc { display: block; font-size: 13.5px; color: var(--ink-soft); line-height: 1.7; }
+    [dir="rtl"] .ext-card { border-left: 1px solid var(--line); border-right: 4px solid var(--gold); }
+  
+    /* ---------- 核心公式 · 延伸阅读（不计入 S/E/F/P 文库编号与总篇数） ---------- */
+    .cat-desc { color: var(--ink-soft); font-size: 14px; margin: 0 0 14px; }
+    .ext-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 14px; margin-bottom: 12px; }
+    .ext-card { display: block; background: linear-gradient(135deg, #fbf6e8, #fff); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: var(--radius); padding: 16px 20px; }
+    .ext-card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(20,30,40,.10); text-decoration: none; }
+    .ext-card:hover .ext-title { color: var(--gold); }
+    .ext-no { font-family: Georgia, serif; font-size: 15px; font-weight: 700; color: var(--gold); letter-spacing: 1px; }
+    .ext-title { display: block; margin: 6px 0 4px; font-size: 17px; font-weight: 700; color: var(--navy); }
+    .ext-en { display: block; font-size: 13.5px; font-style: italic; color: var(--ink-soft); margin: 0 0 8px; }
+    .ext-desc { display: block; font-size: 13.5px; color: var(--ink-soft); line-height: 1.7; }
+    [dir="rtl"] .ext-card { border-left: 1px solid var(--line); border-right: 4px solid var(--gold); }
+  </style>
 </head>
 <body data-page-node-id="Wl6sCwNAvsZZq8R2Rs60d5">
 
@@ -368,7 +391,14 @@
 
   </div>
 
-  <footer class="foot" data-page-node-id="epekfHdeIZwvMy2jqMbPAa">
+  
+  <div class="sec-title" id="cat-R"><span class="sn">R</span><h2>المعادلة الأساسية &middot; قراءة موسّعة</h2></div>
+  <p class="cat-desc">المعادلتان الأساسيتان <b>Y = E &times; S &times; T</b> و <b>y = f(m) &times; f(h) &times; f(t)</b> معاد طيّهما إلى الهندسة: <b>كل متغيّر ضلع، وعلامة الضرب هي الحجم.</b> ثلاث قراءات، و12 لوحة مجسّمة، ونص حرفي جاهز للقراءة بصوت عالٍ. <b>قراءة موسّعة — لا تُحتسب في ترقيم S / E / F / P ولا في المجاميع أعلاه.</b></p>
+  <div class="ext-grid">
+    <a class="ext-card" href="../vcl-cube-reading.ar.html" target="_blank" rel="noopener"><span class="ext-no">R01</span><span class="ext-title">مكعّب القيمة &middot; ثلاث قراءات للمعادلة</span><span class="ext-en">١٢ لوحة مجسّمة &middot; ثلاث قراءات &middot; نص حرفي</span><span class="ext-desc">ضلع واحد يحدّد الحجم كله — ① الكلّي يجمع والجزئي يضرب ② القيمة لا تختفي بل يتبدّل شكلها فقط ③ الرقم 1 هو الفاصل الوحيد &nbsp;|&nbsp; مع أرشيف التصميم بثلاثة اتجاهات A/B/C ←</span></a>
+  </div>
+  <div class="links"><a href="../vcl-cube-reading.html">中文</a> <a href="../vcl-cube-reading.en.html">English</a> <a href="../vcl-cube-reading.es.html">Espa&ntilde;ol</a> <a href="../vcl-cube-reading.fr.html">Fran&ccedil;ais</a> <a href="../vcl-cube-reading.ar.html">العربية · الحالية</a></div>
+<footer class="foot" data-page-node-id="epekfHdeIZwvMy2jqMbPAa">
     <div class="brand-line" data-page-node-id="89SLxvl7eFKINsZUNeReFM">معهد التوأمة الاقتصادية-العاطفية · Econ-Sentiment Twin Think Tank</div>
     القيمة الموجهة هي قائد كل سلوك اقتصادي واجتماعي · المحتوى مرخّص بموجب CC BY-NC 4.0 (نسبة المصنّف · غير تجاري)<br data-page-node-id="a0XAMmKWyxgeyr6Lx3at28"/>
     Y = E × S × T · قانون حفظ القيمة

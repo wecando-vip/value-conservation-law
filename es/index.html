@@ -48,7 +48,30 @@
   .foot { text-align: center; color: var(--ink-soft); font-size: 13px; padding: 18px 10px 30px; line-height: 1.9; }
   .back { display: inline-block; margin: 0 0 18px; font-size: 13.5px; }
   @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
-</style>
+
+    /* ---------- 核心公式 · 延伸阅读（不计入 S/E/F/P 文库编号与总篇数） ---------- */
+    .ext-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 14px; margin-bottom: 12px; }
+    .ext-card { display: block; background: linear-gradient(135deg, #fbf6e8, #fff); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: var(--radius); padding: 16px 20px; }
+    .ext-card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(20,30,40,.10); text-decoration: none; }
+    .ext-card:hover .ext-title { color: var(--gold); }
+    .ext-no { font-family: Georgia, serif; font-size: 15px; font-weight: 700; color: var(--gold); letter-spacing: 1px; }
+    .ext-title { display: block; margin: 6px 0 4px; font-size: 17px; font-weight: 700; color: var(--navy); }
+    .ext-en { display: block; font-size: 13.5px; font-style: italic; color: var(--ink-soft); margin: 0 0 8px; }
+    .ext-desc { display: block; font-size: 13.5px; color: var(--ink-soft); line-height: 1.7; }
+    [dir="rtl"] .ext-card { border-left: 1px solid var(--line); border-right: 4px solid var(--gold); }
+  
+    /* ---------- 核心公式 · 延伸阅读（不计入 S/E/F/P 文库编号与总篇数） ---------- */
+    .cat-desc { color: var(--ink-soft); font-size: 14px; margin: 0 0 14px; }
+    .ext-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 14px; margin-bottom: 12px; }
+    .ext-card { display: block; background: linear-gradient(135deg, #fbf6e8, #fff); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: var(--radius); padding: 16px 20px; }
+    .ext-card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(20,30,40,.10); text-decoration: none; }
+    .ext-card:hover .ext-title { color: var(--gold); }
+    .ext-no { font-family: Georgia, serif; font-size: 15px; font-weight: 700; color: var(--gold); letter-spacing: 1px; }
+    .ext-title { display: block; margin: 6px 0 4px; font-size: 17px; font-weight: 700; color: var(--navy); }
+    .ext-en { display: block; font-size: 13.5px; font-style: italic; color: var(--ink-soft); margin: 0 0 8px; }
+    .ext-desc { display: block; font-size: 13.5px; color: var(--ink-soft); line-height: 1.7; }
+    [dir="rtl"] .ext-card { border-left: 1px solid var(--line); border-right: 4px solid var(--gold); }
+  </style>
 </head>
 <body data-page-node-id="NLWzV9QFVcNsScXzMr8FHq">
 <header class="hero" data-page-node-id="zzuLCf9LveUK74LAn43pDq">
@@ -423,7 +446,14 @@
 </div>
   </div>
 
-  <footer class="foot" data-page-node-id="Us3g6inMoViraBkFYTVdxD">
+  
+  <div class="sec-title" id="cat-R"><span class="sn">R</span><h2>F&oacute;rmula central &middot; Lectura ampliada</h2></div>
+  <p class="cat-desc">Las f&oacute;rmulas centrales <b>Y = E &times; S &times; T</b> y <b>y = f(m) &times; f(h) &times; f(t)</b> plegadas de vuelta a la geometr&iacute;a: <b>cada variable es una arista y el signo de multiplicar es el volumen.</b> Tres lecturas, 12 l&aacute;minas isom&eacute;tricas y un guion literal listo para leer en voz alta. <b>Lectura ampliada: no cuenta en la numeraci&oacute;n S / E / F / P ni en los totales de arriba.</b></p>
+  <div class="ext-grid">
+    <a class="ext-card" href="../vcl-cube-reading.es.html" target="_blank" rel="noopener"><span class="ext-no">R01</span><span class="ext-title">El Cubo de Valor &middot; Tres lecturas de la f&oacute;rmula</span><span class="ext-en">12 l&aacute;minas isom&eacute;tricas &middot; tres lecturas &middot; guion literal</span><span class="ext-desc">Una sola arista decide todo el volumen — &#9312; la macro suma, la micro multiplica &#9313; el valor s&oacute;lo cambia de forma &#9314; el 1 es el &uacute;nico umbral &nbsp;|&nbsp; incluye el archivo de dise&ntilde;o en tres direcciones A/B/C &rarr;</span></a>
+  </div>
+  <div class="links"><a href="../vcl-cube-reading.html">中文</a> <a href="../vcl-cube-reading.en.html">English</a> <a href="../vcl-cube-reading.es.html">Espa&ntilde;ol · actual</a> <a href="../vcl-cube-reading.fr.html">Fran&ccedil;ais</a> <a href="../vcl-cube-reading.ar.html">&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</a></div>
+<footer class="foot" data-page-node-id="Us3g6inMoViraBkFYTVdxD">
     <div class="brand-line" data-page-node-id="0OTBfUnZhMrsnc3EQLlkK4">Econ-Sentiment Twin Think Tank · 财情双生智库</div>
     Value is the baton of every economic &amp; social behaviour · CC BY-NC 4.0<br data-page-node-id="qH24Xteb49ebTRqnOYlC0d"/>
     Y = E × S × T · The Law of Value Conservation
