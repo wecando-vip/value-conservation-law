@@ -90,7 +90,16 @@
   /* 多语种延伸阅读卡：单列改自适应网格，避免 5 张卡排成一条长列 */
   .ext-grid { grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); }
   .ext-card[dir="rtl"] { text-align: right; border-left: 1px solid var(--line); border-right: 4px solid var(--gold); }
-</style>
+
+    /* ---------- 延伸阅读：语种切换（默认中文版，其余收起） ---------- */
+    .ext-langs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 14px; }
+    .ext-lang-label { font-size: 13px; color: var(--ink-soft); margin-right: 2px; }
+    .ext-lang { font-family: inherit; font-size: 13px; line-height: 1.4; color: var(--ink-soft); background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 5px 14px; cursor: pointer; transition: color .16s ease, background .16s ease, border-color .16s ease; }
+    .ext-lang:hover { color: var(--navy); border-color: var(--navy-2); }
+    .ext-lang[aria-pressed="true"] { color: #fff; background: var(--navy); border-color: var(--navy); font-weight: 700; }
+    /* .ext-card 是 display:block，会盖掉 [hidden] 的 UA 样式，必须显式声明 */
+    .ext-card[hidden] { display: none; }
+  </style>
 </head>
 <body data-page-node-id="L60j00HJglge7N2Lrnjtys">
 
@@ -131,13 +140,21 @@
 
 
   <div class="sec-title" id="cat-R"><span class="sn">R</span><h2>核心公式 · 延伸阅读 <span class="en-sec">Core Formula &middot; Extended Reading</span></h2></div>
-  <p class="cat-desc">把核心公式 <b>Y = E × S × T</b> 与 <b>y = f(m) × f(h) × f(t)</b> 折回几何的图版页：<b>每一个变量是一条棱，乘号就是体积</b>。含三条读法、12 幅等轴测图版与可直接照读的逐字口播稿；提供 <b>中文 / English / Español / Français / العربية</b> 五个语种版本。<b>本页为延伸阅读，不计入上方 S / E / F / P 文库编号与总篇数。</b></p>
-  <div class="ext-grid">
-    <a class="ext-card" href="vcl-cube-reading.html" target="_blank" rel="noopener"><span class="ext-no">R01</span><span class="ext-title">价值立方体 · 公式的三次读法</span><span class="ext-en">The Value Cube &middot; Three Readings of the Formula</span><span class="ext-desc">三条棱、两次投影、一个分水岭 —— ① 宏观算加法·微观算乘法 ② 价值不会消失·只会换个形状 ③ 1 是乘法世界唯一的分水岭 ｜ 含 A/B/C 三方向设计初稿存档 →</span></a>
-      <a class="ext-card" lang="en" href="vcl-cube-reading.en.html" target="_blank" rel="noopener"><span class="ext-no">R01 · EN</span><span class="ext-title">The Value Cube &middot; Three Readings of the Formula</span><span class="ext-en">English edition &middot; 12 isometric plates</span><span class="ext-desc">One edge decides the whole volume: &#9312; macro adds, micro multiplies &#9313; value only changes shape &#9314; 1 is the only watershed &mdash; with covers, main plates and the three-direction design archive &rarr;</span></a>
-    <a class="ext-card" lang="es" href="vcl-cube-reading.es.html" target="_blank" rel="noopener"><span class="ext-no">R01 · ES</span><span class="ext-title">El Cubo de Valor &middot; Tres lecturas de la f&oacute;rmula</span><span class="ext-en">Edici&oacute;n en espa&ntilde;ol &middot; 12 l&aacute;minas isom&eacute;tricas</span><span class="ext-desc">Una sola arista decide todo el volumen: &#9312; la macro suma, la micro multiplica &#9313; el valor s&oacute;lo cambia de forma &#9314; el 1 es el &uacute;nico umbral &mdash; con cubiertas, l&aacute;minas principales y el archivo de dise&ntilde;o en tres direcciones &rarr;</span></a>
-    <a class="ext-card" lang="fr" href="vcl-cube-reading.fr.html" target="_blank" rel="noopener"><span class="ext-no">R01 · FR</span><span class="ext-title">Le Cube de Valeur &middot; Trois lectures de la formule</span><span class="ext-en">&Eacute;dition fran&ccedil;aise &middot; 12 planches isom&eacute;triques</span><span class="ext-desc">Une seule ar&ecirc;te d&eacute;cide de tout le volume : &#9312; le macro additionne, le micro multiplie &#9313; la valeur change seulement de forme &#9314; 1 est l&rsquo;unique seuil &mdash; avec couvertures, planches principales et archives de design en trois directions &rarr;</span></a>
-    <a class="ext-card" lang="ar" dir="rtl" href="vcl-cube-reading.ar.html" target="_blank" rel="noopener"><span class="ext-no">R01 · AR</span><span class="ext-title">مكعّب القيمة &middot; ثلاث قراءات للمعادلة</span><span class="ext-en">النسخة العربية &middot; ١٢ لوحة مجسّمة</span><span class="ext-desc">ضلع واحد يحدّد الحجم كله: ① الكلّي يجمع والجزئي يضرب ② القيمة لا تختفي بل يتبدّل شكلها فقط ③ الرقم 1 هو الفاصل الوحيد — مع الأغلفة واللوحات الرئيسية وأرشيف التصميم بثلاثة اتجاهات ←</span></a>
+  <p class="cat-desc">把核心公式 <b>Y = E × S × T</b> 与 <b>y = f(m) × f(h) × f(t)</b> 折回几何的图版页：<b>每一个变量是一条棱，乘号就是体积</b>。含三条读法、12 幅等轴测图版与可直接照读的逐字口播稿；默认中文版，可在下方切换 <b>中文 / English / Español / Français / العربية</b> 五个语种版本。<b>本页为延伸阅读，不计入上方 S / E / F / P 文库编号与总篇数。</b></p>
+    <div class="ext-langs" id="extLangs" role="group" aria-label="语种 / Language">
+    <span class="ext-lang-label">语种</span>
+    <button class="ext-lang" type="button" data-lang="zh" aria-pressed="true">中文</button>
+    <button class="ext-lang" type="button" data-lang="en" lang="en" aria-pressed="false">English</button>
+    <button class="ext-lang" type="button" data-lang="es" lang="es" aria-pressed="false">Espa&ntilde;ol</button>
+    <button class="ext-lang" type="button" data-lang="fr" lang="fr" aria-pressed="false">Fran&ccedil;ais</button>
+    <button class="ext-lang" type="button" data-lang="ar" lang="ar" aria-pressed="false">العربية</button>
+  </div>
+<div class="ext-grid" id="extGrid">
+    <a class="ext-card" data-lang="zh" href="vcl-cube-reading.html" target="_blank" rel="noopener"><span class="ext-no">R01</span><span class="ext-title">价值立方体 · 公式的三次读法</span><span class="ext-en">The Value Cube &middot; Three Readings of the Formula</span><span class="ext-desc">三条棱、两次投影、一个分水岭 —— ① 宏观算加法·微观算乘法 ② 价值不会消失·只会换个形状 ③ 1 是乘法世界唯一的分水岭 ｜ 含 A/B/C 三方向设计初稿存档 →</span></a>
+      <a class="ext-card" data-lang="en" hidden lang="en" href="vcl-cube-reading.en.html" target="_blank" rel="noopener"><span class="ext-no">R01 · EN</span><span class="ext-title">The Value Cube &middot; Three Readings of the Formula</span><span class="ext-en">English edition &middot; 12 isometric plates</span><span class="ext-desc">One edge decides the whole volume: &#9312; macro adds, micro multiplies &#9313; value only changes shape &#9314; 1 is the only watershed &mdash; with covers, main plates and the three-direction design archive &rarr;</span></a>
+    <a class="ext-card" data-lang="es" hidden lang="es" href="vcl-cube-reading.es.html" target="_blank" rel="noopener"><span class="ext-no">R01 · ES</span><span class="ext-title">El Cubo de Valor &middot; Tres lecturas de la f&oacute;rmula</span><span class="ext-en">Edici&oacute;n en espa&ntilde;ol &middot; 12 l&aacute;minas isom&eacute;tricas</span><span class="ext-desc">Una sola arista decide todo el volumen: &#9312; la macro suma, la micro multiplica &#9313; el valor s&oacute;lo cambia de forma &#9314; el 1 es el &uacute;nico umbral &mdash; con cubiertas, l&aacute;minas principales y el archivo de dise&ntilde;o en tres direcciones &rarr;</span></a>
+    <a class="ext-card" data-lang="fr" hidden lang="fr" href="vcl-cube-reading.fr.html" target="_blank" rel="noopener"><span class="ext-no">R01 · FR</span><span class="ext-title">Le Cube de Valeur &middot; Trois lectures de la formule</span><span class="ext-en">&Eacute;dition fran&ccedil;aise &middot; 12 planches isom&eacute;triques</span><span class="ext-desc">Une seule ar&ecirc;te d&eacute;cide de tout le volume : &#9312; le macro additionne, le micro multiplie &#9313; la valeur change seulement de forme &#9314; 1 est l&rsquo;unique seuil &mdash; avec couvertures, planches principales et archives de design en trois directions &rarr;</span></a>
+    <a class="ext-card" data-lang="ar" hidden lang="ar" dir="rtl" href="vcl-cube-reading.ar.html" target="_blank" rel="noopener"><span class="ext-no">R01 · AR</span><span class="ext-title">مكعّب القيمة &middot; ثلاث قراءات للمعادلة</span><span class="ext-en">النسخة العربية &middot; ١٢ لوحة مجسّمة</span><span class="ext-desc">ضلع واحد يحدّد الحجم كله: ① الكلّي يجمع والجزئي يضرب ② القيمة لا تختفي بل يتبدّل شكلها فقط ③ الرقم 1 هو الفاصل الوحيد — مع الأغلفة واللوحات الرئيسية وأرشيف التصميم بثلاثة اتجاهات ←</span></a>
 </div>
 
   <div class="sec-title" id="cat-S" data-page-node-id="OcZzXSGsvJpHojgKzELsMX"><span class="sn" data-page-node-id="ekIDDXksbVZQG3unZC4dM9">S</span><h2 data-page-node-id="7VmRC9isb9dHuQbf3kh3uX">经济社会-国家 <span class="en-sec" data-page-node-id="k2wOwvrjQGwiqzbGQDcnyl">Society & State</span></h2><span class="count" data-page-node-id="lCbMX7llV2tcGYcZRTgygK">75 篇</span></div>
@@ -1192,6 +1209,34 @@ function parseLang() {
   applyFilter();
   window.addEventListener('hashchange', applyFilter);
   window.addEventListener('popstate', applyFilter);
+})();
+</script>
+<script>
+/* 延伸阅读：默认只显示中文版卡，点语种胶囊切到对应语言版本（不影响页面级 ?lang= 过滤） */
+(function () {
+  var bar = document.getElementById('extLangs'), grid = document.getElementById('extGrid');
+  if (!bar || !grid) return;
+  var cards = [].slice.call(grid.querySelectorAll('.ext-card'));
+  var btns = [].slice.call(bar.querySelectorAll('.ext-lang'));
+  function show(lang) {
+    cards.forEach(function (c) {
+      if (c.getAttribute('data-lang') === lang) { c.removeAttribute('hidden'); }
+      else { c.setAttribute('hidden', ''); }
+    });
+    btns.forEach(function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-lang') === lang ? 'true' : 'false');
+    });
+  }
+  bar.addEventListener('click', function (e) {
+    var n = e.target;
+    while (n && n !== bar) {
+      if (n.getAttribute && n.getAttribute('data-lang')) { show(n.getAttribute('data-lang')); return; }
+      n = n.parentNode;
+    }
+  });
+  var m = /[?&]lang=(zh|en|es|fr|ar)(?:[&#]|$)/.exec(location.search) ||
+          /[#&]lang=(zh|en|es|fr|ar)(?:[&#]|$)/.exec(location.hash);
+  show(m ? m[1] : 'zh');
 })();
 </script>
 <script src="assets/footer.js"></script>
