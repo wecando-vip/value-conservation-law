@@ -4,7 +4,7 @@
 
 > 财情倍增，价值守恒 —— 重构经济社会度量衡，开辟统一大市场新路径
 
-![Static Badge](https://img.shields.io/badge/%E6%96%87%E6%A1%A3-Document-16324f) ![English](https://img.shields.io/badge/English-Readme%20EN-2b5f8a) ![License](https://img.shields.io/badge/License-CC%20BY--NC%204.0-a67c2e) ![Pure HTML](https://img.shields.io/badge/Pure-HTML%2FCSS%2FJS-f3ead6) ![GitHub](https://img.shields.io/badge/GitHub-wecando--vip%2Fvalue--conservation--law-16324f?logo=github) ![Website](https://img.shields.io/badge/Website-wecando.vip-2b5f8a?logo=google-chrome) ![Files](https://img.shields.io/badge/Pages-327-blue)
+![Static Badge](https://img.shields.io/badge/%E6%96%87%E6%A1%A3-Document-16324f) ![English](https://img.shields.io/badge/English-Readme%20EN-2b5f8a) ![License](https://img.shields.io/badge/License-CC%20BY--NC%204.0-a67c2e) ![Pure HTML](https://img.shields.io/badge/Pure-HTML%2FCSS%2FJS-f3ead6) ![GitHub](https://img.shields.io/badge/GitHub-wecando--vip%2Fvalue--conservation--law-16324f?logo=github) ![Website](https://img.shields.io/badge/Website-wecando.vip-2b5f8a?logo=google-chrome) ![Files](https://img.shields.io/badge/Pages-331-blue)
 
 > **🔗 完整导航 · 在线阅读**
 >
@@ -85,8 +85,8 @@
 | `zh/` | 中文 Chinese | ✅ 128 篇已发布 |
 | `en/` | English | ✅ 46 docs published |
 | `es/` | Español | ✅ 47 docs publicados |
-| `fr/` | Français | ✅ 45 docs publiés |
-| `ar/` | العربية | ✅ 38 وثيقة منشورة |
+| `fr/` | Français | ✅ 49 docs publiés |
+| `ar/` | العربية | ✅ 42 وثيقة منشورة |
 
 > **📌 多语言说明（Translation Note）**：所有文章的第一个版本均为**中文版**（`zh/`）；其它语言版本（`en/`、`es/`、`fr/`、`ar/` 等），皆是在中文版的基础上，用 **DeepSeek** 翻译而成。若在翻译版中阅读有障碍，请在中文版上自行翻译对照阅读。
 >
@@ -104,7 +104,7 @@
 
 > **三条读法**：① 宏观算加法 · 微观算乘法；② 价值不会消失，只会换个形状；③ **1 是乘法世界唯一的分水岭**。
 >
-> **📌 本页为延伸阅读，不计入上文 S / E / F / P 文库编号与总篇数（全站 304 篇 / 322 URL 均不含它，站点地图亦不收录）。** 入口同时挂在 `index.html` 核心公式区、`library.html` 文库索引的「核心公式 · 延伸阅读」区块，以及**全部文章页**核心公式三卡之后的「核心公式拓展阅读」卡片上（可按语种切换）。
+> **📌 本页为延伸阅读，不计入上文 S / E / F / P 文库编号与总篇数（全站 308 篇 / 326 URL 均不含它，站点地图亦不收录）。** 入口同时挂在 `index.html` 核心公式区、`library.html` 文库索引的「核心公式 · 延伸阅读」区块，以及**全部文章页**核心公式三卡之后的「核心公式拓展阅读」卡片上（可按语种切换）。
 
 ### 系列总览（按领域分类 · 128 篇）
 
@@ -254,7 +254,7 @@
 - **五语对照**：每篇中英西法阿版结构一致、锚点对应，便于对照阅读
 - **统一开篇**：每篇开头为「三色三卡」——概念卡（标准表述）、宏观卡（Y = E × S × T）、微观卡（y = f(m,h,t)），金/蓝/绿三色区分、上下排列，公式中文逐字统一并附本文语境拆解
 - **7 层深度阶梯**：展示「信息层→物质层→行为层→躯体层→觉知层→潜意识层→心智层」一律信息层在上、心智层在下，自上而下由浅入深
-- **多语言扩展**：`zh/` 128 篇、`en/` 46 篇、`es/` 47 篇、`fr/` 45 篇、`ar/` 38 篇已上线——新增语言即增加对应文件夹
+- **多语言扩展**：`zh/` 128 篇、`en/` 46 篇、`es/` 47 篇、`fr/` 45 篇、`ar/` 42 篇已上线——新增语言即增加对应文件夹
 
 ---
 
@@ -310,8 +310,8 @@
 ├── vcl-cube-reading.es.html   # 同上 · Español
 ├── vcl-cube-reading.fr.html   # 同上 · Français
 ├── vcl-cube-reading.ar.html   # 同上 · العربية（完整 RTL）
-├── valuesitemap.xml    # 文库站点地图（322 URL + hreflang 多语言关联）
-├── sitemap.xml         # 全站站点地图（322 URL：文库 + 主页 + 分类页 + 课程页）
+├── valuesitemap.xml    # 文库站点地图（326 URL + hreflang 多语言关联）
+├── sitemap.xml         # 全站站点地图（326 URL：文库 + 主页 + 分类页 + 课程页）
 ├── robots.txt          # 爬虫协议（开放收录：国内外搜索引擎 + AI 大模型爬虫）
 ├── assets/footer.js    # 共享底部 · 许可与声明（自动按 <html lang> 中英切换，所有文章单行引用）
 ├── structure.json      # 文档结构化数据（blocks + images 索引，便于二次开发）
@@ -492,7 +492,7 @@
 │   ├── 44-de-la-guerre-application.fr.html
 │   └── 45-histoire-de-la-litterature.fr.html
 │
-├── ar/  # العربية（38 pages, RTL）
+├── ar/  # العربية（42 pages, RTL）
 │   ├── index.html
 │   ├── 01-crises-economiques.ar.html
 │   ├── 05-crise-dette-nouvelle-valeur-monetaire.ar.html
@@ -511,9 +511,13 @@
 │   ├── e11-mckinsey-methodology.ar.html
 │   ├── e12-business-rise-fall-patterns.ar.html
 │   ├── e13-ecommerce-industry.ar.html
+│   ├── f03-intimate-relationships-methodology.ar.html
+│   ├── f04-parenting-and-education-methodology.ar.html
 │   ├── p01-break-free-murphys-law.ar.html
 │   ├── p02-parkinsons-law.ar.html
 │   ├── p03-peter-principle.ar.html
+│   ├── p05-yi-jing-three-changes.ar.html
+│   ├── p06-tao-te-ching-heavenly-way.ar.html
 │   ├── p07-sapiens.ar.html
 │   ├── p12-western-philosophy-history.ar.html
 │   ├── s03-macroeconomics.ar.html
@@ -550,7 +554,7 @@
 - **公式系统**：公式纯 HTML/CSS 离线渲染，零外部依赖（无 KaTeX / MathJax / CDN），离线双击即可显示
 - **数据模型**：`structure.json` 以 `blocks`（段落块、公式块、图片块）与 `images`（资源映射）描述文档结构，可作为文档系统二次开发的数据源
 - **多语言构建**：`zh_meta.json` 为 zh 文库元数据（128 篇编号/标题/描述/多语言链接，同时驱动 sitemap 与页面链接生成）；西/法/阿语版由本地构建脚本（`build_es.py`、`build_fr.py`、`build_ar.py`）以 `*_parts/` 正文源自动组合生成，脚本与正文源仅本地保留、不随仓库发布，成品即 `en/`、`es/`、`fr/`、`ar/` 各目录页面
-- **SEO / GEO**：`sitemap.xml`（322 URL 全站）与 `valuesitemap.xml`（322 URL 文库 + hreflang 多语言关联）、`robots.txt`（开放国内外搜索引擎 + AI 大模型爬虫）
+- **SEO / GEO**：`sitemap.xml`（326 URL 全站）与 `valuesitemap.xml`（326 URL 文库 + hreflang 多语言关联）、`robots.txt`（开放国内外搜索引擎 + AI 大模型爬虫）
 - **兼容性**：支持现代浏览器（Chrome / Edge / Firefox / Safari）；移动端自适应
 
 ---

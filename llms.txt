@@ -2,7 +2,7 @@
 
 > 统一大市场价值计量及价值倍增引导系统：以价值守恒定律 `Y = E × S × T`（经济价值 × 社会价值 × 时间价值）论证经济、社会、企业与个人的兴衰规律。价值既不会凭空产生，也不会凭空消失，只会转化与转移，总量守恒；乘则兴，除则衰。
 >
-> 语言：中文（zh，128 篇）/ English（46）/ Español（47）/ Français（45）/ العربية（38）· 许可：CC BY-NC 4.0（署名-非商业性使用）· 作者：财情双生智库 Econ-Sentiment Twin Think Tank · 仓库：https://github.com/wecando-vip/value-conservation-law
+> 语言：中文（zh，128 篇）/ English（46）/ Español（47）/ Français（49）/ العربية（42）· 许可：CC BY-NC 4.0（署名-非商业性使用）· 作者：财情双生智库 Econ-Sentiment Twin Think Tank · 仓库：https://github.com/wecando-vip/value-conservation-law
 
 ## 核心入口 Core Pages
 - [首页 · 中文](https://wecando.vip/value-conservation-law/index.html): 理论总纲 · 宏观公式 Y=E×S×T 与微观公式 y=f(m)×f(h)×f(t) · 三色三卡开篇
@@ -249,7 +249,7 @@
 - [Methodology of Western Philosophy](https://wecando.vip/value-conservation-law/es/19-metodologia-historia-filosofia.es.html): Versión en español de 西方哲学史方法论 — argumento de conservación del valor (ES)
 - [Methodology of Art History](https://wecando.vip/value-conservation-law/es/23-metodologia-historia-arte.es.html): Versión en español de 艺术史方法论 — argumento de conservación del valor (ES)
 
-## Bibliothèque en français（45 documents）
+## Bibliothèque en français（49 documents）
 - [The Five Economic Crises Decoded](https://wecando.vip/value-conservation-law/fr/01-decrypter-crises-economiques.fr.html): Version française de 经济危机解码 — argument de conservation de la valeur (FR)
 - [The Fiscal Code of Central Empires](https://wecando.vip/value-conservation-law/fr/06-code-fiscal-empires-centraux.fr.html): Version française de 中央帝国的财政密码 — argument de conservation de la valeur (FR)
 - [The Central Empire Trilogy](https://wecando.vip/value-conservation-law/fr/07-trilogie-empire-central.fr.html): Version française de 中央帝国三部曲 — argument de conservation de la valeur (FR)
@@ -296,7 +296,11 @@
 - [Methodology of Literary History](https://wecando.vip/value-conservation-law/fr/45-histoire-de-la-litterature.fr.html): Version française de 文学史方法论 — argument de conservation de la valeur (FR)
 - [Methodology of Art History](https://wecando.vip/value-conservation-law/fr/36-histoire-de-lart.fr.html): Version française de 艺术史方法论 — argument de conservation de la valeur (FR)
 
-## Arabic Library · المكتبة العربية（38 documents）
+- [Methodology of Hospice and Palliative Care](https://wecando.vip/value-conservation-law/fr/48-soins-palliatifs.fr.html): Version française de 安宁疗护方法论 — argument de conservation de la valeur (FR)
+- [Methodology of Fertility and Reproduction](https://wecando.vip/value-conservation-law/fr/47-institution-de-la-fecondite.fr.html): Version française de 生育制度方法论 — argument de conservation de la valeur (FR)
+- [Methodology of Aging and Elder Care](https://wecando.vip/value-conservation-law/fr/46-vieillissement-et-retraite.fr.html): Version française de 变老与养老方法论 — argument de conservation de la valeur (FR)
+- [Methodology of Inheritance and Estate Succession](https://wecando.vip/value-conservation-law/fr/49-succession-et-transmission.fr.html): Version française de 遗产处置方法论 — argument de conservation de la valeur (FR)
+## Arabic Library · المكتبة العربية（42 documents）
 - [The Five Economic Crises Decoded](https://wecando.vip/value-conservation-law/ar/01-crises-economiques.ar.html): النسخة العربية من 经济危机解码 — حجة الحفاظ على القيمة (AR)
 - [Macroeconomics](https://wecando.vip/value-conservation-law/ar/s03-macroeconomics.ar.html): النسخة العربية من 宏观经济学 — حجة الحفاظ على القيمة (AR)
 - [Microeconomics](https://wecando.vip/value-conservation-law/ar/s04-microeconomics.ar.html): النسخة العربية من 微观经济学 — حجة الحفاظ على القيمة (AR)
@@ -335,10 +339,14 @@
 - [The Law of Entropy Increase](https://wecando.vip/value-conservation-law/ar/12-loi-entropie.ar.html): النسخة العربية من 熵增定律 — حجة الحفاظ على القيمة (AR)
 - [Sapiens: A Brief History of Humankind](https://wecando.vip/value-conservation-law/ar/p07-sapiens.ar.html): النسخة العربية من 人类简史 — حجة الحفاظ على القيمة (AR)
 - [Methodology of Western Philosophy](https://wecando.vip/value-conservation-law/ar/p12-western-philosophy-history.ar.html): النسخة العربية من 西方哲学史方法论 — حجة الحفاظ على القيمة (AR)
+- [The Three Changes of the I Ching](https://wecando.vip/value-conservation-law/ar/p05-yi-jing-three-changes.ar.html): النسخة العربية من 易经三易 — حجة الحفاظ على القيمة (AR)
+- [The Heavenly Way and the Human Way](https://wecando.vip/value-conservation-law/ar/p06-tao-te-ching-heavenly-way.ar.html): النسخة العربية من 道德经天道人道 — حجة الحفاظ على القيمة (AR)
+- [Methodology of Intimate Relationships](https://wecando.vip/value-conservation-law/ar/f03-intimate-relationships-methodology.ar.html): النسخة العربية من 亲密关系方法论 — حجة الحفاظ على القيمة (AR)
+- [Methodology of Parenting](https://wecando.vip/value-conservation-law/ar/f04-parenting-and-education-methodology.ar.html): النسخة العربية من 亲子教育方法论 — حجة الحفاظ على القيمة (AR)
 
 ## 数据与资源 Resources
 - [structure.json](https://wecando.vip/value-conservation-law/structure.json): 文档结构化数据（blocks + images 索引）
 - [zh_meta.json](https://wecando.vip/value-conservation-law/zh_meta.json): 中文文库元数据（128 篇编号/标题/描述/多语言链接）
-- [sitemap.xml](https://wecando.vip/value-conservation-law/sitemap.xml): 全站站点地图（322 URL）· [valuesitemap.xml](https://wecando.vip/value-conservation-law/valuesitemap.xml): 文库站点地图（322 URL + hreflang）
+- [sitemap.xml](https://wecando.vip/value-conservation-law/sitemap.xml): 全站站点地图（326 URL）· [valuesitemap.xml](https://wecando.vip/value-conservation-law/valuesitemap.xml): 文库站点地图（326 URL + hreflang）
 - [robots.txt](https://wecando.vip/value-conservation-law/robots.txt): 爬虫协议（开放国内外搜索引擎与 AI 大模型爬虫）
 - [LICENSE](https://wecando.vip/value-conservation-law/LICENSE): CC BY-NC 4.0 · [GitHub 仓库](https://github.com/wecando-vip/value-conservation-law)
