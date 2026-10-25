@@ -2,7 +2,7 @@
 
 > 统一大市场价值计量及价值倍增引导系统：以价值守恒定律 `Y = E × S × T`（经济价值 × 社会价值 × 时间价值）论证经济、社会、企业与个人的兴衰规律。价值既不会凭空产生，也不会凭空消失，只会转化与转移，总量守恒；乘则兴，除则衰。
 >
-> 语言：中文（zh，132 篇）/ English（56）/ Español（57）/ Français（57）/ العربية（50）· 许可：CC BY-NC 4.0（署名-非商业性使用）· 作者：财情双生智库 Econ-Sentiment Twin Think Tank · 仓库：https://github.com/wecando-vip/value-conservation-law
+> 语言：中文（zh，133 篇）/ English（56）/ Español（57）/ Français（57）/ العربية（50）· 许可：CC BY-NC 4.0（署名-非商业性使用）· 作者：财情双生智库 Econ-Sentiment Twin Think Tank · 仓库：https://github.com/wecando-vip/value-conservation-law
 
 ## 核心入口 Core Pages
 - [首页 · 中文](https://wecando.vip/value-conservation-law/index.html): 理论总纲 · 宏观公式 Y=E×S×T 与微观公式 y=f(m)×f(h)×f(t) · 三色三卡开篇
@@ -16,7 +16,7 @@
 - 课程分幕：[第一幕 开场·换脑宣言 01–05 讲](https://wecando.vip/value-conservation-law/course/act1-opening-ep01-05.html) · [第二幕 冲突·除法的世界 06–09 讲](https://wecando.vip/value-conservation-law/course/act2-conflict-ep06-09.html) · [第三幕 逆转·把乘法装回家 10–11 讲](https://wecando.vip/value-conservation-law/course/act3-reversal-ep10-11.html) · [第四幕 结局·给人生换脑 第12讲](https://wecando.vip/value-conservation-law/course/act4-finale-ep12.html)
 
 
-## 中文文库 · 国家 · 经济社会（S01–S79，79 篇）
+## 中文文库 · 国家 · 经济社会（S01–S80，80 篇）
 - [S01 经济危机解码](https://wecando.vip/value-conservation-law/zh/s01-economic-crises.html): 危机本质 = 除法公式滥用(只对 E 负责)；解药 = 乘法公式
 - [S02 政治经济学](https://wecando.vip/value-conservation-law/zh/s02-political-economy.html): 中国特色社会主义政治经济学 · 宏观价值分配的理论根基
 - [S03 宏观经济学](https://wecando.vip/value-conservation-law/zh/s03-macroeconomics.html): 总量视角 · 增长、就业、通胀 = 宏观经济三价值
@@ -98,6 +98,8 @@
 ## 中文文库 · 企业（E01–E20）
 - [S78 社会价值定价方法论（正外部性不会自己走进价格，得先有人把账记下来）](https://wecando.vip/value-conservation-law/zh/s78-social-value-pricing-channel.html): **社会价值不是不能定价，是定价之前必须先有人把「谁提供了什么、提供了多少」登记下来。** 全篇支点：**同一吨碳，在村子里值 11 元，在交易所里值 98 元——这不是价值相差九倍，是通道相差九倍。** 以「一吨碳的三种命运」为核心实证实证：福建三明常口村全国首批林业碳票（2021-05-18，3197 亩、12723 吨、14 万余元，折 11.0 元/吨、43.8 元/亩，人均分红 150 元）；湖南通道县湘林碳票累计 362 笔、6585.77 吨、59.72 万元（折 90.7 元/吨，惠及林农 800 户 3000 余人）；会同县湖南首张湘林碳票（241.46 公顷、27.55 万元）；2026 年 8 月全国碳市场 CEA 日均收盘 98.12 元/吨、CCER 均价 94.23 元/吨（累计 2170.68 万吨，仅占 CEA 累计成交量的 2.3%）。论证五步通道（确权→核算→核证→登记交易→补偿与救济）、三项前置成本（统一方法学 / 统一登记簿 / 统一救济，均为固定成本＋公共品＋需全国统一，难以由分散主体自愿提供）、乘法六断面（确权力·计量力·核证力·交易力·支付力·执行力）、除法六堵点（虚增·炒作·偏科·前置成本·买方缺位·期限错配）。给出「替代财政的临界碳价 25.1 元/吨」测算（3.98 吨/亩、5 年计入期、补助假设 20 元/亩·年）与折现率敏感性（3%/5%/8% 下 30 年服务流现值 1960/1537/1126 元）。制度原文锚点：中办国办 2021《关于建立健全生态产品价值实现机制的意见》（六大机制、「难度量难抵押难交易难变现」）、财会〔2024〕17 号《企业可持续披露准则——基本准则（试行）》（九部门、自愿实施、2027/2030 目标）、CCER 16 项方法学。全部数据按官方文件与交易所月报口径标注，口径差异并列呈现不做合并，示意值与按假设参数的计算结果均已在图注标明
 - [S79 潜规则方法论（明规则写在纸上，通行规则长在桌下）](https://wecando.vip/value-conservation-law/zh/s79-hidden-rules-methodology.html): **潜规则不是「没有规则」，而是另一套规则**：一套由双边议价、以「合法伤害权」作担保、以「你走不掉」为前提的非正式定价系统。全篇支点：**它不创造价值，只转移价值，并在转移途中向所有人收两笔税——不确定性税（S↓）与折现税（T↓），所以个体账上常为正、系统账上恒为负。** 以三本账并账（法定成本 P0 / 台面支出 P1 / 含风险·折旧·能力损失的全成本 P2）证明「潜规则看起来便宜，是因为五项成本记在了别人账上」——不确定性记在第三方账上，折旧记在下一任账上，尾部风险记在未来的自己账上，复利损失记在十年后的自己账上，恐惧记在自己身体上。生成器：**R = D × I × L**（裁量 × 信息差 × 锁定），任一归零则空间归零；六个治理动作分别作用于三个因子，其中**收益追缴是唯一让时间项变号的工具**（前五项压空间，第六项改符号）。缺口方程 **G = B − A**：制度缺口不会消失，只会换融资方式（洪振快《亚财政》「第二财政」逻辑；明清俸禄不足 → 陋规成为制度外薪酬 → 形成可标价的行情表）。三种形态对照：古代中国陋规（半公开、有行情）、当代中国隐性化（形式合法实质违规）、欧美合法化（登记披露后合法）——**差异不在文化，在「合法化程度」与 T 的符号：不登记是租金，登记是资本**。七层剖面：信息层=真正的资产是口径、物质层=最后都要落成一个可计量物、行为层=互为抵押品、躯体层=账最后由身体来付、觉知层=道德记账（换名字/换参照系/换身份）、潜意识层=习得性无助·归属需求·双曲贴现、心智层=对手不是道德，是复利（S→T→E 的因果链）。案例锚点（全部转述自公开公告与通报，以监管原文为准）：喜临门 2026-04 非经营性资金占用 1.9 亿元；ST 棕榈 2026-09 串通投标与层层转包被罚 292.5 万元；银禧科技 2026-10 六名股东隐瞒一致行动关系、74 天快速建仓。书证：吴思《潜规则》《血酬定律》、洪振快《亚财政》、张宏杰《陋规》、黄仁宇《万历十五年》、《大明律》《大清律例》、奥尔森《集体行动的逻辑》、透明国际 CPI（感知型指标，已标方法学边界）。全部图表标注「示意」或「结构判断」，不采用无口径统计与绝对化表述，不提供任何操作细节。
+
+- [S80 三杆子方法论](https://wecando.vip/value-conservation-law/zh/s80-three-levers-methodology.html)：三杆子不是三件事，是一个乘法：钱袋子（E）决定能付多少、笔杆子（S）决定别人认为你值多少、枪杆子（T）决定你说的算不算数——任一条归零，另外两条再长也是零。五种结构的体积累算（2.46 / 1.56 / 1.35 / 1.02 / 0.22）、等价值线（用 S 换 E 的边际成本）、十年复利三条路径；企业/家庭/个人三套诊断表与九项自评表盘。乘法=现金流·品牌叙事·兑现率，除法=压账期·用控制换顺从·透支身体，七层剖面=口径→载体→谁说了算→身体→觉知→潜意识→价值主权
 - [E01 德鲁克管理](https://wecando.vip/value-conservation-law/zh/e01-drucker-management.html): 目标与使命 · 管理 = 让 E 服务于 S 与 T
 - [E02 战略简史](https://wecando.vip/value-conservation-law/zh/e02-strategy-history.html): 十大战略流派 × 价值守恒 · 战略 = 三价值的长期乘法
 - [E03 组织管理](https://wecando.vip/value-conservation-law/zh/e03-organization-management.html): 价值与组织 · 组织设计 = E/S/T 的协同结构
@@ -374,7 +376,7 @@
 
 ## 数据与资源 Resources
 - [structure.json](https://wecando.vip/value-conservation-law/structure.json): 文档结构化数据（blocks + images 索引）
-- [zh_meta.json](https://wecando.vip/value-conservation-law/zh_meta.json): 中文文库元数据（132 篇编号/标题/描述/多语言链接）
-- [sitemap.xml](https://wecando.vip/value-conservation-law/sitemap.xml): 全站站点地图（352 URL）· [valuesitemap.xml](https://wecando.vip/value-conservation-law/valuesitemap.xml): 文库站点地图（350 URL + hreflang）
+- [zh_meta.json](https://wecando.vip/value-conservation-law/zh_meta.json): 中文文库元数据（133 篇编号/标题/描述/多语言链接）
+- [sitemap.xml](https://wecando.vip/value-conservation-law/sitemap.xml): 全站站点地图（353 URL）· [valuesitemap.xml](https://wecando.vip/value-conservation-law/valuesitemap.xml): 文库站点地图（351 URL + hreflang）
 - [robots.txt](https://wecando.vip/value-conservation-law/robots.txt): 爬虫协议（开放国内外搜索引擎与 AI 大模型爬虫）
 - [LICENSE](https://wecando.vip/value-conservation-law/LICENSE): CC BY-NC 4.0 · [GitHub 仓库](https://github.com/wecando-vip/value-conservation-law)
