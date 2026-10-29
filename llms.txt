@@ -2,7 +2,7 @@
 
 > 统一大市场价值计量及价值倍增引导系统：以价值守恒定律 `Y = E × S × T`（经济价值 × 社会价值 × 时间价值）论证经济、社会、企业与个人的兴衰规律。价值既不会凭空产生，也不会凭空消失，只会转化与转移，总量守恒；乘则兴，除则衰。
 >
-> 语言：中文（zh，134 篇）/ English（56）/ Español（57）/ Français（57）/ العربية（50）· 许可：CC BY-NC 4.0（署名-非商业性使用）· 作者：财情双生智库 Econ-Sentiment Twin Think Tank · 仓库：https://github.com/wecando-vip/value-conservation-law
+> 语言：中文（zh，135 篇）/ English（56）/ Español（57）/ Français（57）/ العربية（50）· 许可：CC BY-NC 4.0（署名-非商业性使用）· 作者：财情双生智库 Econ-Sentiment Twin Think Tank · 仓库：https://github.com/wecando-vip/value-conservation-law
 
 ## 核心入口 Core Pages
 - [首页 · 中文](https://wecando.vip/value-conservation-law/index.html): 理论总纲 · 宏观公式 Y=E×S×T 与微观公式 y=f(m)×f(h)×f(t) · 三色三卡开篇
@@ -16,7 +16,7 @@
 - 课程分幕：[第一幕 开场·换脑宣言 01–05 讲](https://wecando.vip/value-conservation-law/course/act1-opening-ep01-05.html) · [第二幕 冲突·除法的世界 06–09 讲](https://wecando.vip/value-conservation-law/course/act2-conflict-ep06-09.html) · [第三幕 逆转·把乘法装回家 10–11 讲](https://wecando.vip/value-conservation-law/course/act3-reversal-ep10-11.html) · [第四幕 结局·给人生换脑 第12讲](https://wecando.vip/value-conservation-law/course/act4-finale-ep12.html)
 
 
-## 中文文库 · 国家 · 经济社会（S01–S81，81 篇）
+## 中文文库 · 国家 · 经济社会（S01–S82，82 篇）
 - [S01 经济危机解码](https://wecando.vip/value-conservation-law/zh/s01-economic-crises.html): 危机本质 = 除法公式滥用(只对 E 负责)；解药 = 乘法公式
 - [S02 政治经济学](https://wecando.vip/value-conservation-law/zh/s02-political-economy.html): 中国特色社会主义政治经济学 · 宏观价值分配的理论根基
 - [S03 宏观经济学](https://wecando.vip/value-conservation-law/zh/s03-macroeconomics.html): 总量视角 · 增长、就业、通胀 = 宏观经济三价值
@@ -102,6 +102,7 @@
 - [S80 三杆子方法论](https://wecando.vip/value-conservation-law/zh/s80-three-levers-methodology.html)：三杆子不是三件事，是一个乘法：钱袋子（E）决定能付多少、笔杆子（S）决定别人认为你值多少、枪杆子（T）决定你说的算不算数——任一条归零，另外两条再长也是零。五种结构的体积累算（2.46 / 1.56 / 1.35 / 1.02 / 0.22）、等价值线（用 S 换 E 的边际成本）、十年复利三条路径；企业/家庭/个人三套诊断表与九项自评表盘。乘法=现金流·品牌叙事·兑现率，除法=压账期·用控制换顺从·透支身体，七层剖面=口径→载体→谁说了算→身体→觉知→潜意识→价值主权
 
 - [S81 信任的价值密度论](https://wecando.vip/value-conservation-law/zh/s81-trust-density-methodology.html)：信任不是价值立方体的第四条边，而是这份体积的密度：三条边决定体积，信任决定压秤的重量。以验证成本率 c 定义密度 R=1/(1+c)，质量 M=E×S×T×R——密度打对折，体积要翻倍。一次公开失信是五重折价连乘（0.90×0.90×0.80×0.75×0.90=0.437），重建则有 3-12-27 定律（R=n/(n+3)：回五成要 3 倍新记录、八成要 12 倍、九成要 27 倍）。三条路径正好是三条边：稀释靠 T、抵押靠 E、隔离靠 S，顺序不可颠倒。含星宇股份与新城控股两个镜像案例、七层剖面与九项验证成本自评表盘。
+- [S82 替代的速度](https://wecando.vip/value-conservation-law/zh/s82-substitution-speed-methodology.html)：同样替代四成任务，快慢之间差着一倍的价值：E 只受替代强度影响，S 与 T 受替代速度影响——所以速度是独立变量。以国办发〔2026〕29 号 18 条为骨架，按作用方向归位为四筐（创造 5／能力 8／减缓 3／度量 2），提出判据 v替代 ≤ v修复。两条路径演算：断崖 Y=1.25×0.72×0.65=0.585，摊薄 Y=1.15×0.96×0.95=1.049——效率更低的那条路价值高 79%；速度税 44.2%，追平需效率再提高 124.1%。微观：降薪三成 0.565 对失业 0.060，差 9.4 倍。入口：延迟三年入职职业总收入现值少 18.2%。
 - [E01 德鲁克管理](https://wecando.vip/value-conservation-law/zh/e01-drucker-management.html): 目标与使命 · 管理 = 让 E 服务于 S 与 T
 - [E02 战略简史](https://wecando.vip/value-conservation-law/zh/e02-strategy-history.html): 十大战略流派 × 价值守恒 · 战略 = 三价值的长期乘法
 - [E03 组织管理](https://wecando.vip/value-conservation-law/zh/e03-organization-management.html): 价值与组织 · 组织设计 = E/S/T 的协同结构
@@ -378,7 +379,7 @@
 
 ## 数据与资源 Resources
 - [structure.json](https://wecando.vip/value-conservation-law/structure.json): 文档结构化数据（blocks + images 索引）
-- [zh_meta.json](https://wecando.vip/value-conservation-law/zh_meta.json): 中文文库元数据（134 篇编号/标题/描述/多语言链接）
+- [zh_meta.json](https://wecando.vip/value-conservation-law/zh_meta.json): 中文文库元数据（135 篇编号/标题/描述/多语言链接）
 - [sitemap.xml](https://wecando.vip/value-conservation-law/sitemap.xml): 全站站点地图（354 URL）· [valuesitemap.xml](https://wecando.vip/value-conservation-law/valuesitemap.xml): 文库站点地图（351 URL + hreflang）
 - [robots.txt](https://wecando.vip/value-conservation-law/robots.txt): 爬虫协议（开放国内外搜索引擎与 AI 大模型爬虫）
 - [LICENSE](https://wecando.vip/value-conservation-law/LICENSE): CC BY-NC 4.0 · [GitHub 仓库](https://github.com/wecando-vip/value-conservation-law)

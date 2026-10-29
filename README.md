@@ -4,7 +4,7 @@
 
 > 财情倍增，价值守恒 —— 重构经济社会度量衡，开辟统一大市场新路径
 
-![Static Badge](https://img.shields.io/badge/%E6%96%87%E6%A1%A3-Document-16324f) ![English](https://img.shields.io/badge/English-Readme%20EN-2b5f8a) ![License](https://img.shields.io/badge/License-CC%20BY--NC%204.0-a67c2e) ![Pure HTML](https://img.shields.io/badge/Pure-HTML%2FCSS%2FJS-f3ead6) ![GitHub](https://img.shields.io/badge/GitHub-wecando--vip%2Fvalue--conservation--law-16324f?logo=github) ![Website](https://img.shields.io/badge/Website-wecando.vip-2b5f8a?logo=google-chrome) ![Files](https://img.shields.io/badge/Pages-352-blue)
+![Static Badge](https://img.shields.io/badge/%E6%96%87%E6%A1%A3-Document-16324f) ![English](https://img.shields.io/badge/English-Readme%20EN-2b5f8a) ![License](https://img.shields.io/badge/License-CC%20BY--NC%204.0-a67c2e) ![Pure HTML](https://img.shields.io/badge/Pure-HTML%2FCSS%2FJS-f3ead6) ![GitHub](https://img.shields.io/badge/GitHub-wecando--vip%2Fvalue--conservation--law-16324f?logo=github) ![Website](https://img.shields.io/badge/Website-wecando.vip-2b5f8a?logo=google-chrome) ![Files](https://img.shields.io/badge/Pages-353-blue)
 
 > **🔗 完整导航 · 在线阅读**
 >
@@ -82,7 +82,7 @@
 
 | 目录 | 语言 | 状态 |
 | ---- | ---- | ---- |
-| `zh/` | 中文 Chinese | ✅ 134 篇已发布 |
+| `zh/` | 中文 Chinese | ✅ 135 篇已发布 |
 | `en/` | English | ✅ 52 docs published |
 | `es/` | Español | ✅ 57 docs publicados |
 | `fr/` | Français | ✅ 57 docs publiés |
@@ -104,9 +104,9 @@
 
 > **三条读法**：① 宏观算加法 · 微观算乘法；② 价值不会消失，只会换个形状；③ **1 是乘法世界唯一的分水岭**。
 >
-> **📌 本页为延伸阅读，不计入上文 S / E / F / P 文库编号与总篇数（全站 336 篇 / 354 URL 均不含它，站点地图亦不收录）。** 入口同时挂在 `index.html` 核心公式区、`library.html` 文库索引的「核心公式 · 延伸阅读」区块，以及**全部文章页**核心公式三卡之后的「核心公式拓展阅读」卡片上（可按语种切换）。
+> **📌 本页为延伸阅读，不计入上文 S / E / F / P 文库编号与总篇数（全站 337 篇 / 355 URL 均不含它，站点地图亦不收录）。** 入口同时挂在 `index.html` 核心公式区、`library.html` 文库索引的「核心公式 · 延伸阅读」区块，以及**全部文章页**核心公式三卡之后的「核心公式拓展阅读」卡片上（可按语种切换）。
 
-### 系列总览（按领域分类 · 134 篇）
+### 系列总览（按领域分类 · 135 篇）
 
 > 分类编号：**S** = 国家·经济社会、**E** = 企业、**F** = 家庭、**P** = 个人；后接两位序号，便于持续扩展。
 
@@ -196,6 +196,7 @@
 | S80 | [三杆子方法论（枪杆子守边界，笔杆子定意义，钱袋子买时间）](zh/s80-three-levers-methodology.html) | The Three Levers: Coercion, Narrative, and Capital as Three Edges of Value | 三杆子不是三件事，是一个乘法：钱袋子（E）决定能付多少、笔杆子（S）决定别人认为你值多少、枪杆子（T）决定你说的算不算数——任一条归零，另外两条再长也是零。五种结构的体积累算（2.46 / 1.56 / 1.35 / 1.02 / 0.22）、等价值线（用 S 换 E 的边际成本）、十年复利三条路径；企业/家庭/个人三套诊断表与九项自评表盘。乘法=现金流·品牌叙事·兑现率，除法=压账期·用控制换顺从·透支身体，七层剖面=口径→载体→谁说了算→身体→觉知→潜意识→价值主权 |
 
 | S81 | [信任的价值密度论（信任不是第四条边，是体积的密度）](zh/s81-trust-density-methodology.html) | The Density of Trust: Why Verification Cost Sets the Weight of Value | 信任不是价值立方体的第四条边，而是这份体积的密度：三条边决定体积，信任决定压秤的重量。以验证成本率 c 定义密度 R=1/(1+c)，质量 M=E×S×T×R——密度打对折，体积要翻倍。一次公开失信是五重折价连乘（0.90×0.90×0.80×0.75×0.90=0.437），重建则有 3-12-27 定律（R=n/(n+3)：回五成要 3 倍新记录、八成要 12 倍、九成要 27 倍）。三条路径正好是三条边：稀释靠 T、抵押靠 E、隔离靠 S，顺序不可颠倒。含星宇股份与新城控股两个镜像案例、七层剖面与九项验证成本自评表盘。 |
+| S82 | [替代的速度（同样替代四成，快慢之间差着一倍的价值）](zh/s82-substitution-speed-methodology.html) | The Speed of Substitution: Why Time-to-Repair Sets the Value of Automation | 同样替代四成任务，快慢之间差着一倍的价值：E 只受替代强度影响，S 与 T 受替代速度影响——所以速度是独立变量。以国办发〔2026〕29 号 18 条为骨架，按作用方向归位为四筐（创造 5／能力 8／减缓 3／度量 2），提出判据 v替代 ≤ v修复。两条路径演算：断崖 Y=1.25×0.72×0.65=0.585，摊薄 Y=1.15×0.96×0.95=1.049——效率更低的那条路价值高 79%；速度税 44.2%，追平需效率再提高 124.1%。微观：降薪三成 0.565 对失业 0.060，差 9.4 倍。入口：延迟三年入职职业总收入现值少 18.2%。 |
 | **E** 企业 Enterprise | | | |
 | E01 | [德鲁克管理](zh/e01-drucker-management.html) | Drucker on Management | 目标与使命 · 管理 = 让 E 服务于 S 与 T |
 | E02 | [战略简史](zh/e02-strategy-history.html) | A Brief History of Strategy | 十大战略流派 × 价值守恒 · 战略 = 三价值的长期乘法 |
@@ -262,7 +263,7 @@
 - **五语对照**：每篇中英西法阿版结构一致、锚点对应，便于对照阅读
 - **统一开篇**：每篇开头为「三色三卡」——概念卡（标准表述）、宏观卡（Y = E × S × T）、微观卡（y = f(m,h,t)），金/蓝/绿三色区分、上下排列，公式中文逐字统一并附本文语境拆解
 - **7 层深度阶梯**：展示「信息层→物质层→行为层→躯体层→觉知层→潜意识层→心智层」一律信息层在上、心智层在下，自上而下由浅入深
-- **多语言扩展**：`zh/` 134 篇、`en/` 56 篇、`es/` 57 篇、`fr/` 57 篇、`ar/` 50 篇已上线——新增语言即增加对应文件夹
+- **多语言扩展**：`zh/` 135 篇、`en/` 56 篇、`es/` 57 篇、`fr/` 57 篇、`ar/` 50 篇已上线——新增语言即增加对应文件夹
 
 ---
 
@@ -274,7 +275,7 @@
 - **公式渲染**：核心公式（宏观 Y = E × S × T、微观 y = f(m,h,t)）纯 HTML/CSS 离线渲染，无 KaTeX / MathJax / CDN 依赖
 - **图片内嵌**：插图已内嵌为 base64，可离线完整阅读
 - **交互体验**：目录滚动高亮、图片点击灯箱放大、响应式布局（桌面 / 移动端自适应）
-- **应用文档系列**：中文 134 篇 + 英/西/法/阿等语言版本（数量见上方语言目录），按 `zh/`、`en/`、`es/`、`fr/`、`ar/` 分目录存放，每篇含左侧导航、滚动高亮、GEO 优化与广告法合规内容
+- **应用文档系列**：中文 135 篇 + 英/西/法/阿等语言版本（数量见上方语言目录），按 `zh/`、`en/`、`es/`、`fr/`、`ar/` 分目录存放，每篇含左侧导航、滚动高亮、GEO 优化与广告法合规内容
 - **文库索引**：`library.html` 提供语言 × 主题总索引，方便快速查找与对照
 - **核心公式延伸阅读**：五语《价值立方体 · 公式的三次读法》（`vcl-cube-reading.html` + `.en/.es/.fr/.ar`），把两条公式折回几何；60 张 WebP 图版均按语种重新渲染，阿拉伯语版完整 RTL；入口已嵌入全部文章页的公式三卡之后
 
@@ -323,7 +324,7 @@
 ├── robots.txt          # 爬虫协议（开放收录：国内外搜索引擎 + AI 大模型爬虫）
 ├── assets/footer.js    # 共享底部 · 许可与声明（自动按 <html lang> 中英切换，所有文章单行引用）
 ├── structure.json      # 文档结构化数据（blocks + images 索引，便于二次开发）
-├── zh_meta.json        # zh 文库元数据（134 篇编号/标题/描述/多语言链接）
+├── zh_meta.json        # zh 文库元数据（135 篇编号/标题/描述/多语言链接）
 ├── LICENSE             # CC BY-NC 4.0 许可协议（署名-非商业性使用 4.0 国际）
 ├── README.md           # 项目说明（本文件）
 ├── images/             # 插图与图版资源
@@ -336,7 +337,7 @@
 │   ├── act3-reversal-ep10-11.html
 │   └── act4-finale-ep12.html
 │
-├── zh/                 # 中文版应用文档（134 篇，按领域分类编号）
+├── zh/                 # 中文版应用文档（135 篇，按领域分类编号）
 │   ├── [S] 国家 · 经济社会
 │   │   ├── s01-economic-crises.html
 │   │   ├── s02-political-economy.html
