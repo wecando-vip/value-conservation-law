@@ -4,7 +4,7 @@
 
 > 财情倍增，价值守恒 —— 重构经济社会度量衡，开辟统一大市场新路径
 
-![Static Badge](https://img.shields.io/badge/%E6%96%87%E6%A1%A3-Document-16324f) ![English](https://img.shields.io/badge/English-Readme%20EN-2b5f8a) ![License](https://img.shields.io/badge/License-CC%20BY--NC%204.0-a67c2e) ![Pure HTML](https://img.shields.io/badge/Pure-HTML%2FCSS%2FJS-f3ead6) ![GitHub](https://img.shields.io/badge/GitHub-wecando--vip%2Fvalue--conservation--law-16324f?logo=github) ![Website](https://img.shields.io/badge/Website-wecando.vip-2b5f8a?logo=google-chrome) ![Files](https://img.shields.io/badge/Pages-351-blue)
+![Static Badge](https://img.shields.io/badge/%E6%96%87%E6%A1%A3-Document-16324f) ![English](https://img.shields.io/badge/English-Readme%20EN-2b5f8a) ![License](https://img.shields.io/badge/License-CC%20BY--NC%204.0-a67c2e) ![Pure HTML](https://img.shields.io/badge/Pure-HTML%2FCSS%2FJS-f3ead6) ![GitHub](https://img.shields.io/badge/GitHub-wecando--vip%2Fvalue--conservation--law-16324f?logo=github) ![Website](https://img.shields.io/badge/Website-wecando.vip-2b5f8a?logo=google-chrome) ![Files](https://img.shields.io/badge/Pages-352-blue)
 
 > **🔗 完整导航 · 在线阅读**
 >
@@ -82,7 +82,7 @@
 
 | 目录 | 语言 | 状态 |
 | ---- | ---- | ---- |
-| `zh/` | 中文 Chinese | ✅ 133 篇已发布 |
+| `zh/` | 中文 Chinese | ✅ 134 篇已发布 |
 | `en/` | English | ✅ 52 docs published |
 | `es/` | Español | ✅ 57 docs publicados |
 | `fr/` | Français | ✅ 57 docs publiés |
@@ -104,9 +104,9 @@
 
 > **三条读法**：① 宏观算加法 · 微观算乘法；② 价值不会消失，只会换个形状；③ **1 是乘法世界唯一的分水岭**。
 >
-> **📌 本页为延伸阅读，不计入上文 S / E / F / P 文库编号与总篇数（全站 335 篇 / 353 URL 均不含它，站点地图亦不收录）。** 入口同时挂在 `index.html` 核心公式区、`library.html` 文库索引的「核心公式 · 延伸阅读」区块，以及**全部文章页**核心公式三卡之后的「核心公式拓展阅读」卡片上（可按语种切换）。
+> **📌 本页为延伸阅读，不计入上文 S / E / F / P 文库编号与总篇数（全站 336 篇 / 354 URL 均不含它，站点地图亦不收录）。** 入口同时挂在 `index.html` 核心公式区、`library.html` 文库索引的「核心公式 · 延伸阅读」区块，以及**全部文章页**核心公式三卡之后的「核心公式拓展阅读」卡片上（可按语种切换）。
 
-### 系列总览（按领域分类 · 133 篇）
+### 系列总览（按领域分类 · 134 篇）
 
 > 分类编号：**S** = 国家·经济社会、**E** = 企业、**F** = 家庭、**P** = 个人；后接两位序号，便于持续扩展。
 
@@ -194,6 +194,8 @@
 | S79 | [潜规则方法论（明规则写在纸上，通行规则长在桌下）](zh/s79-hidden-rules-methodology.html) | The Methodology of Hidden Rules: Why Informal Pricing Outlives Formal Rules | **潜规则不是「没有规则」，而是另一套规则**：一套由双边议价、以「合法伤害权」作担保、以「你走不掉」为前提的非正式定价系统。全篇支点：**它不创造价值，只转移价值，并在转移途中向所有人收两笔税——不确定性税（S↓）与折现税（T↓），所以个体账上常为正、系统账上恒为负。** 以三本账并账（法定成本 P0 / 台面支出 P1 / 含风险·折旧·能力损失的全成本 P2）证明「潜规则看起来便宜，是因为五项成本记在了别人账上」——不确定性记在第三方账上，折旧记在下一任账上，尾部风险记在未来的自己账上，复利损失记在十年后的自己账上，恐惧记在自己身体上。生成器：**R = D × I × L**（裁量 × 信息差 × 锁定），任一归零则空间归零；六个治理动作分别作用于三个因子，其中**收益追缴是唯一让时间项变号的工具**（前五项压空间，第六项改符号）。缺口方程 **G = B − A**：制度缺口不会消失，只会换融资方式（洪振快《亚财政》「第二财政」逻辑；明清俸禄不足 → 陋规成为制度外薪酬 → 形成可标价的行情表）。三种形态对照：古代中国陋规（半公开、有行情）、当代中国隐性化（形式合法实质违规）、欧美合法化（登记披露后合法）——**差异不在文化，在「合法化程度」与 T 的符号：不登记是租金，登记是资本**。七层剖面：信息层=真正的资产是口径、物质层=最后都要落成一个可计量物、行为层=互为抵押品、躯体层=账最后由身体来付、觉知层=道德记账（换名字/换参照系/换身份）、潜意识层=习得性无助·归属需求·双曲贴现、心智层=对手不是道德，是复利（S→T→E 的因果链）。案例锚点（全部转述自公开公告与通报，以监管原文为准）：喜临门 2026-04 非经营性资金占用 1.9 亿元；ST 棕榈 2026-09 串通投标与层层转包被罚 292.5 万元；银禧科技 2026-10 六名股东隐瞒一致行动关系、74 天快速建仓。书证：吴思《潜规则》《血酬定律》、洪振快《亚财政》、张宏杰《陋规》、黄仁宇《万历十五年》、《大明律》《大清律例》、奥尔森《集体行动的逻辑》、透明国际 CPI（感知型指标，已标方法学边界）。全部图表标注「示意」或「结构判断」，不采用无口径统计与绝对化表述，不提供任何操作细节。 |
 
 | S80 | [三杆子方法论（枪杆子守边界，笔杆子定意义，钱袋子买时间）](zh/s80-three-levers-methodology.html) | The Three Levers: Coercion, Narrative, and Capital as Three Edges of Value | 三杆子不是三件事，是一个乘法：钱袋子（E）决定能付多少、笔杆子（S）决定别人认为你值多少、枪杆子（T）决定你说的算不算数——任一条归零，另外两条再长也是零。五种结构的体积累算（2.46 / 1.56 / 1.35 / 1.02 / 0.22）、等价值线（用 S 换 E 的边际成本）、十年复利三条路径；企业/家庭/个人三套诊断表与九项自评表盘。乘法=现金流·品牌叙事·兑现率，除法=压账期·用控制换顺从·透支身体，七层剖面=口径→载体→谁说了算→身体→觉知→潜意识→价值主权 |
+
+| S81 | [信任密度论（信任不是第四条边，是体积的密度）](zh/s81-trust-density-methodology.html) | The Density of Trust: Why Verification Cost Sets the Weight of Value | 信任不是价值立方体的第四条边，而是这份体积的密度：三条边决定体积，信任决定压秤的重量。以验证成本率 c 定义密度 R=1/(1+c)，质量 M=E×S×T×R——密度打对折，体积要翻倍。一次公开失信是五重折价连乘（0.90×0.90×0.80×0.75×0.90=0.437），重建则有 3-12-27 定律（R=n/(n+3)：回五成要 3 倍新记录、八成要 12 倍、九成要 27 倍）。三条路径正好是三条边：稀释靠 T、抵押靠 E、隔离靠 S，顺序不可颠倒。含星宇股份与新城控股两个镜像案例、七层剖面与九项验证成本自评表盘。 |
 | **E** 企业 Enterprise | | | |
 | E01 | [德鲁克管理](zh/e01-drucker-management.html) | Drucker on Management | 目标与使命 · 管理 = 让 E 服务于 S 与 T |
 | E02 | [战略简史](zh/e02-strategy-history.html) | A Brief History of Strategy | 十大战略流派 × 价值守恒 · 战略 = 三价值的长期乘法 |
@@ -260,7 +262,7 @@
 - **五语对照**：每篇中英西法阿版结构一致、锚点对应，便于对照阅读
 - **统一开篇**：每篇开头为「三色三卡」——概念卡（标准表述）、宏观卡（Y = E × S × T）、微观卡（y = f(m,h,t)），金/蓝/绿三色区分、上下排列，公式中文逐字统一并附本文语境拆解
 - **7 层深度阶梯**：展示「信息层→物质层→行为层→躯体层→觉知层→潜意识层→心智层」一律信息层在上、心智层在下，自上而下由浅入深
-- **多语言扩展**：`zh/` 133 篇、`en/` 56 篇、`es/` 57 篇、`fr/` 57 篇、`ar/` 50 篇已上线——新增语言即增加对应文件夹
+- **多语言扩展**：`zh/` 134 篇、`en/` 56 篇、`es/` 57 篇、`fr/` 57 篇、`ar/` 50 篇已上线——新增语言即增加对应文件夹
 
 ---
 
@@ -272,7 +274,7 @@
 - **公式渲染**：核心公式（宏观 Y = E × S × T、微观 y = f(m,h,t)）纯 HTML/CSS 离线渲染，无 KaTeX / MathJax / CDN 依赖
 - **图片内嵌**：插图已内嵌为 base64，可离线完整阅读
 - **交互体验**：目录滚动高亮、图片点击灯箱放大、响应式布局（桌面 / 移动端自适应）
-- **应用文档系列**：中文 133 篇 + 英/西/法/阿等语言版本（数量见上方语言目录），按 `zh/`、`en/`、`es/`、`fr/`、`ar/` 分目录存放，每篇含左侧导航、滚动高亮、GEO 优化与广告法合规内容
+- **应用文档系列**：中文 134 篇 + 英/西/法/阿等语言版本（数量见上方语言目录），按 `zh/`、`en/`、`es/`、`fr/`、`ar/` 分目录存放，每篇含左侧导航、滚动高亮、GEO 优化与广告法合规内容
 - **文库索引**：`library.html` 提供语言 × 主题总索引，方便快速查找与对照
 - **核心公式延伸阅读**：五语《价值立方体 · 公式的三次读法》（`vcl-cube-reading.html` + `.en/.es/.fr/.ar`），把两条公式折回几何；60 张 WebP 图版均按语种重新渲染，阿拉伯语版完整 RTL；入口已嵌入全部文章页的公式三卡之后
 
@@ -306,7 +308,7 @@
 ├── index.html          # 中文版理论文档（单文件，零依赖，可离线阅读）
 ├── index.en.html       # English 版本文档（The Law of Value Conservation）
 ├── library.html        # 文库索引（语言 × 领域分类矩阵，总入口）
-├── library-society.html    # 分类导航页：国家 · 经济社会（S，80 篇）
+├── library-society.html    # 分类导航页：国家 · 经济社会（S，81 篇）
 ├── library-enterprise.html # 分类导航页：企业（E，20 篇）
 ├── library-family.html     # 分类导航页：家庭（F，16 篇）
 ├── library-personal.html   # 分类导航页：个人（P，17 篇）
@@ -316,12 +318,12 @@
 ├── vcl-cube-reading.es.html   # 同上 · Español
 ├── vcl-cube-reading.fr.html   # 同上 · Français
 ├── vcl-cube-reading.ar.html   # 同上 · العربية（完整 RTL）
-├── valuesitemap.xml    # 文库站点地图（353 URL + hreflang 多语言关联）
-├── sitemap.xml         # 全站站点地图（353 URL：文库 + 主页 + 分类页 + 课程页）
+├── valuesitemap.xml    # 文库站点地图（354 URL + hreflang 多语言关联）
+├── sitemap.xml         # 全站站点地图（354 URL：文库 + 主页 + 分类页 + 课程页）
 ├── robots.txt          # 爬虫协议（开放收录：国内外搜索引擎 + AI 大模型爬虫）
 ├── assets/footer.js    # 共享底部 · 许可与声明（自动按 <html lang> 中英切换，所有文章单行引用）
 ├── structure.json      # 文档结构化数据（blocks + images 索引，便于二次开发）
-├── zh_meta.json        # zh 文库元数据（133 篇编号/标题/描述/多语言链接）
+├── zh_meta.json        # zh 文库元数据（134 篇编号/标题/描述/多语言链接）
 ├── LICENSE             # CC BY-NC 4.0 许可协议（署名-非商业性使用 4.0 国际）
 ├── README.md           # 项目说明（本文件）
 ├── images/             # 插图与图版资源
@@ -334,11 +336,11 @@
 │   ├── act3-reversal-ep10-11.html
 │   └── act4-finale-ep12.html
 │
-├── zh/                 # 中文版应用文档（133 篇，按领域分类编号）
+├── zh/                 # 中文版应用文档（134 篇，按领域分类编号）
 │   ├── [S] 国家 · 经济社会
 │   │   ├── s01-economic-crises.html
 │   │   ├── s02-political-economy.html
-│   │   ├── …（S01–S80，见上方系列总览）
+│   │   ├── …（S01–S81，见上方系列总览）
 │   ├── [E] 企业
 │   │   ├── e01-drucker-management.html
 │   │   ├── …（E01–E20）
