@@ -101,7 +101,7 @@
 
 - [S80 三杆子方法论](https://wecando.vip/value-conservation-law/zh/s80-three-levers-methodology.html)：三杆子不是三件事，是一个乘法：钱袋子（E）决定能付多少、笔杆子（S）决定别人认为你值多少、枪杆子（T）决定你说的算不算数——任一条归零，另外两条再长也是零。五种结构的体积累算（2.46 / 1.56 / 1.35 / 1.02 / 0.22）、等价值线（用 S 换 E 的边际成本）、十年复利三条路径；企业/家庭/个人三套诊断表与九项自评表盘。乘法=现金流·品牌叙事·兑现率，除法=压账期·用控制换顺从·透支身体，七层剖面=口径→载体→谁说了算→身体→觉知→潜意识→价值主权
 
-- [S81 信任密度论](https://wecando.vip/value-conservation-law/zh/s81-trust-density-methodology.html)：信任不是价值立方体的第四条边，而是这份体积的密度：三条边决定体积，信任决定压秤的重量。以验证成本率 c 定义密度 R=1/(1+c)，质量 M=E×S×T×R——密度打对折，体积要翻倍。一次公开失信是五重折价连乘（0.90×0.90×0.80×0.75×0.90=0.437），重建则有 3-12-27 定律（R=n/(n+3)：回五成要 3 倍新记录、八成要 12 倍、九成要 27 倍）。三条路径正好是三条边：稀释靠 T、抵押靠 E、隔离靠 S，顺序不可颠倒。含星宇股份与新城控股两个镜像案例、七层剖面与九项验证成本自评表盘。
+- [S81 信任的价值密度论](https://wecando.vip/value-conservation-law/zh/s81-trust-density-methodology.html)：信任不是价值立方体的第四条边，而是这份体积的密度：三条边决定体积，信任决定压秤的重量。以验证成本率 c 定义密度 R=1/(1+c)，质量 M=E×S×T×R——密度打对折，体积要翻倍。一次公开失信是五重折价连乘（0.90×0.90×0.80×0.75×0.90=0.437），重建则有 3-12-27 定律（R=n/(n+3)：回五成要 3 倍新记录、八成要 12 倍、九成要 27 倍）。三条路径正好是三条边：稀释靠 T、抵押靠 E、隔离靠 S，顺序不可颠倒。含星宇股份与新城控股两个镜像案例、七层剖面与九项验证成本自评表盘。
 - [E01 德鲁克管理](https://wecando.vip/value-conservation-law/zh/e01-drucker-management.html): 目标与使命 · 管理 = 让 E 服务于 S 与 T
 - [E02 战略简史](https://wecando.vip/value-conservation-law/zh/e02-strategy-history.html): 十大战略流派 × 价值守恒 · 战略 = 三价值的长期乘法
 - [E03 组织管理](https://wecando.vip/value-conservation-law/zh/e03-organization-management.html): 价值与组织 · 组织设计 = E/S/T 的协同结构
