@@ -4,7 +4,7 @@
 
 > 财情倍增，价值守恒 —— 重构经济社会度量衡，开辟统一大市场新路径
 
-![Static Badge](https://img.shields.io/badge/%E6%96%87%E6%A1%A3-Document-16324f) ![English](https://img.shields.io/badge/English-Readme%20EN-2b5f8a) ![License](https://img.shields.io/badge/License-CC%20BY--NC%204.0-a67c2e) ![Pure HTML](https://img.shields.io/badge/Pure-HTML%2FCSS%2FJS-f3ead6) ![GitHub](https://img.shields.io/badge/GitHub-wecando--vip%2Fvalue--conservation--law-16324f?logo=github) ![Website](https://img.shields.io/badge/Website-wecando.vip-2b5f8a?logo=google-chrome) ![Files](https://img.shields.io/badge/Pages-353-blue)
+![Static Badge](https://img.shields.io/badge/%E6%96%87%E6%A1%A3-Document-16324f) ![English](https://img.shields.io/badge/English-Readme%20EN-2b5f8a) ![License](https://img.shields.io/badge/License-CC%20BY--NC%204.0-a67c2e) ![Pure HTML](https://img.shields.io/badge/Pure-HTML%2FCSS%2FJS-f3ead6) ![GitHub](https://img.shields.io/badge/GitHub-wecando--vip%2Fvalue--conservation--law-16324f?logo=github) ![Website](https://img.shields.io/badge/Website-wecando.vip-2b5f8a?logo=google-chrome) ![Files](https://img.shields.io/badge/Pages-382-blue)
 
 > **🔗 完整导航 · 在线阅读**
 >
@@ -82,7 +82,7 @@
 
 | 目录 | 语言 | 状态 |
 | ---- | ---- | ---- |
-| `zh/` | 中文 Chinese | ✅ 135 篇已发布 |
+| `zh/` | 中文 Chinese | ✅ 148 篇已发布 |
 | `en/` | English | ✅ 52 docs published |
 | `es/` | Español | ✅ 57 docs publicados |
 | `fr/` | Français | ✅ 57 docs publiés |
@@ -104,9 +104,9 @@
 
 > **三条读法**：① 宏观算加法 · 微观算乘法；② 价值不会消失，只会换个形状；③ **1 是乘法世界唯一的分水岭**。
 >
-> **📌 本页为延伸阅读，不计入上文 S / E / F / P 文库编号与总篇数（全站 337 篇 / 355 URL 均不含它，站点地图亦不收录）。** 入口同时挂在 `index.html` 核心公式区、`library.html` 文库索引的「核心公式 · 延伸阅读」区块，以及**全部文章页**核心公式三卡之后的「核心公式拓展阅读」卡片上（可按语种切换）。
+> **📌 本页为延伸阅读，不计入上文 S / E / F / P 文库编号与总篇数（全站 368 篇 / 382 URL 均不含它，站点地图亦不收录）。** 入口同时挂在 `index.html` 核心公式区、`library.html` 文库索引的「核心公式 · 延伸阅读」区块，以及**全部文章页**核心公式三卡之后的「核心公式拓展阅读」卡片上（可按语种切换）。
 
-### 系列总览（按领域分类 · 135 篇）
+### 系列总览（按领域分类 · 148 篇）
 
 > 分类编号：**S** = 国家·经济社会、**E** = 企业、**F** = 家庭、**P** = 个人；后接两位序号，便于持续扩展。
 
@@ -197,6 +197,20 @@
 
 | S81 | [信任的价值密度论（信任不是第四条边，是体积的密度）](zh/s81-trust-density-methodology.html) | The Density of Trust: Why Verification Cost Sets the Weight of Value | 信任不是价值立方体的第四条边，而是这份体积的密度：三条边决定体积，信任决定压秤的重量。以验证成本率 c 定义密度 R=1/(1+c)，质量 M=E×S×T×R——密度打对折，体积要翻倍。一次公开失信是五重折价连乘（0.90×0.90×0.80×0.75×0.90=0.437），重建则有 3-12-27 定律（R=n/(n+3)：回五成要 3 倍新记录、八成要 12 倍、九成要 27 倍）。三条路径正好是三条边：稀释靠 T、抵押靠 E、隔离靠 S，顺序不可颠倒。含星宇股份与新城控股两个镜像案例、七层剖面与九项验证成本自评表盘。 |
 | S82 | [替代的速度（同样替代四成，快慢之间差着一倍的价值）](zh/s82-substitution-speed-methodology.html) | The Speed of Substitution: Why Time-to-Repair Sets the Value of Automation | 同样替代四成任务，快慢之间差着一倍的价值：E 只受替代强度影响，S 与 T 受替代速度影响——所以速度是独立变量。以国办发〔2026〕29 号 18 条为骨架，按作用方向归位为四筐（创造 5／能力 8／减缓 3／度量 2），提出判据 v替代 ≤ v修复。两条路径演算：断崖 Y=1.25×0.72×0.65=0.585，摊薄 Y=1.15×0.96×0.95=1.049——效率更低的那条路价值高 79%；速度税 44.2%，追平需效率再提高 124.1%。微观：降薪三成 0.565 对失业 0.060，差 9.4 倍。入口：延迟三年入职职业总收入现值少 18.2%。 |
+| S83 | [化债方法论（债不会消失，只会换一个人签字）](zh/s83-debt-resolution-methodology.html) | The Methodology of Debt Resolution: Why Debt Never Disappears, Only Changes Signatory | 债不会消失，只会换一个人签字。以 2024 年 11 月「6+4+2」12 万亿置换为宏观样本、以结婚化债为微观样本，论证化债的分水岭不在手段（还、展、减、转），在信息结构（公开、隐瞒）。给出负债临界点 k*=(a−1)/(2a)：杠杆效率 a=2 时 25%，a 再高也止于 50%。三种化债的乘法对照：真化债 1.570、位移 0.455、纸面 0.336、公开拖延 0.574——什么都不做，好过结婚化债与纸面消债。婚姻四条路径：合并展期 0.972、坦白共担 0.888、结婚化债 0.455、隐瞒拖延 0.281。法律边界：民法典 1064 条、1042 条与法释〔2024〕1 号第 2 条、《大明律》「准折人妻妾子女……私债免追」。含七层剖面与九项化债体检表盘。 |
+| S84 | [心理咨询方法论](zh/s84-psychotherapy-methodology.html) | The Methodology of Psychotherapy: Why You Rent the Ownership of Time | 不是买建议，是租一段时间的所有权；剂量-反应第 8 次一半，速成套餐与长程差 6.6 倍 |
+| S85 | [抑郁方法论](zh/s85-depression-methodology.html) | The Methodology of Depression: Why the Three Edges Form a Loop | 不是三边塌了，是三边连成环；g*=1−2δ，同一打击增益 0.4→0.8 即归零 |
+| S86 | [焦虑方法论](zh/s86-anxiety-methodology.html) | The Methodology of Anxiety: Why You Pay in Full for What Has Not Happened | 不是怕事，是为没发生的事付全款；M=保费÷(概率×损失)，一次聚会 8.00 |
+| S87 | [厌学方法论](zh/s87-school-refusal-methodology.html) | The Methodology of School Refusal: When the Cash Flow of Learning Breaks | 不是懒，是期限长过耐心；收益按排名分配、成本按人头平摊，后一半日净收益 −0.8 |
+
+| S88 | [心脑血管通道方法论（不是突然堵的，是一笔按复利计息的到期债务）](zh/s88-vascular-channel-methodology.html) | The Cardio-Cerebrovascular Channel: Why Cardiovascular Disease Is a Compounding Debt | 不是突然堵的，是复利债务；风险按加法 3.60 倍、按乘法 7.96 倍，高血压达标率仅 12.9% |
+| S89 | [糖尿病方法论（不是血糖高了，是每一克糖能换到的东西变少了）](zh/s89-diabetes-methodology.html) | The Methodology of Diabetes: When Each Gram of Glucose Buys Less | 不是糖太多，是兑换比率变差：G*=N÷k，k=0.4 时血糖需 12.5；A1c 每降 1 个百分点微血管 ×0.63；DiRECT 减重 ≥15kg 缓解 86%、5 年剩 13% |
+
+| S90 | [艾滋病防治方法论（病毒负责感染，歧视负责让它致命）](zh/s90-aids-prevention-methodology.html) | HIV Prevention as Value Conservation: Why Stigma, Not the Virus, Drives Mortality | 不是绝症是乘法题；单次 1.38%、五十次 50.1%；U=U 归零；级联 73%；同一支药 705 倍价差 |
+| S91 | [AI 困境方法论（机器没有抢走工作，它抢走了工作的收益）](zh/s91-ai-dilemma-methodology.html) | The AI Dilemma as Value Conservation: Why Distribution, Not Technology, Sets the Limit | 分配恒等式：同一笔增量归资本 0.2、归劳动 0.8；须 83.3% 归劳动才闭合；22—25 岁就业低 19%；1.5% 持有 48.4% |
+| S92 | [五音疗法方法论（内经的五音是听诊，不是处方）](zh/s92-five-tone-therapy-methodology.html) | The Methodology of Five-Tone Therapy: Why the Inner Canon Listens Rather Than Prescribes | 不是被证伪的，是被说错的——五音的问题不是「有没有效」，而是「效在哪一条边上」。三条边极度失衡：**E 只有 0.5**（不产出商品、只节省支出，而节省不入任何人的收入栏，所以永远拿不到定价权）、**S 1.9**（一段音不产生关系，一群人一起听才产生）、**T 2.6**（剂量与疗程是它唯一的杠杆），乘积 **2.47**；若把辨证压成标签、疗程压成「21 天见效」，变成 **0.5×0.8×0.6=0.24**，**掉 10.3 倍——夸大宣传砍掉的恰是自己唯一的资产**。四个可复算：① **临界成本 100 元/次**——Net(n)=V·E<sub>max</sub>(1−e<sup>−n/n₀</sup>)−k·n 有正解的条件是 k &lt; V·E<sub>max</sub>/n₀（V·E<sub>max</sub>=800、n₀=8）；扣掉 25 分钟机会成本（60 元/小时）后**标价上限约 75 元**；社区 0 元（k=25，n*=11.1）、门诊 30 元（k=55，n*=4.8）成立，会所 398 元（k=423）、训练营 3,980/12 次（k=357）**连解都没有**。② **最优剂量 n*≈5 次**——净收益 +97 元；做完 12 次转 **−39 元**、20 次 −366 元；收益饱和、成本线性，拐点之后每一次都在做负功。③ **同一段 20 分钟声波四个价**——0／30／398／3,980 元，差 **133 倍**，价差来自承诺强度（0.2／1.0／2.4／2.9）而非疗效，**承诺强度与证据强度反向**。④ **同构不是通路**——《素问·阴阳应象大论》「在音为角」与《灵枢·邪客》「天有五音，人有五脏」建立的是对应，《景岳全书》「声音出于脏气」与《医宗金鉴》走的是**闻诊**；从「读」到「写」是一次**用途转换**，须重新举证，**引古籍只能证明「对应存在」，不能证明「干预有效」**。产业会计：**没有一家以五音疗法为主营的上市公司**——它只有三个位置：**硬件的赠品**（倍轻松 688793 的中医音疗方向产品）、**康养的引流**（以岭、东阿阿胶体验中心）、**承诺的包装**（曲库与训练营）；前两个不必夸大，第三个必然夸大，**因为能单独定价的只有「承诺」，不是「声波」**。海外对照：节律听觉刺激选「步态速度」进器械通道、SSP 选自主神经指标、CBT-I 选睡眠潜伏期——**不是中医不行，是终点不行；能被支付的不是疗效，是可测的疗效**。七层剖面：五音不是五个频率（五声音阶无半音、少不协和音程）→真正的通路是节奏夹带与副交感→一半效应来自「多出来的关注」→躯体层是它唯一站得住的地方（HRV／皮质醇／睡眠潜伏期，效应量 0.3—0.6）→它给了人一个「合法停下」的理由→无名之苦需要一个名字→问题是用什么标准承认一种疗法的价值。四类工具：场合优先／剂量诚实／终点可测／价格守线（≤75 元/次）。含七幅图表、剂量—净收益模拟器、七层剖面与核订说明；数值分原文／演算／示意三类；**属辅助手段，不能替代药物与正规治疗，不可据此减停处方药**。 |
+| S93 | [道家睡功方法论（睡功不教你睡着，它教你别再努力睡着）](zh/s93-daoist-sleep-methodology.html) | Daoist Sleeping Practice as Value Conservation: Why Sleep Efficiency, Not Hours in Bed, Is the Real Edge | 《道枢·内德篇》全文没有一句「你要睡着」——它给的六个动作全是可执行的，而「闭气九九」按「六动为一息」折算只有 **6.75 分钟**，恰是失眠红线 30 分钟的 **1/5**。所以睡功的本质不是助眠术，而是**指令重写**：把「必须睡着」这个不可执行的命令，换成「数完 81 息」这个可执行的命令。四个可复算：① **6.69 对 6.24**——卧床 7.6 小时 × 效率 88% 胜过 9.0 小时 × 73%；多躺 1 小时只多 0.33 小时，抬效率少躺 0.4 小时却多 0.45 小时；② **0.14**——三条边 0.4×1.6×2.8=1.79，玄学化后砍到 0.7×0.5×0.4=0.14，**比熬夜的 0.45 还差**，因为它同时砍掉关系与时间两条边；③ **18.75%**——熬夜借 375 小时/年的临界，日间效率一掉过这个点就由盈转亏；④ **50 天**——净收益模型独立算出的最优，与 CBT-I 的 4—8 周同量级，**第 8 周后应减量而非加量**。另附五条祛魅：闭气原文「非闭噎其气」、百余日不起是宗教叙事、睡得久与死亡率是 U 型（长睡 RR 1.30 高于短睡 1.12）。 |
+| S94 | [般若心经方法论（心经没有说世界是空的，它说你一直在用加法算一道乘法题）](zh/s94-heart-sutra-methodology.html) | The Heart Sutra as Value Conservation: Why Multiplication Has No Addition Term | 《心经》不是安慰剂，它是一次对价值方程的**除法还原**：把 Y 拆到底，E 依 S 而立、S 依 T 而立、T 依 E 而立，三条边没有一条自性成立——所以「空」不是「没有价值」，是「价值没有独立的自体」。而它的算式结论更硬：**乘法里本来没有加法**。四个可复算：① **Δ = 2**——加法幻觉 Δ=（E+S+T）−E·S·T，三条边皆为 1 时加法给 3、乘法给 1（高估 200%），皆为 0.5 时加法 1.5、乘法 0.125（高估 **11 倍**），**越缺项的人越容易被自己高估**；② **√3 ≈ 1.73**——令 3x = x³ 解得倍增门槛，三条边都过 1.73，乘积才大于总和；③ **6.0 对 0.00**——一边归零时加法给出全场最高 6.0、乘法给出 0，这就是「防止归零优先于提升边长」；④ **91.25 小时 / 4,106 元**——每天 15 分钟抄一遍的年账，回本线是「一年少一次同级误判」，所以它不靠「有效」成立，靠「门槛低」成立。文本实测：260 字、11 句、21 个「无」（序分 0 / 正宗分 19 / 流通分 2），三段 25—170—65。另附五条辨析：**空 ≠ 零**（空是没有自性，零是没有量）；三个「不」对应守恒三性质（不生不灭＝总量守恒、不垢不净＝属性由关系定、不增不减＝无补偿项）；被否定的全是名词、动词一个没少；把「空」做成商品必先把它变成「色」；「先归零再收费」的账（付完只回到原来的 20%）。 |
 | **E** 企业 Enterprise | | | |
 | E01 | [德鲁克管理](zh/e01-drucker-management.html) | Drucker on Management | 目标与使命 · 管理 = 让 E 服务于 S 与 T |
 | E02 | [战略简史](zh/e02-strategy-history.html) | A Brief History of Strategy | 十大战略流派 × 价值守恒 · 战略 = 三价值的长期乘法 |
@@ -218,6 +232,7 @@
 | E18 | [并购重组方法论](zh/e18-mergers-acquisitions.html) | The Methodology of Mergers, Acquisitions & Restructuring | 并购重组让价值在主体与时间之间再配置：协同兑现把 1+1 乘成大于 2 是整合的乘法；溢价转移与商誉减值只是除法的守恒清算 |
 | E19 | [不良资产方法论](zh/e19-distressed-assets.html) | The Methodology of Non-Performing Assets | 不良资产不是没有价值，而是价值的错配与再配置：把错配冻结的价值放回现金流轨道是处置的乘法；贱卖拖烂耗光是处置的除法 |
 | E20 | [胖东来方法论](zh/e20-pangdonglai-methodology.html) | The Methodology of Pang Donglai | 顺序决定结果：把价值配置顺序从「先要利润」反转为「先分给人」（S 前置），再由员工把待遇转化为顾客信任、E 作为结果出现。依据中欧国际工商学院蔡舒恒「皮相／骨相／组织基因排异」、王安智「家文化一体两面」、《管理学报》五行制度创业研究、《许昌学院学报》价值共创研究等。乘法=治理允许慢·分配前置·关怀与要求同步·标准密度·尊严兜底·信任记账，除法=只学照顾不学要求·用加薪代替顺序调整·学皮相不换骨相·表里不一·把尊严当公关·在该克制时扩张 |
+| E21 | [关键人风险方法论](zh/e21-key-person-risk-methodology.html) | Key-Person Risk Methodology | 关键人不是第四条边，而是三条边的粘合剂——他同时给 E 定价、给 S 担保、给 T 定节拍，所以离场是三条边同时改价。以英伟达 2026-11-12 黄仁勋辞任为样本：股价从 10/06 的 243.37 美元跌到 11/20 的 125.53 美元（−48.4%），市值由约 5.87 万亿降至约 3.03 万亿美元、蒸发约 2.85 万亿；而 Q3 FY27 营收 1158 亿美元（+103%）、净利 653 亿（+105%）、毛利率 74.8%，连续第 17 个季度超预期。核心论证：股价 = 市盈率 × 每股收益，TTM 每股收益 7.91→9.31 美元（+17.7%）、市盈率 30.8→13.5 倍（−56.2%），乘积 −48.4%——砍的是倍数不是生意；把估值折价按乘法等分到 S 与 T 各 ×0.66，0.66×0.66=0.44，两处 34% 的折价合成一次近五成下跌。机制：1180 亿美元 AI 基建担保敞口（其中 1050 亿指向俄亥俄 SB Energy 园区）、5180 亿合同与投资承诺、33 名直接下属（曾 60 人）、10 席独立董事但平均离运营岗 24 年、持股 3.58%。对照五次交棒（苹果/微软/台积电为制度化交棒，三星为家族承继，英伟达进行中）。方案：四权分装（定价权→产品与路线图委员会、担保权→独立主体与风险委员会、叙事权→双首长制、节奏权→三年滚动路线图），并给出「折价率 = 关键人依赖度 ×（1 − 制度接管系数）」计算器。乘法=制度化·契约信用·路线图与人事解耦，除法=只换人不动制度·人格信用当资产负债表·家族与估值未解耦。**2026-11-25 修订第 2 版**：11-23 董事会一致恢复其全部职务，股价单日 +31.48%（收 165.05 美元）、市值单日增约 9520 亿美元、费半 +14.03%；本文据此自检——错在把 33.5% 的可逆「事件性折价」算进不可逆的「制度折价」，也错在把董事会 11-17 的表态当成结构、漏掉「原人复位」分支；但三分之二折价至今未回（11-24 收 155.38 美元，仍低 36.2%，回峰值需 +56.6%），故新增「三种折价 × 三种半衰期」判据、第二版九方损益、三项未定价风险（SEC 会计调查／12-03 国会作证／继任问题未动）与六个观察点。
 | **F** 家庭 Family | | | |
 | F01 | [情感婚恋](zh/f01-love-marriage.html) | Emotion and Marriage | 心动价值 · 婚恋 = 家庭 S 与 T 的起点 |
 | F02 | [婚姻家庭方法论](zh/f02-marriage-family.html) | Methodology of Marriage and Family | 识家·治家·立家的系统之道：婚姻是制度、家庭是系统的微观三因子论证 |
@@ -263,7 +278,7 @@
 - **五语对照**：每篇中英西法阿版结构一致、锚点对应，便于对照阅读
 - **统一开篇**：每篇开头为「三色三卡」——概念卡（标准表述）、宏观卡（Y = E × S × T）、微观卡（y = f(m,h,t)），金/蓝/绿三色区分、上下排列，公式中文逐字统一并附本文语境拆解
 - **7 层深度阶梯**：展示「信息层→物质层→行为层→躯体层→觉知层→潜意识层→心智层」一律信息层在上、心智层在下，自上而下由浅入深
-- **多语言扩展**：`zh/` 135 篇、`en/` 56 篇、`es/` 57 篇、`fr/` 57 篇、`ar/` 50 篇已上线——新增语言即增加对应文件夹
+- **多语言扩展**：`zh/` 148 篇、`en/` 56 篇、`es/` 57 篇、`fr/` 57 篇、`ar/` 50 篇已上线——新增语言即增加对应文件夹
 
 ---
 
@@ -275,7 +290,7 @@
 - **公式渲染**：核心公式（宏观 Y = E × S × T、微观 y = f(m,h,t)）纯 HTML/CSS 离线渲染，无 KaTeX / MathJax / CDN 依赖
 - **图片内嵌**：插图已内嵌为 base64，可离线完整阅读
 - **交互体验**：目录滚动高亮、图片点击灯箱放大、响应式布局（桌面 / 移动端自适应）
-- **应用文档系列**：中文 135 篇 + 英/西/法/阿等语言版本（数量见上方语言目录），按 `zh/`、`en/`、`es/`、`fr/`、`ar/` 分目录存放，每篇含左侧导航、滚动高亮、GEO 优化与广告法合规内容
+- **应用文档系列**：中文 148 篇 + 英/西/法/阿等语言版本（数量见上方语言目录），按 `zh/`、`en/`、`es/`、`fr/`、`ar/` 分目录存放，每篇含左侧导航、滚动高亮、GEO 优化与广告法合规内容
 - **文库索引**：`library.html` 提供语言 × 主题总索引，方便快速查找与对照
 - **核心公式延伸阅读**：五语《价值立方体 · 公式的三次读法》（`vcl-cube-reading.html` + `.en/.es/.fr/.ar`），把两条公式折回几何；60 张 WebP 图版均按语种重新渲染，阿拉伯语版完整 RTL；入口已嵌入全部文章页的公式三卡之后
 
@@ -309,8 +324,8 @@
 ├── index.html          # 中文版理论文档（单文件，零依赖，可离线阅读）
 ├── index.en.html       # English 版本文档（The Law of Value Conservation）
 ├── library.html        # 文库索引（语言 × 领域分类矩阵，总入口）
-├── library-society.html    # 分类导航页：国家 · 经济社会（S，81 篇）
-├── library-enterprise.html # 分类导航页：企业（E，20 篇）
+├── library-society.html    # 分类导航页：国家 · 经济社会（S，94 篇）
+├── library-enterprise.html # 分类导航页：企业（E，21 篇）
 ├── library-family.html     # 分类导航页：家庭（F，16 篇）
 ├── library-personal.html   # 分类导航页：个人（P，17 篇）
 ├── quant-analysis-value-conservation.html # 量化统计研报（公式的统计学/计量分析）
@@ -319,12 +334,12 @@
 ├── vcl-cube-reading.es.html   # 同上 · Español
 ├── vcl-cube-reading.fr.html   # 同上 · Français
 ├── vcl-cube-reading.ar.html   # 同上 · العربية（完整 RTL）
-├── valuesitemap.xml    # 文库站点地图（354 URL + hreflang 多语言关联）
-├── sitemap.xml         # 全站站点地图（354 URL：文库 + 主页 + 分类页 + 课程页）
+├── valuesitemap.xml    # 文库站点地图（378 URL + hreflang 多语言关联）
+├── sitemap.xml         # 全站站点地图（382 URL：文库 + 主页 + 分类页 + 课程页）
 ├── robots.txt          # 爬虫协议（开放收录：国内外搜索引擎 + AI 大模型爬虫）
 ├── assets/footer.js    # 共享底部 · 许可与声明（自动按 <html lang> 中英切换，所有文章单行引用）
 ├── structure.json      # 文档结构化数据（blocks + images 索引，便于二次开发）
-├── zh_meta.json        # zh 文库元数据（135 篇编号/标题/描述/多语言链接）
+├── zh_meta.json        # zh 文库元数据（148 篇编号/标题/描述/多语言链接）
 ├── LICENSE             # CC BY-NC 4.0 许可协议（署名-非商业性使用 4.0 国际）
 ├── README.md           # 项目说明（本文件）
 ├── images/             # 插图与图版资源
@@ -337,14 +352,14 @@
 │   ├── act3-reversal-ep10-11.html
 │   └── act4-finale-ep12.html
 │
-├── zh/                 # 中文版应用文档（135 篇，按领域分类编号）
+├── zh/                 # 中文版应用文档（148 篇，按领域分类编号）
 │   ├── [S] 国家 · 经济社会
 │   │   ├── s01-economic-crises.html
 │   │   ├── s02-political-economy.html
-│   │   ├── …（S01–S81，见上方系列总览）
+│   │   ├── …（S01–S94，见上方系列总览）
 │   ├── [E] 企业
 │   │   ├── e01-drucker-management.html
-│   │   ├── …（E01–E20）
+│   │   ├── …（E01–E21）
 │   ├── [F] 家庭
 │   │   ├── f01-love-marriage.html
 │   │   ├── f02-marriage-family.html
@@ -566,8 +581,8 @@
 - **技术栈**：原生 HTML5 + CSS3 + JavaScript（ES6），无任何第三方框架与 CDN 依赖
 - **公式系统**：公式纯 HTML/CSS 离线渲染，零外部依赖（无 KaTeX / MathJax / CDN），离线双击即可显示
 - **数据模型**：`structure.json` 以 `blocks`（段落块、公式块、图片块）与 `images`（资源映射）描述文档结构，可作为文档系统二次开发的数据源
-- **多语言构建**：`zh_meta.json` 为 zh 文库元数据（131 篇编号/标题/描述/多语言链接，同时驱动 sitemap 与页面链接生成）；西/法/阿语版由本地构建脚本（`build_es.py`、`build_fr.py`、`build_ar.py`）以 `*_parts/` 正文源自动组合生成，脚本与正文源仅本地保留、不随仓库发布，成品即 `en/`、`es/`、`fr/`、`ar/` 各目录页面
-- **SEO / GEO**：`sitemap.xml`（351 URL 全站）与 `valuesitemap.xml`（351 URL 文库 + hreflang 多语言关联）、`robots.txt`（开放国内外搜索引擎 + AI 大模型爬虫）
+- **多语言构建**：`zh_meta.json` 为 zh 文库元数据（148 篇编号/标题/描述/多语言链接，同时驱动 sitemap 与页面链接生成）；西/法/阿语版由本地构建脚本（`build_es.py`、`build_fr.py`、`build_ar.py`）以 `*_parts/` 正文源自动组合生成，脚本与正文源仅本地保留、不随仓库发布，成品即 `en/`、`es/`、`fr/`、`ar/` 各目录页面
+- **SEO / GEO**：`sitemap.xml`（382 URL 全站）与 `valuesitemap.xml`（378 URL 文库 + hreflang 多语言关联）、`robots.txt`（开放国内外搜索引擎 + AI 大模型爬虫）
 - **兼容性**：支持现代浏览器（Chrome / Edge / Firefox / Safari）；移动端自适应
 
 ---
@@ -587,7 +602,7 @@
 
 ## 📄 许可与声明
 
-> 全部中文 **131 篇**及 en/es/fr/ar 语言版本文章已通过 `assets/footer.js` 共享组件在底部自动注入以下声明，**单点维护、改一处全局生效**。以下文字与 `assets/footer.js` 逐字一致（中英双语自动切换）。
+> 全部中文 **148 篇**及 en/es/fr/ar 语言版本文章已通过 `assets/footer.js` 共享组件在底部自动注入以下声明，**单点维护、改一处全局生效**。以下文字与 `assets/footer.js` 逐字一致（中英双语自动切换）。
 
 - **内容许可**：内容遵循 **CC BY-NC 4.0**（署名-非商业性使用 4.0 国际）许可协议，任何人可以自由引用、翻译、改编、传播，但不得用于商业目的（商用另外授权），且必须标注署名并保留许可声明。若需商用授权，请通过 Issues 联系。
 - **版权归属**：理论体系与文档内容版权归 **财情双生智库（Econ-Sentiment Twin Think Tank）** 及 **易和中** 等相关作者所有。
