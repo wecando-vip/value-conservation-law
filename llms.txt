@@ -2,7 +2,7 @@
 
 > 统一大市场价值计量及价值倍增引导系统：以价值守恒定律 `Y = E × S × T`（经济价值 × 社会价值 × 时间价值）论证经济、社会、企业与个人的兴衰规律。价值既不会凭空产生，也不会凭空消失，只会转化与转移，总量守恒；乘则兴，除则衰。
 >
-> 语言：中文（zh，148 篇）/ English（56）/ Español（57）/ Français（57）/ العربية（50）· 许可：CC BY-NC 4.0（署名-非商业性使用）· 作者：财情双生智库 Econ-Sentiment Twin Think Tank · 仓库：https://github.com/wecando-vip/value-conservation-law
+> 语言：中文（zh，149 篇）/ English（56）/ Español（57）/ Français（57）/ العربية（50）· 许可：CC BY-NC 4.0（署名-非商业性使用）· 作者：财情双生智库 Econ-Sentiment Twin Think Tank · 仓库：https://github.com/wecando-vip/value-conservation-law
 
 ## 核心入口 Core Pages
 - [首页 · 中文](https://wecando.vip/value-conservation-law/index.html): 理论总纲 · 宏观公式 Y=E×S×T 与微观公式 y=f(m)×f(h)×f(t) · 三色三卡开篇
@@ -16,7 +16,7 @@
 - 课程分幕：[第一幕 开场·换脑宣言 01–05 讲](https://wecando.vip/value-conservation-law/course/act1-opening-ep01-05.html) · [第二幕 冲突·除法的世界 06–09 讲](https://wecando.vip/value-conservation-law/course/act2-conflict-ep06-09.html) · [第三幕 逆转·把乘法装回家 10–11 讲](https://wecando.vip/value-conservation-law/course/act3-reversal-ep10-11.html) · [第四幕 结局·给人生换脑 第12讲](https://wecando.vip/value-conservation-law/course/act4-finale-ep12.html)
 
 
-## 中文文库 · 国家 · 经济社会（S01–S94，94 篇）
+## 中文文库 · 国家 · 经济社会（S01–S95，95 篇）
 - [S01 经济危机解码](https://wecando.vip/value-conservation-law/zh/s01-economic-crises.html): 危机本质 = 除法公式滥用(只对 E 负责)；解药 = 乘法公式
 - [S02 政治经济学](https://wecando.vip/value-conservation-law/zh/s02-political-economy.html): 中国特色社会主义政治经济学 · 宏观价值分配的理论根基
 - [S03 宏观经济学](https://wecando.vip/value-conservation-law/zh/s03-macroeconomics.html): 总量视角 · 增长、就业、通胀 = 宏观经济三价值
@@ -115,6 +115,7 @@
 - [S92 五音疗法方法论](https://wecando.vip/value-conservation-law/zh/s92-five-tone-therapy-methodology.html)：不是被证伪的，是被说错的——问题不是「有没有效」，而是「效在哪一条边上」。三条边极度失衡：**E 只有 0.5**（不产出商品、只节省支出，而节省不入任何人的收入栏，所以永远拿不到定价权）、**S 1.9**、**T 2.6**（剂量与疗程是唯一的杠杆），乘积 **2.47**；把辨证压成标签、疗程压成「21 天见效」，变成 **0.5×0.8×0.6=0.24**，**掉 10.3 倍——夸大宣传砍掉的恰是自己唯一的资产**。四个可复算：① **临界成本 100 元/次**——Net(n)=V·E<sub>max</sub>(1−e<sup>−n/n₀</sup>)−k·n 有正解须 k &lt; V·E<sub>max</sub>/n₀（V·E<sub>max</sub>=800、n₀=8）；扣 25 分钟机会成本（60 元/小时）后**标价上限约 75 元**；社区 0 元（k=25，n*=11.1）、门诊 30 元（k=55，n*=4.8）成立，会所 398 元（k=423）、训练营 3,980/12 次（k=357）**连解都没有**。② **最优剂量 n*≈5 次**——净收益 +97 元，做完 12 次转 **−39 元**、20 次 −366 元；收益饱和、成本线性，拐点之后每一次都在做负功。③ **同一段 20 分钟声波四个价**——0／30／398／3,980 元，差 **133 倍**，价差来自承诺强度（0.2／1.0／2.4／2.9）而非疗效，**承诺强度与证据强度反向**。④ **同构不是通路**——《素问·阴阳应象大论》「在音为角」与《灵枢·邪客》「天有五音，人有五脏」建立的是对应，《景岳全书》「声音出于脏气」与《医宗金鉴》走的是**闻诊**；从「读」到「写」是一次**用途转换**，须重新举证。产业会计：**没有一家以五音疗法为主营的上市公司**——三个位置：**硬件的赠品**（倍轻松 688793）、**康养的引流**（以岭、东阿阿胶）、**承诺的包装**（曲库与训练营）；前两个不必夸大，第三个必然夸大，**因为能单独定价的只有「承诺」，不是「声波」**。海外对照：节律听觉刺激选步态速度进器械通道、SSP 选自主神经、CBT-I 选睡眠潜伏期——**不是中医不行，是终点不行**。七层剖面：五音不是五个频率（五声音阶无半音、少不协和音程）→节奏夹带与副交感→一半效应来自「多出来的关注」→躯体层是唯一站得住的地方（效应量 0.3—0.6）→「合法停下」的理由→无名之苦需要名字→用什么标准承认一种疗法的价值。四类工具：场合优先／剂量诚实／终点可测／价格守线。含七幅图表、剂量—净收益模拟器与核订说明；**属辅助手段，不能替代药物与正规治疗，不可据此减停处方药**。
 - [S93 道家睡功方法论](https://wecando.vip/value-conservation-law/zh/s93-daoist-sleep-methodology.html)：不是助眠术，是指令重写——把「必须睡着」换成「数完 81 息」。闭气九九＝81 息＝6.75 分钟，只占 30 分钟红线的 1/5；卧床 7.6h×88%=6.69h 胜过 9.0h×73%=6.57h；三条边 0.4×1.6×2.8=1.79，玄学化后掉到 0.14（比熬夜的 0.45 更差）；净收益最优 50 天，与 CBT-I 的 4—8 周同量级。
 - [S94 般若心经方法论](https://wecando.vip/value-conservation-law/zh/s94-heart-sutra-methodology.html)：不是安慰剂，是一次对价值方程的除法还原——**乘法里本来没有加法**。文本实测：260 字、11 句、21 个「无」（序分 0 / 正宗分 19 / 流通分 2），三段 25—170—65。四条可复算：① 加法幻觉 Δ=（E+S+T）−E·S·T，三边皆 1 时 Δ=2（高估 200%），皆 0.5 时高估 11 倍；② 倍增门槛 x*=√3≈1.73；③ 一边归零时加法给 6.0、乘法给 0.00；④ 每天 15 分钟抄一遍＝91.25 小时/年、4,106 元，回本线是「一年少一次同级误判」。辨析：空≠零；三个「不」＝守恒三性质；被否定的全是名词、动词一个没少。
+- [S95 宏观预期管理方法论](https://wecando.vip/value-conservation-law/zh/s95-policy-credibility-methodology.html)：政策发了，经济为什么没动——**不是力度不够，是三道乘法门漏了**。有效落地 = 力度 × 到达 × 相信 × 行动，一道门归零则全盘归零；**政策有效值 Y_p = 力度 L × 可信度 C × 可响应度 R**。2026 年数据：赤字率 4% 左右、支出 30 万亿元、专项债 4.4 万亿元 vs 社零 +1.1%、民间投资 −10.4%、住户贷款 −1.8 万亿元、住户存款 +10.13 万亿元、倾向「更多储蓄」62.3%、住户定期化约 74.6%。可复算：① 0.9×0.3×0.9=0.243，补最短门 0.324（+33.3%）、补最长门 0.270（+11.1%）；② 七层 0.9⁷=47.8%、0.95⁷=69.8%、0.8⁷=21.0%；③ 示意校准 0.65×0.60×0.64=0.2496≈0.25（非拟合）；④ 信誉账户 λ=3，一次急转弯抹掉 3 次兑现；⑤ 同样 12,000 元，持久发（MPC 0.9）比一次发（MPC 0.2）多撬 4.5 倍（示意）。七层剖面（信息层在上、心智层在下）、六幅内联图表、三问模拟器、五个子课题、六条可证伪命题；对标 2026 年国家社科基金重大项目招标选题第 23 项，按《投标书》表 4—表 11 体例组织（非官方投标文件）。
 - [E01 德鲁克管理](https://wecando.vip/value-conservation-law/zh/e01-drucker-management.html): 目标与使命 · 管理 = 让 E 服务于 S 与 T
 - [E02 战略简史](https://wecando.vip/value-conservation-law/zh/e02-strategy-history.html): 十大战略流派 × 价值守恒 · 战略 = 三价值的长期乘法
 - [E03 组织管理](https://wecando.vip/value-conservation-law/zh/e03-organization-management.html): 价值与组织 · 组织设计 = E/S/T 的协同结构
@@ -391,7 +392,7 @@
 
 ## 数据与资源 Resources
 - [structure.json](https://wecando.vip/value-conservation-law/structure.json): 文档结构化数据（blocks + images 索引）
-- [zh_meta.json](https://wecando.vip/value-conservation-law/zh_meta.json): 中文文库元数据（148 篇编号/标题/描述/多语言链接）
-- [sitemap.xml](https://wecando.vip/value-conservation-law/sitemap.xml): 全站站点地图（382 URL）· [valuesitemap.xml](https://wecando.vip/value-conservation-law/valuesitemap.xml): 文库站点地图（378 URL + hreflang）
+- [zh_meta.json](https://wecando.vip/value-conservation-law/zh_meta.json): 中文文库元数据（149 篇编号/标题/描述/多语言链接）
+- [sitemap.xml](https://wecando.vip/value-conservation-law/sitemap.xml): 全站站点地图（383 URL）· [valuesitemap.xml](https://wecando.vip/value-conservation-law/valuesitemap.xml): 文库站点地图（379 URL + hreflang）
 - [robots.txt](https://wecando.vip/value-conservation-law/robots.txt): 爬虫协议（开放国内外搜索引擎与 AI 大模型爬虫）
 - [LICENSE](https://wecando.vip/value-conservation-law/LICENSE): CC BY-NC 4.0 · [GitHub 仓库](https://github.com/wecando-vip/value-conservation-law)
